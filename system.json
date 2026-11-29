@@ -1,5 +1,5 @@
 {
-  "version": "1.1.42",
-  "notes": "- Havale bildirimleri kısa: Havale Onaylandı! (#XXXX siparişi için ₺… ödeme yapıldı.) ve Havale Geldi! (#XXXX numaralı sipariş ile eşleşiyor. / Herhangi bir siparişle eşleşmiyor.).\n- Ödeme sonrası sağlayıcıya gönderim ve yedek sağlayıcıya geçiş 1,5 saniye arayla; zaman çizelgesinde aynı saniyedeki kayıtlar akış sırasıyla (oluşturma, ödeme, gönderim).\n- Hesabım'daki Yönetici Bildirimleri kartında telefonda başlık kayması düzeltildi.",
-  "publishedAt": "2026-11-28T20:14:34.071Z"
+  "version": "1.1.43",
+  "notes": "- Hizmetler indirilebilir modül oldu: Sosyal Medya, Lisans, Yazılım, E-Pin ve Sms Onay, Modüller › Ürünler’den kurulur, kaldırılır ve güncellenir. Kurulu olmayan modülün hiçbir bileşeni sitede (sayfalar, menü, ana sayfa, hızlı sipariş, arama, site haritası, kombinler, ücretsiz denemeler) ve yönetimde (menü, sayfalar, sekmeler, kupon / kombin seçenekleri, sağlayıcılar, bildirim şablonları) görünmez.\n- Modül kaldırılınca ürünler, stoklar ve siparişler silinmez; yeniden kurulunca geri gelir. Güncellenen sitelerde beş modül kendiliğinden kurulur (kapalı olanlar kapalı kalır).\n- Hesabım özet kutularında yazılar simgenin sağında.\n- Gemini modülünde Model seçimi.\n- Makale düzenleyicisi biçimli metin gösteriyor (ara başlık, kalın, madde, bağlantı, görsel).",
+  "publishedAt": "2026-11-29T15:32:58.735Z"
 }
