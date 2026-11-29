@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "sms-onay",
+  "name": "Sms Onay Hizmetleri",
+  "description": "Sanal numara ile Sms onay kodu satışını sitede ve yönetimde açar.",
+  "version": "1.0.0",
+  "hostApiVersion": 3,
+  "category": "platform",
+  "scopes": [
+    "store"
+  ],
+  "entrypoints": {
+    "server": "src/server.ts"
+  },
+  "capabilities": [
+    "host:platform"
+  ],
+  "configuration": "config.schema.json"
+}
