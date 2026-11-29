@@ -32,7 +32,7 @@ async function accessToken(host:ModuleHost,config:Config):Promise<{token:string}
 export default function createModule(host:ModuleHost){
  async function call(path:string,body?:unknown):Promise<{data:Record<string,unknown>}|Failure>{
   const t=await accessToken(host,await host.configuration());if("error" in t)return t;
-  const response=await host.request(`${API}/${path}`,{method:body?"POST":"GET",headers:{authorization:`Bearer ${t.token}`,"content-type":"application/json"},body:body?JSON.stringify(body):undefined}).catch(()=>null);
+  const response=await host.request(path.startsWith("https://")?path:`${API}/${path}`,{method:body?"POST":"GET",headers:{authorization:`Bearer ${t.token}`,"content-type":"application/json"},body:body?JSON.stringify(body):undefined}).catch(()=>null);
   if(!response)return {error:"Search Console'a ulaşılamadı ya da yanıt zamanında gelmedi.",status:0};
   const data=await response.json().catch(()=>({})) as Record<string,unknown>&{error?:{message?:string}};
   if(response.ok)return {data};
@@ -60,5 +60,16 @@ export default function createModule(host:ModuleHost){
   return {rows};
  }
 
- return {sites,query};
+ // Adres denetimi (URL Inspection): sayfa Google dizininde mi; durum (verdict: PASS / NEUTRAL / FAIL), kapsam açıklaması (ör. "Tarandı -
+ // şu anda dizine eklenmedi"), son tarama, sayfa getirme ve robots.txt durumu, Google'ın seçtiği ve sayfanın bildirdiği standart adres.
+ // Google'ın sınırı: mülk başına günde 2.000, dakikada 600 denetim.
+ async function inspect(input:{siteUrl:string;url:string}){
+  if(typeof input?.siteUrl!=="string"||!input.siteUrl||typeof input.url!=="string"||!/^https?:\/\//.test(input.url))return {error:"Denetim isteği geçersiz.",status:400};
+  const r=await call("https://searchconsole.googleapis.com/v1/urlInspection/index:inspect",{inspectionUrl:input.url.slice(0,2000),siteUrl:input.siteUrl,languageCode:"tr-TR"});
+  if("error" in r)return r;
+  const s=((r.data.inspectionResult as {indexStatusResult?:Record<string,unknown>}|undefined)?.indexStatusResult)||{},str=(v:unknown)=>typeof v==="string"?v.slice(0,300):"";
+  return {verdict:str(s.verdict),coverage:str(s.coverageState),indexing:str(s.indexingState),robots:str(s.robotsTxtState),fetch:str(s.pageFetchState),lastCrawl:str(s.lastCrawlTime),googleCanonical:str(s.googleCanonical),userCanonical:str(s.userCanonical)};
+ }
+
+ return {sites,query,inspect};
 }
