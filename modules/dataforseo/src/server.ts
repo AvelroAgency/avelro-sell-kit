@@ -1,5 +1,5 @@
 // DataForSEO Entegrasyonu: Google Ads (Anahtar Kelime Planlayıcı) verisiyle kelimelerin aylık arama sayısı, ilgili kelime önerileri,
-// canlı Google sırası (serpRank: kelime Google Türkiye'de aranır, sitenin sırası bulunur) ve hesap bakiyesi. Bağımsız sağlayıcı paketidir: giriş bilgileri ve ağ erişimi sistem tarafından verilir; modül veritabanına ve başka
+// arama sonucu özeti (serpOverview: rakip analizi için ilk 10 sonuç, sorular, ilgili aramalar), canlı Google sırası (serpRank: kelime Google Türkiye'de aranır, sitenin sırası bulunur) ve hesap bakiyesi. Bağımsız sağlayıcı paketidir: giriş bilgileri ve ağ erişimi sistem tarafından verilir; modül veritabanına ve başka
 // adrese erişemez. Hatalar fırlatılmaz, {error,status} olarak döner (sistem kullanıcıya anlaşılır mesaj gösterebilsin). Her başarılı
 // yanıtta isteğin ücreti (cost, USD) döner.
 export type ModuleHost={configuration():Promise<Config>;request(url:string,init?:RequestInit):Promise<{ok:boolean;status:number;json():Promise<unknown>;text():Promise<string>}>};
@@ -8,7 +8,8 @@ type Failure={error:string;status:number};
 type VolumeInput={keywords:string[];locationCode?:number;languageCode?:string};
 type IdeasInput={keyword:string;locationCode?:number;languageCode?:string;limit?:number};
 type RankInput={keyword:string;domain:string;locationCode?:number;languageCode?:string;device?:"desktop"|"mobile";depth?:number};
-type SerpItem={type?:string;rank_group?:number;domain?:string;url?:string};
+type SerpItem={type?:string;rank_group?:number;domain?:string;url?:string;title?:string;description?:string;items?:unknown[]};
+type OverviewInput={keyword:string;locationCode?:number;languageCode?:string;device?:"desktop"|"mobile"};
 type Envelope={status_code?:number;status_message?:string;cost?:number;tasks?:{status_code?:number;status_message?:string;cost?:number;result?:unknown[]|null}[]};
 type Row={keyword?:string;search_volume?:number|null;competition?:string|null;cpc?:number|null};
 
@@ -72,6 +73,21 @@ export default function createModule(host:ModuleHost){
   return {position:hit&&typeof hit.rank_group==="number"?hit.rank_group:null,url:hit?.url||null,top:items.slice(0,3).map(x=>String(x.domain||"")),cost:r.cost};
  }
 
+ // Arama sonucu özeti (yazı yazmadan önce rakip analizi): kelime Google Türkiye'de aranır (ilk 10 organik sonuç). Organik sonuçların
+ // sırası, başlığı, açıklaması ve adresi; "Kullanıcılar şunları da sordu" soruları; ilgili aramalar; öne çıkan snippet döner.
+ async function serpOverview(input:OverviewInput){
+  const keyword=typeof input?.keyword==="string"?input.keyword.trim().replace(/\s+/g," ").slice(0,200):"";
+  if(keyword.length<2)return {error:"Kelime geçersiz.",status:400};
+  const r=await call("serp/google/organic/live/advanced",[{keyword,...place(input),device:input.device==="mobile"?"mobile":"desktop",depth:10,people_also_ask_click_depth:1}]);
+  if("error" in r)return r;
+  const items=((r.result[0] as {items?:SerpItem[]}|undefined)?.items)||[],text=(v:unknown,max=300)=>typeof v==="string"?v.replace(/\s+/g," ").trim().slice(0,max):"";
+  const organic=items.filter(x=>x&&x.type==="organic").slice(0,10).map(x=>({rank:typeof x.rank_group==="number"?x.rank_group:0,title:text(x.title,200),description:text(x.description,400),url:text(x.url,500),domain:text(x.domain,120)}));
+  const questions=items.filter(x=>x&&x.type==="people_also_ask").flatMap(x=>(x.items||[]) as {title?:unknown;expanded_element?:{description?:unknown}[]}[]).map(q=>({question:text(q?.title,200),answer:text(q?.expanded_element?.[0]?.description,400)})).filter(q=>q.question).slice(0,12);
+  const related=items.filter(x=>x&&x.type==="related_searches").flatMap(x=>(x.items||[]) as unknown[]).map(v=>text(v,120)).filter(Boolean).slice(0,16);
+  const featured=items.find(x=>x&&x.type==="featured_snippet");
+  return {organic,questions,related,featured:featured?{title:text(featured.title,200),description:text(featured.description,500),domain:text(featured.domain,120)}:null,cost:r.cost};
+ }
+
  // Hesap: bağlantı denemesi ve kalan bakiye (USD).
  async function account(){
   const r=await call("appendix/user_data");
@@ -80,5 +96,5 @@ export default function createModule(host:ModuleHost){
   return {balance:typeof money?.balance==="number"?money.balance:null};
  }
 
- return {searchVolume,keywordIdeas,account,serpRank};
+ return {searchVolume,keywordIdeas,account,serpRank,serpOverview};
 }
