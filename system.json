@@ -1,5 +1,5 @@
 {
-  "version": "1.1.46",
-  "notes": "- Özgünlük denetimi: sayfalar arası benzerlik ölçülür (SEO ve GEO Denetimi › Özgünlük, İçerik Merkezi › Benzer); yapay zekâ yazarken aynı türdeki sayfaları tekrarlamaz, toplu yazımda benzer taslak uyarılır.\n- İçerik Merkezi › Teknik SEO: dizine kapalılık, robots.txt, site haritası, kırık iç bağlantılar, aynı / boş / uzun Google başlık ve açıklamaları, zayıf içerik, görsel açıklamaları; Hız Testi (Google PageSpeed Insights, telefon).\n- İçerik Merkezi › Konu Kümeleri: ana sayfa ve alt sayfalar arasındaki makale bağlantıları; Bağlantıları Ekle eksikleri taslaklara ekler; yazılar kümedeki sayfalara bağlantı vererek yazılır.\n- İçerik Merkezi › Yapay Zekâ Görünürlüğü: odak kelimelerde Google yapay zekâ özeti çıkıyor mu, site kaynak gösteriliyor mu, hangi rakipler kaynak (DataForSEO modülü 1.0.4 gerekir).",
-  "publishedAt": "2026-11-29T21:53:59.980Z"
+  "version": "1.1.47",
+  "notes": "- İçerik Merkezi › Dizin Durumu: makaleli sayfalar Google Search Console adres denetimiyle sorulur; Google sütununda Dizinde / Dizinde Değil / Hata, yeni Dizinde Değil sekmesi (Search Console modülü 1.1.0 gerekir).\n- Haftalık SEO Raporu: haftada bir SEO puanı, Google tıklamaları, dizin durumu, yapay zekâ özetinde kaynak olma, düşüşteki sayfalar, kırık bağlantılar ve benzer içerik önceki haftayla karşılaştırılır; ana yöneticilere e-posta ve zil bildirimi gider. İçerik Merkezi’nde son rapor ve Şimdi Gönder.",
+  "publishedAt": "2026-11-29T23:06:09.522Z"
 }
