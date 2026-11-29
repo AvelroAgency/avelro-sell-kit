@@ -78,14 +78,20 @@ export default function createModule(host:ModuleHost){
  async function serpOverview(input:OverviewInput){
   const keyword=typeof input?.keyword==="string"?input.keyword.trim().replace(/\s+/g," ").slice(0,200):"";
   if(keyword.length<2)return {error:"Kelime geçersiz.",status:400};
-  const r=await call("serp/google/organic/live/advanced",[{keyword,...place(input),device:input.device==="mobile"?"mobile":"desktop",depth:10,people_also_ask_click_depth:1}]);
+  const r=await call("serp/google/organic/live/advanced",[{keyword,...place(input),device:input.device==="mobile"?"mobile":"desktop",depth:10,people_also_ask_click_depth:1,load_async_ai_overview:true}]);
   if("error" in r)return r;
   const items=((r.result[0] as {items?:SerpItem[]}|undefined)?.items)||[],text=(v:unknown,max=300)=>typeof v==="string"?v.replace(/\s+/g," ").trim().slice(0,max):"";
+  // Google'ın yapay zekâ özeti (AI Overview): var mı, metni ve kaynak gösterdiği sayfalar (alan adı, adres, başlık).
+  const ai=items.find(x=>x&&x.type==="ai_overview") as (SerpItem&{markdown?:unknown;text?:unknown;references?:unknown[]})|undefined;
+  const refs:{domain:string;url:string;title:string}[]=[];
+  const walk=(v:unknown,depth=0)=>{if(!v||typeof v!=="object"||depth>6)return;if(Array.isArray(v)){v.forEach(x=>walk(x,depth+1));return}const o=v as Record<string,unknown>;if(typeof o.url==="string"&&typeof o.domain==="string"&&!refs.some(x=>x.url===o.url))refs.push({domain:text(o.domain,120),url:text(o.url,500),title:text(o.title,200)});for(const k of ["references","items","sources"])if(o[k])walk(o[k],depth+1)};
+  if(ai)walk(ai);
+  const aiOverview=ai?{text:text(ai.markdown??ai.text??(ai.items as {text?:unknown}[]|undefined)?.map(x=>x?.text).filter(Boolean).join(" "),1200),references:refs.slice(0,20)}:null;
   const organic=items.filter(x=>x&&x.type==="organic").slice(0,10).map(x=>({rank:typeof x.rank_group==="number"?x.rank_group:0,title:text(x.title,200),description:text(x.description,400),url:text(x.url,500),domain:text(x.domain,120)}));
   const questions=items.filter(x=>x&&x.type==="people_also_ask").flatMap(x=>(x.items||[]) as {title?:unknown;expanded_element?:{description?:unknown}[]}[]).map(q=>({question:text(q?.title,200),answer:text(q?.expanded_element?.[0]?.description,400)})).filter(q=>q.question).slice(0,12);
   const related=items.filter(x=>x&&x.type==="related_searches").flatMap(x=>(x.items||[]) as unknown[]).map(v=>text(v,120)).filter(Boolean).slice(0,16);
   const featured=items.find(x=>x&&x.type==="featured_snippet");
-  return {organic,questions,related,featured:featured?{title:text(featured.title,200),description:text(featured.description,500),domain:text(featured.domain,120)}:null,cost:r.cost};
+  return {organic,questions,related,featured:featured?{title:text(featured.title,200),description:text(featured.description,500),domain:text(featured.domain,120)}:null,aiOverview,cost:r.cost};
  }
 
  // Hesap: bağlantı denemesi ve kalan bakiye (USD).
