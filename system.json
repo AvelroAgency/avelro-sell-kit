@@ -1,5 +1,5 @@
 {
-  "version": "1.1.45",
-  "notes": "- Yapay Zekâ ile Yaz, Yazı Planı, SEO ve GEO Denetimi, Karşılaştır ve Sürüm Geçmişi yönetim panelinin kendi bileşenleriyle yeniden düzenlendi; masaüstü, tablet ve telefonda hiçbir alan sıkışmaz.\n- Seçim kutularında değerler artık kısalmıyor (etiket üstte, değer altta); makale bölümündeki yapay zekâ seçimi menülü simge düğmesi oldu.\n- İçerik Merkezi’nde satıra tıklayınca sayfa açılır; Bekleyen Taslak şeridi ve SEO maddelerindeki Düzelt düğmeleri belirginleşti.",
-  "publishedAt": "2026-11-29T21:10:26.306Z"
+  "version": "1.1.46",
+  "notes": "- Özgünlük denetimi: sayfalar arası benzerlik ölçülür (SEO ve GEO Denetimi › Özgünlük, İçerik Merkezi › Benzer); yapay zekâ yazarken aynı türdeki sayfaları tekrarlamaz, toplu yazımda benzer taslak uyarılır.\n- İçerik Merkezi › Teknik SEO: dizine kapalılık, robots.txt, site haritası, kırık iç bağlantılar, aynı / boş / uzun Google başlık ve açıklamaları, zayıf içerik, görsel açıklamaları; Hız Testi (Google PageSpeed Insights, telefon).\n- İçerik Merkezi › Konu Kümeleri: ana sayfa ve alt sayfalar arasındaki makale bağlantıları; Bağlantıları Ekle eksikleri taslaklara ekler; yazılar kümedeki sayfalara bağlantı vererek yazılır.\n- İçerik Merkezi › Yapay Zekâ Görünürlüğü: odak kelimelerde Google yapay zekâ özeti çıkıyor mu, site kaynak gösteriliyor mu, hangi rakipler kaynak (DataForSEO modülü 1.0.4 gerekir).",
+  "publishedAt": "2026-11-29T21:53:59.980Z"
 }
