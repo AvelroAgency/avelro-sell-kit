@@ -1,5 +1,5 @@
 {
-  "version": "1.1.44",
-  "notes": "- Hizmet modülleri: Sitede Sat anahtarı ve modül sayfası kalktı; Modüller › Ürünler’de modülün adına basınca kurulur ya da kaldırılır, kurulu modül kendiliğinden açıktır.\n- Yapay Zekâ ile Yaz: her sayfa kendi türüne göre (sosyal medya, lisans, yazılım, E-Pin, Sms Onay) gerçek ürün bilgileriyle yazılır; Google’da ilk sıradaki rakipler okunur (DataForSEO), uzunluk rakiplere göre seçilir; Google başlığı ve açıklaması yazıyla birlikte yazılır.\n- Plan → Yazım → Karşılaştır: önce düzenlenebilir yazı planı, sonra yazım, sonra eski ve yeni metnin bölüm bölüm karşılaştırması; makale bölümlerinde Yeniden Yaz, Uzat, Kısalt, Örnek Ekle, Sadeleştir.\n- SEO ve GEO Denetimi: odak kelime, Google görünümü, kapsam, yapay zekâ aramaları (GEO), okunabilirlik, bağlantılar, fiyat doğruluğu ve kelime çakışması kodla puanlanır; maddeler Düzelt ile düzeltilir.\n- İçerik Merkezi: makaleli bütün sayfaların SEO puanı, Google trafiği (Düşüşte / Fırsat) ve toplu yapay zekâ yazımı (sonuçlar sayfaların taslağına yazılır); düzenleyicide Bekleyen Taslak ve Sürüm Geçmişi.\n- Yazım işleri sayfadan çıkılsa da kaybolmaz; DataForSEO modülü 1.0.3 (rakip analizi).",
-  "publishedAt": "2026-11-29T20:23:55.177Z"
+  "version": "1.1.45",
+  "notes": "- Yapay Zekâ ile Yaz, Yazı Planı, SEO ve GEO Denetimi, Karşılaştır ve Sürüm Geçmişi yönetim panelinin kendi bileşenleriyle yeniden düzenlendi; masaüstü, tablet ve telefonda hiçbir alan sıkışmaz.\n- Seçim kutularında değerler artık kısalmıyor (etiket üstte, değer altta); makale bölümündeki yapay zekâ seçimi menülü simge düğmesi oldu.\n- İçerik Merkezi’nde satıra tıklayınca sayfa açılır; Bekleyen Taslak şeridi ve SEO maddelerindeki Düzelt düğmeleri belirginleşti.",
+  "publishedAt": "2026-11-29T21:10:26.306Z"
 }
