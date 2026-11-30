@@ -1,5 +1,5 @@
 {
-  "version": "1.1.53",
-  "notes": "- Makalelerdeki öneri kartları blog yazısındakiyle aynı görünür (hizmet önerisi, kombin, kupon, ücretsiz hizmet); tek ya da iki miktar seçeneğinde kutular satırı doldurur, düğme gölgesi platform renginde.\n- Favoriler ve sepet panelinde marka logolu ürünlerin arkasındaki ana renkli kutu kaldırıldı (açık temada mavi zemin görünmez).",
-  "publishedAt": "2026-11-30T10:10:48.182Z"
+  "version": "1.1.54",
+  "notes": "- Yönetim adresleri okunur: hizmet, platform, lisans / yazılım ürünü, E-Pin oyunu ve ücretsiz hizmet sitedeki adresiyle; kupon kodundan, kombin ve duyuru başlığından (ör. /admin/hizmetler/dusmeyen-takipci). Eski kimlikli bağlantılar açılır ve adres okunur hâle çevrilir.\n- Öneri kartlarındaki düğmeler doğrudan hizmet sayfasını açar (?adet= yok).",
+  "publishedAt": "2026-11-30T10:48:27.215Z"
 }
