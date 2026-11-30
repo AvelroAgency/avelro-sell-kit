@@ -1,5 +1,5 @@
 {
-  "version": "1.1.50",
-  "notes": "- Makalelerde blogdaki gibi not kutuları (İpucu, Dikkat, Önemli, Bilgi), avantaj / dezavantaj listeleri ve alıntılar; yapay zekâ yazarken bunları ölçülü kullanır.\n- Hizmet, platform, E-Pin oyun ve lisans / yazılım sayfalarının makalelerinde bölüm metninin altında öneri kartları (hizmet, kupon, ücretsiz hizmet, Fırsat Köşesi kombini).\n- Bekleyen Taslak uyarısı simgeli tek satır, düğmelerle aynı yükseklikte; makale alanının üstündeki Makale yazısı ve sayaç kaldırıldı.\n- Yapay Zekâ ile Yaz adım numaraları kutu biçiminde; makale düzenleyicisinde bileşen arası boşluklar eşit.",
-  "publishedAt": "2026-11-30T08:20:57.076Z"
+  "version": "1.1.51",
+  "notes": "- İçerik Merkezi yeniden tasarlandı: üstte özet, altında panelin sekmeleriyle bölümler (Sayfalar, Haftalık Rapor, Teknik SEO, Yapay Zekâ, Konu Kümeleri, Toplu Yazım); her seferinde tek bölüm.\n- Düğmeler kartın içinde en altta; maddeler simgeli tek tip satırlar; sekmelerde bölüme özgü simgeler.\n- Sayfalar süzgeci geniş ekranda seçim düğmeleri, telefonda kartın dışında tam genişlik açılır menü.",
+  "publishedAt": "2026-11-30T08:56:36.856Z"
 }
