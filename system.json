@@ -1,5 +1,5 @@
 {
-  "version": "1.1.49",
-  "notes": "- Yapay Zekâ ile Yaz tek kartta: üstte adımlar, ortada adımın içeriği, en altta adımın düğmeleri; alanlar panelin genel görünümünde (solda etiket kutusu).\n- SEO ile ilgili her şey son adımda: SEO Denetimi baştan tasarlandı (puan kutusu, Sorunlar / Tümü, gruplar hâlinde maddeler ve Düzelt, Google’da İlk Sıradakiler, Okurun Soruları); Hazırlık ve Plan adımlarında SEO bilgisi yok.\n- Makalelerde Devamını Gör her zaman açık; yönetimdeki seçim kaldırıldı.\n- Yayınla düğmesinin üstündeki çizgi kaldırıldı.",
-  "publishedAt": "2026-11-30T07:43:17.794Z"
+  "version": "1.1.50",
+  "notes": "- Makalelerde blogdaki gibi not kutuları (İpucu, Dikkat, Önemli, Bilgi), avantaj / dezavantaj listeleri ve alıntılar; yapay zekâ yazarken bunları ölçülü kullanır.\n- Hizmet, platform, E-Pin oyun ve lisans / yazılım sayfalarının makalelerinde bölüm metninin altında öneri kartları (hizmet, kupon, ücretsiz hizmet, Fırsat Köşesi kombini).\n- Bekleyen Taslak uyarısı simgeli tek satır, düğmelerle aynı yükseklikte; makale alanının üstündeki Makale yazısı ve sayaç kaldırıldı.\n- Yapay Zekâ ile Yaz adım numaraları kutu biçiminde; makale düzenleyicisinde bileşen arası boşluklar eşit.",
+  "publishedAt": "2026-11-30T08:20:57.076Z"
 }
