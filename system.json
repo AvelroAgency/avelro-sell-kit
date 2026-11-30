@@ -1,5 +1,5 @@
 {
-  "version": "1.1.48",
-  "notes": "- Yapay Zekâ ile Yaz adım adım: Hazırlık › Plan › Yazım › SEO Denetimi; üstteki adımlara tıklanarak dönülür, makale doluysa Denetim adımında açılır.\n- Sürüm Geçmişi ve Eski/Yeni karşılaştırma kaldırıldı; yazılan metin doğrudan alana gelir, Yayınla’ya kadar sitede değişmez.\n- SEO ve GEO Denetimi kapalıyken yalnızca başlık ve puan halkası; Google’da İlk Sıradakiler ve Okurun Soruları başlıklı liste kutularında.\n- Sade tasarım: yapay zekâ alanlarında kutu içinde kutu yok, Yazı Planı bölümleri çizgisiz, görsel alanı önizlemesi küçük kare; İçerik Merkezi panelleri (rapor, teknik SEO, görünürlük, kümeler) çizgiyle ayrılmış satırlar.",
-  "publishedAt": "2026-11-30T06:21:59.151Z"
+  "version": "1.1.49",
+  "notes": "- Yapay Zekâ ile Yaz tek kartta: üstte adımlar, ortada adımın içeriği, en altta adımın düğmeleri; alanlar panelin genel görünümünde (solda etiket kutusu).\n- SEO ile ilgili her şey son adımda: SEO Denetimi baştan tasarlandı (puan kutusu, Sorunlar / Tümü, gruplar hâlinde maddeler ve Düzelt, Google’da İlk Sıradakiler, Okurun Soruları); Hazırlık ve Plan adımlarında SEO bilgisi yok.\n- Makalelerde Devamını Gör her zaman açık; yönetimdeki seçim kaldırıldı.\n- Yayınla düğmesinin üstündeki çizgi kaldırıldı.",
+  "publishedAt": "2026-11-30T07:43:17.794Z"
 }
