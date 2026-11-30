@@ -1,5 +1,5 @@
 {
-  "version": "1.1.54",
-  "notes": "- Yönetim adresleri okunur: hizmet, platform, lisans / yazılım ürünü, E-Pin oyunu ve ücretsiz hizmet sitedeki adresiyle; kupon kodundan, kombin ve duyuru başlığından (ör. /admin/hizmetler/dusmeyen-takipci). Eski kimlikli bağlantılar açılır ve adres okunur hâle çevrilir.\n- Öneri kartlarındaki düğmeler doğrudan hizmet sayfasını açar (?adet= yok).",
-  "publishedAt": "2026-11-30T10:48:27.215Z"
+  "version": "1.1.55",
+  "notes": "- Kelime Takibi, İçerik bölümüne taşındı (İnternet Sitesi Yönetimi yetkisiyle).\n- Yazım Talimatı bölüm işlemlerinde (Yeniden Yaz, Uzat, Kısalt, Örnek Ekle, Sadeleştir) ve SEO Düzelt'te de uygulanır.\n- Kart altı düğmeleri: üstteki çizgi kaldırıldı; telefonda sığmayan düğmeler tam genişlikte alt alta.",
+  "publishedAt": "2026-11-30T11:45:08.206Z"
 }
