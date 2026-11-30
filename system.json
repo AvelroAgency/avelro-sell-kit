@@ -1,5 +1,5 @@
 {
-  "version": "1.1.52",
-  "notes": "- İçerik Merkezi: sayfaya tıklayınca makalenin düzenlendiği yer açılır (hizmet, platform, lisans / yazılım ve E-Pin oyununda Makale sekmesi); \"Sayfa Bulunamadı\" hatası giderildi.\n- Makalelerde paket önerileri iki bölümün arasında, makale genişliğinde (uyarı kutularıyla üst üste gelmez); bölüm başlığı görselin üst kenarından başlar.\n- Veritabanı temizliği (güncellemede bir kez, öncesinde yedek alınır): kullanılmayan e-posta doğrulama tablosu, iki eski sütun, sürüm geçmişi, blog oyları ve kaldırılan özelliklerin kayıtları silinir.\n- Kod temizliği: kullanılmayan yaklaşık 520 stil kuralı, eski yorumlar, kullanılmayan dosya ve fonksiyonlar kaldırıldı.",
-  "publishedAt": "2026-11-30T09:40:35.970Z"
+  "version": "1.1.53",
+  "notes": "- Makalelerdeki öneri kartları blog yazısındakiyle aynı görünür (hizmet önerisi, kombin, kupon, ücretsiz hizmet); tek ya da iki miktar seçeneğinde kutular satırı doldurur, düğme gölgesi platform renginde.\n- Favoriler ve sepet panelinde marka logolu ürünlerin arkasındaki ana renkli kutu kaldırıldı (açık temada mavi zemin görünmez).",
+  "publishedAt": "2026-11-30T10:10:48.182Z"
 }
