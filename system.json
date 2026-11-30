@@ -1,5 +1,5 @@
 {
-  "version": "1.1.55",
-  "notes": "- Kelime Takibi, İçerik bölümüne taşındı (İnternet Sitesi Yönetimi yetkisiyle).\n- Yazım Talimatı bölüm işlemlerinde (Yeniden Yaz, Uzat, Kısalt, Örnek Ekle, Sadeleştir) ve SEO Düzelt'te de uygulanır.\n- Kart altı düğmeleri: üstteki çizgi kaldırıldı; telefonda sığmayan düğmeler tam genişlikte alt alta.",
-  "publishedAt": "2026-11-30T11:45:08.206Z"
+  "version": "1.1.56",
+  "notes": "- Sms Onay uygulama sayfalarına (WhatsApp, Telegram vb.) kendi makalesi: yönetimde uygulama sayfasında Makale sekmesi, İçerik Merkezi'nde listelenir; makale yoksa genel Sms Onay rehberi görünür.\n- Devamını Gör: kapalı makale ilk bölümün görselinin yüksekliği kadar görünür.\n- Sms Onay: teslim oranı %25 ve altındaki ülkeler listelenmez ve satın alınamaz.",
+  "publishedAt": "2026-11-30T12:55:56.172Z"
 }
