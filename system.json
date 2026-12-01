@@ -1,5 +1,5 @@
 {
-  "version": "1.1.67",
-  "notes": "- Instagram › Takvim: gönderiler ay görünümünde; sürükleyerek başka güne taşıma, boş güne tıklayınca yeni gönderi; telefonda gün gün liste.\n- Instagram: İlk Yorum (paylaşılınca gönderiye yazılır) ve Hikâyede de Paylaş.\n- Instagram: Görseli Değiştir — kısa bir komutla yeni sürüm (Gemini görseli düzenler, ChatGPT yeniden üretir); Gemini modülü 1.2.0.\n- Bağlantı Sayfası (/baglantilar): Instagram profili için başlık, tanıtım, bağlantılar, kampanyalar, hizmetler ve son gönderiler.\n- Instagram: dikey görseller paylaşımda kesilmez (akış oranına önce getirilir, site simgesi sonra konur).",
-  "publishedAt": "2026-12-01T15:47:47.287Z"
+  "version": "1.1.68",
+  "notes": "- Av/Dashboard 1.18.17: telefona gelen bildirimler artık hemen kaybolmuyor (uygulama simgesindeki sayı sıfırlanırken bildirimler siliniyordu).",
+  "publishedAt": "2026-12-01T16:52:17.906Z"
 }
