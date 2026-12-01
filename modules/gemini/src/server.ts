@@ -1,11 +1,12 @@
-// Gemini Entegrasyonu: Google Gemini API'ye (generativelanguage.googleapis.com) yazı, görsel, video ve model listesi istekleri.
+// Gemini Entegrasyonu: Google Gemini API'ye (generativelanguage.googleapis.com) yazı, görsel, görsel düzenleme, video ve model listesi istekleri.
 // Bağımsız sağlayıcı paketidir: API anahtarı ve ağ erişimi sistem tarafından verilir; modül veritabanına ve başka adrese erişemez.
 // Hatalar fırlatılmaz, {error,status} olarak döner (sistem kullanıcıya anlaşılır mesaj gösterebilsin).
 export type ModuleHost={configuration():Promise<GeminiConfig>;request(url:string,init?:RequestInit):Promise<{ok:boolean;status:number;json():Promise<unknown>;text():Promise<string>}>};
 type GeminiConfig={apiKey:string};
 type Failure={error:string;status:number};
 type CompleteInput={model:string;system?:string;prompt:string;maxTokens?:number;temperature?:number;json?:boolean;thinking?:"low"|"high"};
-type ImageInput={model:string;prompt:string;aspect?:"16:9"|"1:1"|"9:16"|"3:2"|"4:3"};
+type ImageInput={model:string;prompt:string;aspect?:"16:9"|"1:1"|"9:16"|"3:2"|"4:3"|"3:4"|"4:5"};
+type EditInput=ImageInput&{image?:{data:string;mime:string}};
 type VideoInput={model:string;prompt:string;aspect?:"9:16"|"16:9";seconds?:number;resolution?:"360p"|"720p"|"1080p";image?:{data:string;mime:string}};
 type VideoHit={data?:string;uri?:string;mime?:string};
 // Yanıtta video parçası: {type:"video", mime_type:"video/mp4", data|uri} ya da output_video.uri. Yapı değişse de bulunsun diye derin aranır.
@@ -75,6 +76,18 @@ export default function createModule(host:ModuleHost){
   return part?.inlineData?.data?{data:part.inlineData.data,mime:part.inlineData.mimeType||"image/png"}:{error:"Gemini görsel üretemedi; tarifi değiştirip tekrar deneyin.",status:502};
  }
 
+ // Görsel düzenleme (1.2.0): görsel + komut Gemini görsel modeline verilir (generateContent); yeni görsel döner. Imagen düzenleme
+ // yapamadığı için Imagen seçiliyse Gemini görsel modeli kullanılır.
+ async function edit(input:EditInput){
+  if(!validModel(input?.model)||typeof input.prompt!=="string"||!input.prompt.trim())return {error:"Düzenleme isteği geçersiz.",status:400};
+  if(!input.image||typeof input.image.data!=="string"||!/^image\/(jpeg|png|webp)$/.test(String(input.image.mime)))return {error:"Düzenlenecek görsel eksik.",status:400};
+  const model=input.model.startsWith("imagen")?"gemini-2.5-flash-image":input.model;
+  const r=await call(`models/${model}:generateContent`,{contents:[{role:"user",parts:[{inlineData:{mimeType:input.image.mime,data:input.image.data}},{text:input.prompt}]}],generationConfig:{responseModalities:["IMAGE"],imageConfig:{aspectRatio:input.aspect||"1:1"}}});
+  if("error" in r)return r;
+  const part=((r.data as {candidates?:{content?:{parts?:{inlineData?:{data?:string;mimeType?:string}}[]}}[]}).candidates?.[0]?.content?.parts||[]).find(p=>p.inlineData?.data);
+  return part?.inlineData?.data?{data:part.inlineData.data,mime:part.inlineData.mimeType||"image/png"}:{error:"Gemini görseli değiştiremedi; komutu değiştirip tekrar deneyin.",status:502};
+ }
+
  // Video (1.1.0): Gemini Omni (interactions; Veo modelleri 2026'da kapatıldı). Dikey (9:16) ya da yatay, 3–15 saniye, sesli. Yanıtta
  // video base64 (data) ya da indirme adresi (uri) döner; adres dönerse sistem videoyu anahtarla indirir.
  async function video(input:VideoInput){
@@ -106,5 +119,5 @@ export default function createModule(host:ModuleHost){
   return {models:out};
  }
 
- return {complete,image,video,models};
+ return {complete,image,edit,video,models};
 }
