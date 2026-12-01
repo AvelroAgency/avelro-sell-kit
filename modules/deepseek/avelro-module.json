@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "deepseek",
   "name": "DeepSeek Entegrasyonu",
-  "description": "DeepSeek ile yazı (Work/Bot çalışanı) ve model listesi.",
+  "description": "DeepSeek ile yapay zekâ işleri ve model listesi.",
   "version": "1.0.0",
   "hostApiVersion": 2,
   "category": "ai",
