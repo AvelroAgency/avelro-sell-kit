@@ -1,5 +1,5 @@
 {
-  "version": "1.1.66",
-  "notes": "- Instagram: yapay zekâ en fazla 4 hashtag seçer (konuyla ilgili, erişimi en yüksek olanlar; sabit hashtag’ler önce).\n- Instagram: kaydırmalı seri üretimi (2–10 görsel, aynı stil ve renklerde; kapak ve kapanış slaytı); Kaynaktan Hazırla ve otomatik paylaşımda Kaydırmalı seçeneği.\n- Instagram: görsellere site simgesi (en sade köşeye ya da seçilen köşeye, yumuşak gölgeli).\n- Instagram: profil fotoğrafındaki siyah köşeler temizlenir.",
-  "publishedAt": "2026-12-01T14:58:11.025Z"
+  "version": "1.1.67",
+  "notes": "- Instagram › Takvim: gönderiler ay görünümünde; sürükleyerek başka güne taşıma, boş güne tıklayınca yeni gönderi; telefonda gün gün liste.\n- Instagram: İlk Yorum (paylaşılınca gönderiye yazılır) ve Hikâyede de Paylaş.\n- Instagram: Görseli Değiştir — kısa bir komutla yeni sürüm (Gemini görseli düzenler, ChatGPT yeniden üretir); Gemini modülü 1.2.0.\n- Bağlantı Sayfası (/baglantilar): Instagram profili için başlık, tanıtım, bağlantılar, kampanyalar, hizmetler ve son gönderiler.\n- Instagram: dikey görseller paylaşımda kesilmez (akış oranına önce getirilir, site simgesi sonra konur).",
+  "publishedAt": "2026-12-01T15:47:47.287Z"
 }
