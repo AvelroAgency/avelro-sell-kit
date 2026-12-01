@@ -1,5 +1,5 @@
 {
-  "version": "1.1.57",
-  "notes": "- Av/Dashboard 1.18.16: yeni açılış ekranı (Av/ işareti, eğik çizgiden açılan harfler, Yönetim Paneli alt yazısı, yükleniyor şeridi, perdeyle geçiş; hareket azaltma desteği).",
-  "publishedAt": "2026-12-01T05:54:34.550Z"
+  "version": "1.1.58",
+  "notes": "- Yedekler (Ayarlar › Yedekler): veritabanı, yazılım dosyaları ve şifreleme anahtarı tek dosyada; günde bir otomatik, Şimdi Yedekle ile elle, güncellemeden önce kendiliğinden. İndir, sil ve panelden geri yükle (listedeki, bilgisayardan yüklenen ya da Google Drive’daki yedek); geri yüklemeden önce mevcut hâl saklanır.\n- Google Drive: bağlanınca her yeni yedek Drive’daki Avelro Yedekleri klasörüne yüklenir (son 30 yedek); Bağlantıyı Test Et.\n- Kurulum Sihirbazı › Yedekten Kur: yeni sunucuya yedekle taşıma; şifreli ayarlar yeni sunucunun anahtarına çevrilir.\n- Sayfa hızı: vitrin sayfası başına veritabanı sorgusu yaklaşık 100’den 28’e indi (istek içi önbellek, hazırlanmış sorgu önbelleği).\n- Kod düzeni: büyük vitrin, sipariş ve sayfa dosyaları konularına göre modüllere bölündü (davranış değişmedi).",
+  "publishedAt": "2026-12-01T08:20:10.312Z"
 }
