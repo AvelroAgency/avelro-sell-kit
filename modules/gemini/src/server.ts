@@ -1,4 +1,4 @@
-// Gemini Entegrasyonu: Google Gemini API'ye (generativelanguage.googleapis.com) yazı, görsel ve model listesi istekleri.
+// Gemini Entegrasyonu: Google Gemini API'ye (generativelanguage.googleapis.com) yazı, görsel, video ve model listesi istekleri.
 // Bağımsız sağlayıcı paketidir: API anahtarı ve ağ erişimi sistem tarafından verilir; modül veritabanına ve başka adrese erişemez.
 // Hatalar fırlatılmaz, {error,status} olarak döner (sistem kullanıcıya anlaşılır mesaj gösterebilsin).
 export type ModuleHost={configuration():Promise<GeminiConfig>;request(url:string,init?:RequestInit):Promise<{ok:boolean;status:number;json():Promise<unknown>;text():Promise<string>}>};
@@ -6,6 +6,17 @@ type GeminiConfig={apiKey:string};
 type Failure={error:string;status:number};
 type CompleteInput={model:string;system?:string;prompt:string;maxTokens?:number;temperature?:number;json?:boolean;thinking?:"low"|"high"};
 type ImageInput={model:string;prompt:string;aspect?:"16:9"|"1:1"|"9:16"|"3:2"|"4:3"};
+type VideoInput={model:string;prompt:string;aspect?:"9:16"|"16:9";seconds?:number;resolution?:"360p"|"720p"|"1080p";image?:{data:string;mime:string}};
+type VideoHit={data?:string;uri?:string;mime?:string};
+// Yanıtta video parçası: {type:"video", mime_type:"video/mp4", data|uri} ya da output_video.uri. Yapı değişse de bulunsun diye derin aranır.
+function findVideo(value:unknown,depth=0):VideoHit|null{
+ if(!value||typeof value!=="object"||depth>8)return null;
+ const o=value as Record<string,unknown>,mime=String(o.mime_type||o.mimeType||"");
+ if((o.type==="video"||mime.startsWith("video/"))&&(typeof o.data==="string"||typeof o.uri==="string"))return {data:typeof o.data==="string"?o.data:undefined,uri:typeof o.uri==="string"?o.uri:undefined,mime:mime||"video/mp4"};
+ if(o.output_video&&typeof o.output_video==="object"&&typeof (o.output_video as {uri?:unknown}).uri==="string")return {uri:String((o.output_video as {uri:string}).uri),mime:"video/mp4"};
+ for(const v of Array.isArray(value)?value:Object.values(o)){const hit=findVideo(v,depth+1);if(hit)return hit}
+ return null;
+}
 
 const API="https://generativelanguage.googleapis.com/v1beta";
 const validModel=(value:unknown)=>typeof value==="string"&&/^(gemini|imagen)-[a-z0-9.-]{2,60}$/.test(value);
@@ -64,6 +75,22 @@ export default function createModule(host:ModuleHost){
   return part?.inlineData?.data?{data:part.inlineData.data,mime:part.inlineData.mimeType||"image/png"}:{error:"Gemini görsel üretemedi; tarifi değiştirip tekrar deneyin.",status:502};
  }
 
+ // Video (1.1.0): Gemini Omni (interactions; Veo modelleri 2026'da kapatıldı). Dikey (9:16) ya da yatay, 3–15 saniye, sesli. Yanıtta
+ // video base64 (data) ya da indirme adresi (uri) döner; adres dönerse sistem videoyu anahtarla indirir.
+ async function video(input:VideoInput){
+  if(!validModel(input?.model)||typeof input.prompt!=="string"||!input.prompt.trim())return {error:"Video isteği geçersiz.",status:400};
+  const seconds=Math.min(15,Math.max(3,Math.round(Number(input.seconds)||8)));
+  const parts:unknown[]=[];
+  if(input.image&&typeof input.image.data==="string"&&/^image\/(jpeg|png|webp)$/.test(String(input.image.mime)))parts.push({type:"image",data:input.image.data,mime_type:input.image.mime});
+  parts.push({type:"text",text:input.prompt});
+  const r=await call("interactions",{model:input.model,input:parts,response_format:{type:"video",aspect_ratio:input.aspect==="16:9"?"16:9":"9:16",duration:`${seconds}s`,resolution:input.resolution||"720p"}});
+  if("error" in r)return r;
+  const hit=findVideo(r.data);
+  if(hit?.data)return {data:hit.data,mime:hit.mime||"video/mp4"};
+  if(hit?.uri)return {uri:hit.uri,mime:hit.mime||"video/mp4"};
+  return {error:"Gemini video üretemedi; tarifi değiştirip tekrar deneyin.",status:502};
+ }
+
  // Hesabın erişebildiği modeller: yazı (generateContent, adı gemini-…) ve görsel (adında "image" geçen gemini modeli ya da imagen).
  async function models(){
   const out:{id:string;name:string;image:boolean}[]=[];let token="";
@@ -79,5 +106,5 @@ export default function createModule(host:ModuleHost){
   return {models:out};
  }
 
- return {complete,image,models};
+ return {complete,image,video,models};
 }
