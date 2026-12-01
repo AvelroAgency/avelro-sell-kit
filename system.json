@@ -1,5 +1,5 @@
 {
-  "version": "1.1.59",
-  "notes": "- Güvenlik: modüller ayrı ve yetkisi kısıtlı bir süreçte çalışır (dosya sistemine, anahtarlara ve doğrudan ağa erişemez).\n- Güvenlik: tarayıcı bildirimi aboneliği yalnızca tarayıcıların bildirim servislerine gider; sağlayıcı ve dış sayfa isteklerinde yerel ağa çözülen adresler reddedilir.\n- Güvenlik: 25 MB üstü istekler uygulamaya ulaşmadan durdurulur; mağaza girişinde yönetici şifresinin doğruluğu artık anlaşılamaz.\n- Güncellenen kütüphaneler (Next.js, Zod 4, Nodemailer, sharp, fflate); HSTS başlığı.",
-  "publishedAt": "2026-12-01T09:33:12.606Z"
+  "version": "1.1.60",
+  "notes": "- Sepette ödeme yöntemleri bekletmeden gelir: modül durumu arka planda yenilenir, modül paketi her sorguda yeniden doğrulanmaz (ödeme ve SMS çağrıları da hızlandı).",
+  "publishedAt": "2026-12-01T10:15:34.502Z"
 }
