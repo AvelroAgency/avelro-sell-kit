@@ -1,5 +1,5 @@
 {
-  "version": "1.1.68",
-  "notes": "- Av/Dashboard 1.18.17: telefona gelen bildirimler artık hemen kaybolmuyor (uygulama simgesindeki sayı sıfırlanırken bildirimler siliniyordu).",
-  "publishedAt": "2026-12-01T16:52:17.906Z"
+  "version": "1.1.69",
+  "notes": "- Yeni modül: OpenRouter (Modüller › Yapay Zekâ). Tek anahtar ve tek bakiyeyle Claude, GPT, Gemini, DeepSeek, Llama, Qwen gibi yüzlerce yazı modeli; model listesi hesaptan gelir, Otomatik seçilirse modeli OpenRouter belirler.\n- OpenRouter canlı destek temsilcilerinde, makale ve SEO yazımında, Instagram açıklama ve hashtaglerinde seçilebilir; harcama Servis Giderleri’ne gerçek model adıyla yazılır. Görsel ve video üretimi ChatGPT ve Gemini’de kalır.",
+  "publishedAt": "2026-12-01T19:15:06.787Z"
 }
