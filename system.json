@@ -1,5 +1,5 @@
 {
-  "version": "1.1.62",
-  "notes": "- Instagram: yeni Meta uygulamaları için Unified login desteği (Yapılandırma Kimliği ile Instagram’a Bağlan; süresi dolmayan bağlantı).\n- Instagram: Meta panelinde üretilen erişim anahtarıyla doğrudan bağlanma (Erişim Anahtarıyla Bağlan).",
-  "publishedAt": "2026-12-01T12:50:56.800Z"
+  "version": "1.1.63",
+  "notes": "- Instagram: yayındaki gönderi Instagram’dan da silinebilir (Instagram’dan Sil / Yalnızca Panelden).\n- Instagram: Yapay Zekâ Stüdyosu — konu, stil, ışık ve atmosfer, kompozisyon, renkler, görseldeki yazı, kaçınılacaklar (videoda kamera ve tempo); Tarifi Geliştir ile ayrıntılı tarif; yapay zekâ, model ve kalite seçimi.\n- Instagram › Ayarlar: yazı, görsel ve video için bu sayfaya özel yapay zekâ ve model; marka stili, yazı üslubu ve sabit hashtag’ler.\n- Instagram’da Paylaş: blog, duyuru, kupon, fırsat, hizmet, e-pin, lisans ve yazılım satırlarının menüsünde; Kaynaktan Hazırla kaydın bilgileriyle açıklamayı ve görseli hazırlar.\n- Otomatik paylaşım: sitede yeni kayıt görününce Instagram gönderisi taslak olarak hazırlanır ya da gecikmeli paylaşılır; günlük sınır.",
+  "publishedAt": "2026-12-01T13:49:47.148Z"
 }
