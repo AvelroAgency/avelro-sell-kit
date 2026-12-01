@@ -1,5 +1,5 @@
 {
-  "version": "1.1.60",
-  "notes": "- Sepette ödeme yöntemleri bekletmeden gelir: modül durumu arka planda yenilenir, modül paketi her sorguda yeniden doğrulanmaz (ödeme ve SMS çağrıları da hızlandı).",
-  "publishedAt": "2026-12-01T10:15:34.502Z"
+  "version": "1.1.61",
+  "notes": "- Yeni: İçerik › Instagram. Sitenin Instagram hesabı panelden yönetilir: Instagram ile Bağlan, profil özeti (gönderi, takipçi, takip), günlük paylaşım hakkı ve bağlantı süresi.\n- Gönderi, kaydırmalı gönderi, Reels ve hikâye hazırlanır; taslak olarak saklanır, ileri bir tarihe zamanlanır ya da hemen paylaşılır. Zamanı gelen gönderiler kendiliğinden paylaşılır, sorun olursa bildirim gelir.\n- Yapay zekâ: açıklama ve hashtag yazımı (ChatGPT, Claude, Gemini, DeepSeek), görsel üretimi (ChatGPT, Gemini), video üretimi (Gemini). Medya kütüphanesine görsel ve video yüklenebilir.\n- Gemini modülü 1.1.0: video üretimi.\n- Yedekler listesi yeniden düzenlendi (tek çerçeve, eşit düğmeler, mobilde kısa tarih).",
+  "publishedAt": "2026-12-01T12:01:18.322Z"
 }
