@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "claude",
   "name": "Claude Entegrasyonu",
-  "description": "Anthropic Claude ile yazı (Work/Bot çalışanı) ve model listesi.",
+  "description": "Anthropic Claude ile yapay zekâ işleri ve model listesi.",
   "version": "1.0.0",
   "hostApiVersion": 2,
   "category": "ai",
