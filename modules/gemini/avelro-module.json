@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "gemini",
   "name": "Gemini Entegrasyonu",
-  "description": "Google Gemini ile yazı (İçerik Editörü çalışanı) ve görsel üretimi.",
-  "version": "1.0.2",
+  "description": "Google Gemini ile yazı, görsel ve video üretimi.",
+  "version": "1.1.0",
   "hostApiVersion": 2,
   "category": "ai",
   "scopes": [
