@@ -1,5 +1,5 @@
 {
-  "version": "1.1.65",
-  "notes": "- Instagram › Ayarlar › Marka Stili: Site Temasına Uygun — yapay zekânın ürettiği görsel ve videolar sitenin ana rengini, zemin ve yazı renklerini, köşe biçimini ve yazı tipini izler; açık ya da koyu zemin seçilir, renkler önizlemede görünür.",
-  "publishedAt": "2026-12-01T14:39:58.056Z"
+  "version": "1.1.66",
+  "notes": "- Instagram: yapay zekâ en fazla 4 hashtag seçer (konuyla ilgili, erişimi en yüksek olanlar; sabit hashtag’ler önce).\n- Instagram: kaydırmalı seri üretimi (2–10 görsel, aynı stil ve renklerde; kapak ve kapanış slaytı); Kaynaktan Hazırla ve otomatik paylaşımda Kaydırmalı seçeneği.\n- Instagram: görsellere site simgesi (en sade köşeye ya da seçilen köşeye, yumuşak gölgeli).\n- Instagram: profil fotoğrafındaki siyah köşeler temizlenir.",
+  "publishedAt": "2026-12-01T14:58:11.025Z"
 }
