@@ -1,5 +1,5 @@
 {
-  "version": "1.1.64",
-  "notes": "- Instagram: Bağlantıyı Test Et bağlantının izinlerini ve eksik olanları (paylaşım, Instagram’dan silme, yorumlar) gösterir.\n- Instagram: silme ve diğer hatalarda Meta’nın asıl mesajı da yazılır.",
-  "publishedAt": "2026-12-01T14:25:38.298Z"
+  "version": "1.1.65",
+  "notes": "- Instagram › Ayarlar › Marka Stili: Site Temasına Uygun — yapay zekânın ürettiği görsel ve videolar sitenin ana rengini, zemin ve yazı renklerini, köşe biçimini ve yazı tipini izler; açık ya da koyu zemin seçilir, renkler önizlemede görünür.",
+  "publishedAt": "2026-12-01T14:39:58.056Z"
 }
