@@ -1,5 +1,5 @@
 {
-  "version": "1.1.74",
-  "notes": "- Paylaşılamayıp yeniden denenecek Instagram gönderisinin altında hata yazar (Meta’nın mesajıyla); zamanı gelmiş gönderi Sırada görünür.\n- Paylaşım turu takılırsa 10 dakika sonra yeniden başlar.\n- Otomatik Paylaşım kuralları sütunlu (masaüstünde 3, tablette 2 sütun).",
-  "publishedAt": "2026-12-02T11:35:13.827Z"
+  "version": "1.1.75",
+  "notes": "- Sosyal Medya Yönetimi artık modül: Modüller › Sosyal Medya’dan kurulur, kaldırılabilir.\n- Modül kurulu değilken İçerik › Sosyal Medya Yönetimi, satır menülerindeki Instagram’da Paylaş, zamanlanmış ve otomatik paylaşım ve /baglantilar sayfası kapalıdır.\n- Kaldırınca Instagram bağlantısı, gönderiler ve ayarlar silinmez; yeniden kurunca geri gelir.\n- Instagram’ı bağlı ya da gönderisi olan sitelerde modül güncellemeden sonra bir kez kendiliğinden kurulur.",
+  "publishedAt": "2026-12-02T14:51:23.958Z"
 }
