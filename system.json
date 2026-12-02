@@ -1,5 +1,5 @@
 {
-  "version": "1.1.78",
-  "notes": "- Reklam Sayfası'nda varsayılan bağlantı kalmadı: düğme, kart ve Profil Analizi yalnızca yönetimde bağlantısı girildiyse çalışır; bağlantısız düğme gösterilmez, kart tıklanmaz.",
-  "publishedAt": "2026-12-02T19:35:17.390Z"
+  "version": "1.1.79",
+  "notes": "- Reklam Sayfası: üst şeritteki site simgesi zeminsiz (yüklenen favicon olduğu gibi).\n- Hizmetler bölümünde yalnızca sosyal medya platformları; altında ayrı Diğer Hizmetler bölümünde Lisans ve Sms Onay kartları, kendi sayfalarıyla (/lisans, /sms-onay).\n- Bölüm başlıkları ortalı etiket kutusu ve iki yanında solan çizgiyle.\n- Yönetimde yeni Yazılar sekmesi: sayfadaki bütün yazılar (başlıklar, etiketler, düğmeler, Profil Analizi, alt bilgi telif satırı) düzenlenebilir; Lisans, Sms Onay ve her ürün / uygulama için bağlantı alanları.",
+  "publishedAt": "2026-12-02T20:12:34.814Z"
 }
