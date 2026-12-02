@@ -1,5 +1,5 @@
 {
-  "version": "1.1.76",
-  "notes": "- Reklam Sayfası yenilendi: kutulu, yeni tasarım; ana sayfada platform kartları, karta basınca o platformun hizmetleri (tür süzgeciyle) listelenir.\n- Ana sayfada Profil Analizi kutusu (analiz asıl sitede açılır), hareketli 3 adımlı sipariş anlatımı, iki sütunlu Sıkça Sorulan Sorular.\n- Üst şeritte dönen Hediye Çarkı simgesi, Özel Fırsatlar ve açık / koyu düğmesi; bu sayfada canlı destek kapalı.\n- Reklam Sayfası kendi alt alan adında yayınlanabilir (Pazarlama › Reklam Sayfası › Alt Alan Adı); sipariş ve ödeme asıl sitede.\n- Yönetimde yeni sekmeler: Genel, Bağlantılar (bütün düğme, platform ve hizmet bağlantıları), Görünüm (renkler, tema), Adımlar, Sorular, Alt Bilgi.\n- Reklam engelleyicilerin sayfanın tasarım dosyasını engellemesi düzeltildi.",
-  "publishedAt": "2026-12-02T18:57:27.745Z"
+  "version": "1.1.78",
+  "notes": "- Reklam Sayfası'nda varsayılan bağlantı kalmadı: düğme, kart ve Profil Analizi yalnızca yönetimde bağlantısı girildiyse çalışır; bağlantısız düğme gösterilmez, kart tıklanmaz.",
+  "publishedAt": "2026-12-02T19:35:17.390Z"
 }
