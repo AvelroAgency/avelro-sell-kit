@@ -1,5 +1,5 @@
 {
-  "version": "1.1.72",
-  "notes": "- Otomatik paylaşıma yeni türler: Hediye Çarkı (planlı etkinlik başlayınca ya da her zaman açık çark açılınca), Son Gün Hatırlatması (bitişine 24 saatten az kalan kupon, kombin ve çark etkinliği), Yükleme Bonusu (kademeler değişince), Ücretsiz Hizmet (yeni deneme eklenince) ve Hediye Kartı (açılınca).\n- Yeni türler Kaynaktan Hazırla ile elle de seçilebilir.\n- Instagram hesap kartındaki Bugünkü Paylaşım, Bekleyen Gönderi ve Bağlantı Bitişi kutuları kaldırıldı.",
-  "publishedAt": "2026-12-02T10:06:41.450Z"
+  "version": "1.1.73",
+  "notes": "- Telefonda sekme menüsü uzun olduğunda kendi içinde kaydırılır; alttaki sekmelere (ör. Sosyal Medya Yönetimi › Medya, Ayarlar) ulaşılır.\n- Yorumlar, İstatistikler, Mesajlar ve Keşfet sekmelerinin kendi simgeleri var.",
+  "publishedAt": "2026-12-02T10:50:11.391Z"
 }
