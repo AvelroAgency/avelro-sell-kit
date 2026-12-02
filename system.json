@@ -1,5 +1,5 @@
 {
-  "version": "1.1.73",
-  "notes": "- Telefonda sekme menüsü uzun olduğunda kendi içinde kaydırılır; alttaki sekmelere (ör. Sosyal Medya Yönetimi › Medya, Ayarlar) ulaşılır.\n- Yorumlar, İstatistikler, Mesajlar ve Keşfet sekmelerinin kendi simgeleri var.",
-  "publishedAt": "2026-12-02T10:50:11.391Z"
+  "version": "1.1.74",
+  "notes": "- Paylaşılamayıp yeniden denenecek Instagram gönderisinin altında hata yazar (Meta’nın mesajıyla); zamanı gelmiş gönderi Sırada görünür.\n- Paylaşım turu takılırsa 10 dakika sonra yeniden başlar.\n- Otomatik Paylaşım kuralları sütunlu (masaüstünde 3, tablette 2 sütun).",
+  "publishedAt": "2026-12-02T11:35:13.827Z"
 }
