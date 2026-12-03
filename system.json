@@ -1,5 +1,5 @@
 {
-  "version": "1.1.80",
-  "notes": "- Ürün simgelerinin arkasında kalan mavi zemin kaldırıldı: marka logosu sepet satırında, alt menüdeki favorilerde, fırsat kartında, Hesabım siparişlerinde ve ürün satırlarında, mobil menü aramasında artık kutuyu tam dolduruyor; kenarda renkli şerit görünmüyor.",
-  "publishedAt": "2026-12-03T14:59:52.734Z"
+  "version": "1.1.81",
+  "notes": "- Hesabım: Fotoğrafı Değiştir ve Kaldır düğmeleri kalktı; fotoğraf üstündeki kamera simgesiyle değişir, sol üstteki çarpıyla kaldırılır.\n- Sunucu komutu (scripts/reset-orders.mjs): sıfırlama artık havale / EFT bildirimlerini, banka bildirimlerini, bakiye yüklemelerini, telafi taleplerini ve sipariş / ödeme bildirimlerini de siler; --bakiyeleri-sifirla ile müşteri bakiyeleri de 0 yapılır.",
+  "publishedAt": "2026-12-03T15:16:23.843Z"
 }
