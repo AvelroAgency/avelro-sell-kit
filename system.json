@@ -1,5 +1,5 @@
 {
-  "version": "1.1.79",
-  "notes": "- Reklam Sayfası: üst şeritteki site simgesi zeminsiz (yüklenen favicon olduğu gibi).\n- Hizmetler bölümünde yalnızca sosyal medya platformları; altında ayrı Diğer Hizmetler bölümünde Lisans ve Sms Onay kartları, kendi sayfalarıyla (/lisans, /sms-onay).\n- Bölüm başlıkları ortalı etiket kutusu ve iki yanında solan çizgiyle.\n- Yönetimde yeni Yazılar sekmesi: sayfadaki bütün yazılar (başlıklar, etiketler, düğmeler, Profil Analizi, alt bilgi telif satırı) düzenlenebilir; Lisans, Sms Onay ve her ürün / uygulama için bağlantı alanları.",
-  "publishedAt": "2026-12-02T20:12:34.814Z"
+  "version": "1.1.80",
+  "notes": "- Ürün simgelerinin arkasında kalan mavi zemin kaldırıldı: marka logosu sepet satırında, alt menüdeki favorilerde, fırsat kartında, Hesabım siparişlerinde ve ürün satırlarında, mobil menü aramasında artık kutuyu tam dolduruyor; kenarda renkli şerit görünmüyor.",
+  "publishedAt": "2026-12-03T14:59:52.734Z"
 }
