@@ -1,5 +1,5 @@
 {
-  "version": "1.1.82",
-  "notes": "- Ücretsiz Araçlar 129 araca çıktı, 9 kategoride: Sosyal Medya, Yazı ve SEO, Görsel ve Medya, Finans, Sağlık, Eğitim ve Matematik, Ev ve Araç, Zaman, Hesaplama. Araçlar sayfası kategorilere ayrıldı; her aracın altında aynı kategoriden ilgili araçlar var.\n- Bütün araçların tasarımı yenilendi: seçim düğmeleri, kaydırıcılar, renk seçiciler, sonuç kartları ve kopyalanabilir sonuç listeleri; telefonda ve tablette taşma ya da sıkışma yok.\n- Sitedeki tüm form alanlarında (sipariş formu, giriş ve üyelik, Hesabım, soru-cevap, araçlar) etiket artık alanın üstüne yapışık başlık şeridinde; alana girilince şerit vurgu rengine döner.\n- Yönetim Genel Bakış: karşılama yazısı düz ve okunaklı.",
-  "publishedAt": "2026-12-06T05:53:44.458Z"
+  "version": "1.1.83",
+  "notes": "- Profil Analizi ana sayfadan Ücretsiz Araçlar › Profil Analizi sayfasına taşındı; eski analiz bağlantıları yeni sayfaya yönlenir.\n- Profil Analizi baştan tasarlandı: hesap puanı takipçi grubuna göre altı ölçümle (Etkileşim, Yorum, Erişim, Kitle, Paylaşım Düzeni, Profil) hesaplanır; puanın nereden geldiği, öncelik sırasıyla zayıf noktalar ve güçlü yanlar gösterilir.\n- Sağda telefon ekranında hesabın profili ve son gönderileri; ortalamanın altında kalan gönderiler işaretli, dokununca boostlanabilir.\n- Sana Uygun Paketler: zayıf ölçümler için hesabın büyüklüğüne göre adetlenmiş paketler, üç miktar seçeneği ve her birinin puana etkisi; önerilen paketlerle tahmini puan, birlikte alma kartı ve ekranın altında Hepsini Sepete Ekle çubuğu.\n- Yönetici için yeni bir temanın önizleme altyapısı eklendi (henüz seçilemez).",
+  "publishedAt": "2026-12-06T16:47:20.163Z"
 }
