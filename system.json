@@ -1,5 +1,5 @@
 {
-  "version": "1.1.81",
-  "notes": "- Hesabım: Fotoğrafı Değiştir ve Kaldır düğmeleri kalktı; fotoğraf üstündeki kamera simgesiyle değişir, sol üstteki çarpıyla kaldırılır.\n- Sunucu komutu (scripts/reset-orders.mjs): sıfırlama artık havale / EFT bildirimlerini, banka bildirimlerini, bakiye yüklemelerini, telafi taleplerini ve sipariş / ödeme bildirimlerini de siler; --bakiyeleri-sifirla ile müşteri bakiyeleri de 0 yapılır.",
-  "publishedAt": "2026-12-03T15:16:23.843Z"
+  "version": "1.1.82",
+  "notes": "- Ücretsiz Araçlar 129 araca çıktı, 9 kategoride: Sosyal Medya, Yazı ve SEO, Görsel ve Medya, Finans, Sağlık, Eğitim ve Matematik, Ev ve Araç, Zaman, Hesaplama. Araçlar sayfası kategorilere ayrıldı; her aracın altında aynı kategoriden ilgili araçlar var.\n- Bütün araçların tasarımı yenilendi: seçim düğmeleri, kaydırıcılar, renk seçiciler, sonuç kartları ve kopyalanabilir sonuç listeleri; telefonda ve tablette taşma ya da sıkışma yok.\n- Sitedeki tüm form alanlarında (sipariş formu, giriş ve üyelik, Hesabım, soru-cevap, araçlar) etiket artık alanın üstüne yapışık başlık şeridinde; alana girilince şerit vurgu rengine döner.\n- Yönetim Genel Bakış: karşılama yazısı düz ve okunaklı.",
+  "publishedAt": "2026-12-06T05:53:44.458Z"
 }
