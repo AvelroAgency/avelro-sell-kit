@@ -1,6 +1,6 @@
 # DataForSEO Entegrasyonu
 
-Avelro Packet Seller System için SEO modülü. Kaynak: `avelroinc/avelro-seller` deposundaki `modules/dataforseo/` klasörü.
+Avelro Packet Seller System için SEO modülü. Kaynak: `avelroinc/avelro-sell-kit` deposundaki `modules/dataforseo/` klasörü.
 
 - `avelro-module.json`: modül kimliği, sürüm, Host API (2) ve izinli ağ adresi
 - `config.schema.json`: istenen bağlantı ayarları (API girişi ve şifresi)
@@ -43,7 +43,7 @@ güncelleme başarısız olursa kurulu sürüm korunur. Kaldırma bağlantı aya
 
 1. `src/server.ts` dosyasını düzenleyin.
 2. `avelro-module.json` içindeki sürümü artırın ve aşağıya sürüm notu ekleyin.
-3. Değişiklikleri `avelro-seller` deposunun `main` dalına gönderin.
+3. Değişiklikleri `avelro-sell-kit` deposunun `main` dalına gönderin.
 
 ## Sürüm Notları
 

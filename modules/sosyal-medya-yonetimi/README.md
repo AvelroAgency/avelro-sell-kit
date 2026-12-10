@@ -1,6 +1,6 @@
 # Sosyal Medya Yönetimi
 
-Avelro Packet Seller System için özellik modülü. Kaynak: `avelroinc/avelro-seller` deposundaki `modules/sosyal-medya-yonetimi/` klasörü.
+Avelro Packet Seller System için özellik modülü. Kaynak: `avelroinc/avelro-sell-kit` deposundaki `modules/sosyal-medya-yonetimi/` klasörü.
 
 - `avelro-module.json`: modül kimliği, sürüm ve Host API (3, özellik modülü)
 - `config.schema.json`: boş (Instagram bağlantısı, gönderiler ve ayarlar sitenin kendi veritabanında saklanır)

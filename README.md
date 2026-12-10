@@ -8,7 +8,7 @@ ve hazır Docker imajı olarak dağıtılır; kurulum betiği imajı bir kez ver
 Ubuntu / Debian sunucuda root olarak:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/avelroinc/avelro-seller/main/install.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/avelroinc/avelro-sell-kit/main/install.sh | sudo bash
 ```
 
 Betik Docker'ı kurar (yoksa), alan adını ve GitHub tokenını (yalnızca `read:packages` izni) sorar, güvenlik anahtarlarını üretir,

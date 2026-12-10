@@ -1,6 +1,6 @@
 # Shopier Entegrasyonu
 
-Avelro Packet Seller System için ödeme modülü. Kaynak: `avelroinc/avelro-seller` deposundaki `modules/shopier/` klasörü.
+Avelro Packet Seller System için ödeme modülü. Kaynak: `avelroinc/avelro-sell-kit` deposundaki `modules/shopier/` klasörü.
 
 - `avelro-module.json`: modül kimliği, sürüm, Host API (2) ve izinli ağ adresleri
 - `config.schema.json`: yönetim panelinde istenen bağlantı ayarı (Shopier Kişisel Erişim Anahtarı)
@@ -29,11 +29,15 @@ izler (bildirimi ve Shopier’e doğrudan sorarak) ve ödeme gelince sipariş sa
 
 1. `src/server.ts` dosyasını düzenleyin.
 2. `avelro-module.json` içindeki sürümü artırın ve aşağıya sürüm notu ekleyin.
-3. Değişiklikleri `avelro-seller` deposunun `main` dalına gönderin.
+3. Değişiklikleri `avelro-sell-kit` deposunun `main` dalına gönderin.
 
 Yönetim paneli Entegrasyon Ayarları ekranında güncellemeyi gösterir.
 
 ## Sürüm Notları
+
+### 1.0.10
+
+- Ödeme ürününün görsel adresi yeni depo adına (avelroinc/avelro-sell-kit) taşındı.
 
 ### 1.0.9
 
