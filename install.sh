@@ -44,6 +44,7 @@ mkdir -p "$DIR"; cd "$DIR"
 # Sistem dosyaları. compose.yaml ve updater.sh her kurulumda ve güncellemede yeniden yazılır (yeni sürümün gerektirdiği servisler
 # eklensin diye); app.env, Caddyfile ve veriler korunur. updater: mobil uygulamadan istenen sistem güncellemesini yapan küçük
 # container (Docker'a yalnızca o erişir, port açmaz; /data/update klasöründeki isteği görünce imajı indirip uygulamayı yeniden başlatır).
+# Her container'ın Docker kaydı 3 × 10 MB ile sınırlıdır; eski kayıtlar silinir, disk dolmaz.
 write_caddyfile(){
 cat > Caddyfile <<EOF
 $DOMAIN {
@@ -68,7 +69,10 @@ write_compose(){
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
       - caddy-data:/data
-      - caddy-config:/config'
+      - caddy-config:/config
+    logging:
+      driver: json-file
+      options: {max-size: "10m", max-file: "3"}'
   proxyvol='  caddy-data:
   caddy-config:'
  fi
@@ -84,6 +88,9 @@ $network
       - avelro-data:/data
       - avelro-modules:/app/.module-packages
     stop_grace_period: 30s
+    logging:
+      driver: json-file
+      options: {max-size: "10m", max-file: "3"}
   updater:
     image: docker:27-cli
     restart: unless-stopped
@@ -95,6 +102,9 @@ $network
       - $DIR:$DIR
       - /root/.docker:/root/.docker:ro
       - avelro-data:/data
+    logging:
+      driver: json-file
+      options: {max-size: "10m", max-file: "3"}
 $proxy
 volumes:
   avelro-data:
