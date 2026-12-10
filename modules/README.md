@@ -9,10 +9,10 @@ yönetim panelindeki Entegrasyon Ayarları ekranından bu depodan indirir, doğr
 | SMS ve doğrulama | `netgsm`, `iletimerkezi`, `twilio`, `firebase` |
 | Sosyal giriş | `social-login` |
 | E-fatura | `parasut`, `bizimhesap`, `logo`, `uyumsoft` |
-| Yapay zekâ | `openai`, `claude`, `gemini`, `deepseek` |
+| Yapay zekâ | `openai`, `claude`, `gemini`, `deepseek`, `openrouter` |
 | SEO | `dataforseo`, `searchconsole` |
 | Sosyal medya | `hikerapi` |
-| Özellik | `reklam` |
+| Özellik | `reklam`, `e-pin`, `lisans`, `sms-onay`, `sosyal-medya`, `sosyal-medya-yonetimi`, `yazilim` |
 
 ## Modül Klasörü
 
