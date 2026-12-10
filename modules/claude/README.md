@@ -1,6 +1,6 @@
 # Claude Entegrasyonu
 
-Avelro Packet Seller System için yapay zekâ modülü. Kaynak: `avelroinc/avelro-seller` deposundaki `modules/claude/` klasörü.
+Avelro Packet Seller System için yapay zekâ modülü. Kaynak: `avelroinc/avelro-sell-kit` deposundaki `modules/claude/` klasörü.
 
 - `avelro-module.json`: modül kimliği, sürüm, Host API (2) ve izinli ağ adresi
 - `config.schema.json`: istenen bağlantı ayarı (API anahtarı)

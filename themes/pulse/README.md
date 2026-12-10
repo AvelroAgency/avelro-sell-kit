@@ -19,7 +19,7 @@ Seçiciler `.shop-shell` ile başlar; mağaza rengi `--shop-accent` değişkenle
 1. `src/` altındaki dosyaları düzenleyin.
 2. `npm run build` ile `theme.css` dosyasını üretin.
 3. `theme.json` içindeki sürümü artırın ve aşağıya sürüm notu ekleyin.
-4. Değişiklikleri `avelro-seller` deposunun `main` dalına gönderin.
+4. Değişiklikleri `avelro-sell-kit` deposunun `main` dalına gönderin.
 
 Yönetim paneli tema güncellemesini gösterir; sistem güncellemesi ve yeniden derleme gerekmez. Pulse ayrıca sistemle birlikte gelir: internete ulaşılamasa da yeni kurulumlar bu temayla açılır.
 

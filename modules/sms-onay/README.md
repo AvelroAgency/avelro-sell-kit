@@ -1,6 +1,6 @@
 # Sms Onay Hizmetleri
 
-Avelro Packet Seller System için satış modülü. Kaynak: `avelroinc/avelro-seller` deposundaki `modules/sms-onay/` klasörü.
+Avelro Packet Seller System için satış modülü. Kaynak: `avelroinc/avelro-sell-kit` deposundaki `modules/sms-onay/` klasörü.
 
 - `avelro-module.json`: modül kimliği, sürüm ve Host API (3, özellik modülü)
 - `config.schema.json`: boş (ürünler sitenin kendi veritabanında saklanır)

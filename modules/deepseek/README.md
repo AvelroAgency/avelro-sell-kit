@@ -1,6 +1,6 @@
 # DeepSeek Entegrasyonu
 
-Avelro Packet Seller System için yapay zekâ modülü. Kaynak: `avelroinc/avelro-seller` deposundaki `modules/deepseek/` klasörü.
+Avelro Packet Seller System için yapay zekâ modülü. Kaynak: `avelroinc/avelro-sell-kit` deposundaki `modules/deepseek/` klasörü.
 
 - `avelro-module.json`: modül kimliği, sürüm, Host API (2) ve izinli ağ adresi
 - `config.schema.json`: istenen bağlantı ayarı (API anahtarı)
