@@ -1,6 +1,6 @@
 # Sosyal Giriş Entegrasyonu
 
-Avelro Packet Seller System için giriş modülü. Kaynak: `avelroinc/avelro-sell-kit` deposundaki `modules/social-login/` klasörü.
+Avelro Packet Seller System için giriş modülü. Kaynak: `AvelroAgency/avelro-sell-kit` deposundaki `modules/social-login/` klasörü.
 
 - `avelro-module.json`: modül kimliği, sürüm, Host API (2) ve izinli ağ adresleri
 - `config.schema.json`: istenen bağlantı ayarları (istemci kimliği, gizli anahtar)

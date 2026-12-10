@@ -1,6 +1,6 @@
 # Twilio Entegrasyonu
 
-Avelro Packet Seller System için SMS modülü: hesap doğrulama kodları, müşteri SMS bildirimleri ve toplu SMS. Kaynak: `avelroinc/avelro-sell-kit` deposundaki `modules/twilio/` klasörü.
+Avelro Packet Seller System için SMS modülü: hesap doğrulama kodları, müşteri SMS bildirimleri ve toplu SMS. Kaynak: `AvelroAgency/avelro-sell-kit` deposundaki `modules/twilio/` klasörü.
 
 - `avelro-module.json`: modül kimliği, sürüm, Host API (2) ve izinli ağ adresleri
 - `config.schema.json`: yönetim panelinde istenen bağlantı ayarları

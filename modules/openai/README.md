@@ -1,6 +1,6 @@
 # ChatGPT Entegrasyonu
 
-Avelro Packet Seller System için yapay zekâ modülü. Kaynak: `avelroinc/avelro-sell-kit` deposundaki `modules/openai/` klasörü.
+Avelro Packet Seller System için yapay zekâ modülü. Kaynak: `AvelroAgency/avelro-sell-kit` deposundaki `modules/openai/` klasörü.
 
 - `avelro-module.json`: modül kimliği, sürüm, Host API (2) ve izinli ağ adresi
 - `config.schema.json`: istenen bağlantı ayarı (API anahtarı)

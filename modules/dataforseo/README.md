@@ -1,6 +1,6 @@
 # DataForSEO Entegrasyonu
 
-Avelro Packet Seller System için SEO modülü. Kaynak: `avelroinc/avelro-sell-kit` deposundaki `modules/dataforseo/` klasörü.
+Avelro Packet Seller System için SEO modülü. Kaynak: `AvelroAgency/avelro-sell-kit` deposundaki `modules/dataforseo/` klasörü.
 
 - `avelro-module.json`: modül kimliği, sürüm, Host API (2) ve izinli ağ adresi
 - `config.schema.json`: istenen bağlantı ayarları (API girişi ve şifresi)

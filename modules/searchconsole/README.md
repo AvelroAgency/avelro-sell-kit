@@ -1,6 +1,6 @@
 # Google Search Console Entegrasyonu
 
-Avelro Packet Seller System için SEO modülü. Kaynak: `avelroinc/avelro-sell-kit` deposundaki `modules/searchconsole/` klasörü.
+Avelro Packet Seller System için SEO modülü. Kaynak: `AvelroAgency/avelro-sell-kit` deposundaki `modules/searchconsole/` klasörü.
 
 - `avelro-module.json`: modül kimliği, sürüm, Host API (2) ve izinli ağ adresleri
 - `config.schema.json`: istenen bağlantı ayarı (hizmet hesabı anahtarı)

@@ -1,6 +1,6 @@
 # E-Pin & Oyun Hizmetleri
 
-Avelro Packet Seller System için satış modülü. Kaynak: `avelroinc/avelro-sell-kit` deposundaki `modules/e-pin/` klasörü.
+Avelro Packet Seller System için satış modülü. Kaynak: `AvelroAgency/avelro-sell-kit` deposundaki `modules/e-pin/` klasörü.
 
 - `avelro-module.json`: modül kimliği, sürüm ve Host API (3, özellik modülü)
 - `config.schema.json`: boş (ürünler sitenin kendi veritabanında saklanır)
