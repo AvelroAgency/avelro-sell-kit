@@ -1,6 +1,6 @@
 # Havale / EFT Entegrasyonu
 
-Avelro Packet Seller System için ödeme modülü. Kaynak: `avelroinc/avelro-sell-kit` deposundaki `modules/havale/` klasörü.
+Avelro Packet Seller System için ödeme modülü. Kaynak: `AvelroAgency/avelro-sell-kit` deposundaki `modules/havale/` klasörü.
 
 - `avelro-module.json`: modül kimliği, sürüm ve Host API (3, özellik modülü)
 - `config.schema.json`: boş (banka hesapları sitenin kendi veritabanında saklanır)

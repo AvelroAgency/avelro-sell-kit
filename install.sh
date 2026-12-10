@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Avelro Paket Satış Sistemi kurulumu ve güncellemesi.
 #
-#   curl -fsSL https://raw.githubusercontent.com/avelroinc/avelro-sell-kit/main/install.sh | sudo bash
+#   curl -fsSL https://raw.githubusercontent.com/AvelroAgency/avelro-sell-kit/main/install.sh | sudo bash
 #
 # İlk çalıştırmada: Docker yoksa kurar, alan adını ve GitHub okuma tokenını sorar (token yalnızca gizli sistem imajını indirmek
 # için, bir kez), güvenlik anahtarlarını üretir, hazır imajı indirip başlatır ve Kurulum Anahtarı'nı ekrana yazar. Sonra alan adı
@@ -13,7 +13,7 @@ set -euo pipefail
 # bir komut (docker compose exec gibi) betiğin geri kalanını yutamaz; main'in stdin'i ayrıca /dev/null'a bağlanır.
 main(){
 
-IMAGE="ghcr.io/avelroinc/avelro-sell:latest"
+IMAGE="ghcr.io/avelroagency/avelro-sell:latest"
 DIR="${AVELRO_DIR:-/opt/avelro-seller}"
 
 say(){ printf '\033[1;34m==>\033[0m %s\n' "$*"; }

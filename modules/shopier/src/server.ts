@@ -19,7 +19,7 @@ function productIdOf(p:ProductLike|null|undefined,url=""){
 
 export default function createModule(host:ModuleHost){
 const API="https://api.shopier.com/v1";
-const PRODUCT_IMAGE="https://raw.githubusercontent.com/avelroinc/avelro-sell-kit/main/modules/shopier/assets/odeme.png";
+const PRODUCT_IMAGE="https://raw.githubusercontent.com/AvelroAgency/avelro-sell-kit/main/modules/shopier/assets/odeme.png";
 // Order reference written by the host: kind prefix + 32 hex characters (lib/payments/merchant-oid.ts).
 const REFERENCE=/(?:sdep|sord|sgrp)[0-9a-f]{32}/i;
 

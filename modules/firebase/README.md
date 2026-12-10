@@ -1,6 +1,6 @@
 # Firebase Telefon Doğrulama
 
-Avelro Packet Seller System için telefon numarası doğrulama modülü (Firebase Authentication › Phone). Kaynak: `avelroinc/avelro-sell-kit` deposundaki `modules/firebase/` klasörü.
+Avelro Packet Seller System için telefon numarası doğrulama modülü (Firebase Authentication › Phone). Kaynak: `AvelroAgency/avelro-sell-kit` deposundaki `modules/firebase/` klasörü.
 
 - `avelro-module.json`: modül kimliği, sürüm, Host API (2) ve izinli ağ adresleri
 - `config.schema.json`: yönetim panelinde istenen bağlantı ayarları

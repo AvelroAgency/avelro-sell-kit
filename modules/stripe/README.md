@@ -1,6 +1,6 @@
 # Stripe Entegrasyonu
 
-Avelro Packet Seller System için ödeme modülü. Kaynak: `avelroinc/avelro-sell-kit` deposundaki `modules/stripe/` klasörü.
+Avelro Packet Seller System için ödeme modülü. Kaynak: `AvelroAgency/avelro-sell-kit` deposundaki `modules/stripe/` klasörü.
 
 - `avelro-module.json`: modül kimliği, sürüm, Host API (2) ve izinli ağ adresleri
 - `config.schema.json`: yönetim panelinde istenen bağlantı ayarları

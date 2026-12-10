@@ -1,6 +1,6 @@
 # Paraşüt Entegrasyonu
 
-Avelro Packet Seller System için e-fatura modülü. Kaynak: `avelroinc/avelro-sell-kit` deposundaki `modules/parasut/` klasörü.
+Avelro Packet Seller System için e-fatura modülü. Kaynak: `AvelroAgency/avelro-sell-kit` deposundaki `modules/parasut/` klasörü.
 
 - `avelro-module.json`: modül kimliği, sürüm, Host API (2) ve izinli ağ adresleri
 - `config.schema.json`: yönetim panelinde istenen bağlantı ayarları
