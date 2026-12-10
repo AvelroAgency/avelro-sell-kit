@@ -1,5 +1,5 @@
 {
-  "version": "1.1.88",
-  "notes": "- Altyapı: GitHub hesap adı AvelroAgency oldu. Güncelleme bilgisi, temalar ve modüller artık AvelroAgency/avelro-sell-kit deposundan, sistem imajı ghcr.io/avelroagency/avelro-sell adından gelir. Kullanımda bir değişiklik yoktur.\n- Shopier ödeme görseli yeni hesap adresinden yüklenir.",
-  "publishedAt": "2026-12-10T18:58:00.135Z"
+  "version": "1.1.89",
+  "notes": "- Performans: sistem imajı yaklaşık yarı boyuta indi (2,7 GB → 1,3 GB); güncellemeler daha hızlı iner ve sunucuda daha az yer kaplar.\n- Veritabanı yazma işlemleri hızlandı (SQLite WAL ile güvenli senkron ayarı, bellekte geçici tablolar).\n- Sunucuda Docker kayıtları sınırlandı; kayıt dosyaları diski doldurmaz.",
+  "publishedAt": "2026-12-10T20:07:05.451Z"
 }
