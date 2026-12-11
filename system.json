@@ -1,5 +1,5 @@
 {
-  "version": "1.1.95",
-  "notes": "- Lisans sayfaları: sayfada tek SSS alanı var. Makaledeki \"Sıkça Sorulan Sorular\" bölümü alttaki Soru - Cevap alanına taşındı; Google'a giden SSS verisi (FAQPage) artık bu alandaki yanıtlanmış sorulardan yazılıyor.\n- Sms Onay uygulama sayfaları: Soru - Cevap alanı olmadığı için SSS makalede kalıyor.",
-  "publishedAt": "2026-12-11T13:26:10.119Z"
+  "version": "1.1.96",
+  "notes": "- Av/Dashboard mobil uygulaması 1.18.18 (Ayarlar › Uygulamalar): aşağı çekip yenileme, kenardan kaydırarak geri / ileri gitme, dosya indirme ve geri tuşu artık her sayfada çalışıyor (sayfa açılırken bazen hiç kurulmuyordu).\n- Mobil uygulama: bildirim kutusu, pencere ya da menü açıkken ve yazı yazarken aşağı çekmek sayfayı yenilemiyor; yana kaydırma yenileme sayılmıyor; kenara yakın dikey kaydırma geri / ileri gitmiyor; kaydırma daha akıcı.",
+  "publishedAt": "2026-12-11T20:17:06.443Z"
 }
