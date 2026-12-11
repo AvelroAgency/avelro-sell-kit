@@ -1,5 +1,5 @@
 {
-  "version": "1.1.97",
-  "notes": "- Av/Dashboard mobil uygulaması 1.18.19 (Ayarlar › Uygulamalar): Android'de üç tuşlu gezinme çubuğu açıkken panelin alt kısmı (kaydet çubuğu, sohbet yazma alanı, menünün sonu) tuşların arkasında kalmıyor; sayfa çubuğun üstünde bitiyor.",
-  "publishedAt": "2026-12-11T21:07:51.062Z"
+  "version": "1.1.98",
+  "notes": "- Mobil uygulamada panel: alttaki yapışkan Kaydet / Sil çubuğu ve alt kenara yakın düğmeler artık yukarı kaymıyor, içeriğin üstüne binmiyor. Telefonun güvenli alan boşluğu (gezinme tuşları, durum çubuğu) uygulamada iki kez ekleniyordu.",
+  "publishedAt": "2026-12-11T21:20:34.437Z"
 }
