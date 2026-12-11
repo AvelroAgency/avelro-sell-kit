@@ -1,5 +1,5 @@
 {
-  "version": "1.1.96",
-  "notes": "- Av/Dashboard mobil uygulaması 1.18.18 (Ayarlar › Uygulamalar): aşağı çekip yenileme, kenardan kaydırarak geri / ileri gitme, dosya indirme ve geri tuşu artık her sayfada çalışıyor (sayfa açılırken bazen hiç kurulmuyordu).\n- Mobil uygulama: bildirim kutusu, pencere ya da menü açıkken ve yazı yazarken aşağı çekmek sayfayı yenilemiyor; yana kaydırma yenileme sayılmıyor; kenara yakın dikey kaydırma geri / ileri gitmiyor; kaydırma daha akıcı.",
-  "publishedAt": "2026-12-11T20:17:06.443Z"
+  "version": "1.1.97",
+  "notes": "- Av/Dashboard mobil uygulaması 1.18.19 (Ayarlar › Uygulamalar): Android'de üç tuşlu gezinme çubuğu açıkken panelin alt kısmı (kaydet çubuğu, sohbet yazma alanı, menünün sonu) tuşların arkasında kalmıyor; sayfa çubuğun üstünde bitiyor.",
+  "publishedAt": "2026-12-11T21:07:51.062Z"
 }
