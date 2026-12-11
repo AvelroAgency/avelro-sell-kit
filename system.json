@@ -1,5 +1,5 @@
 {
-  "version": "1.1.91",
-  "notes": "- Sistem Sürümü sayfası telefonda düzeltildi: Şimdi Güncelle / Yeniden Denetle düğmeleri artık Gece Güncelle satırının üstünü örtmüyor.\n- Yeni sürüm hazırken önceki güncellemenin \"Güncelleme Tamamlandı\" kutusu ve adımları artık görünmüyor.",
-  "publishedAt": "2026-12-11T07:39:29.423Z"
+  "version": "1.1.92",
+  "notes": "- Hesabım: masaüstünde Toplam Harcama tutarı artık kesilmiyor (₺5.9… yerine tam tutar); telefonda kart etiketleri iki satıra inebiliyor.\n- Sms Onay ülke listesi: masaüstü ve tablette stok sütunu genişletildi, \"3.754 bin hazır\" yazısı kesilmiyor.\n- Ücretsiz Araçlar › Gradyan Oluşturucu: sayfa artık yana kaymıyor (görünmez anahtar kutusu sayfadan taşıyordu).\n- Hizmet ve ürün yazıları: uzun bağlantılar (ör. instagram.com/p/…) satıra sığacak şekilde bölünüyor; telefonda yazı sağdan kesilmiyor.\n- Ana sayfa: telefonda dört sekmeli hızlı siparişte (Sosyal Medya, E-Pin, Lisans, Sms Onay) simge üstte, yazı tek satır; masaüstünde başlık görselin üstüne binmiyor.\n- E-Pin paketleri: telefonda \"Gelince Haber Ver\" etiketi kartın kenarından taşmıyor.\n- Lisans ürün sayfası: telefonda yol satırı tek satır, uzun ürün adı kısalıyor.\n- Panel: Site Rengi seçicisinde renk kutuları çerçeveli (koyu modda siyah kutu görünüyor); Sepet ayarında Hizmet Bedeli ipucu yazısı kısaltıldı.",
+  "publishedAt": "2026-12-11T09:17:26.368Z"
 }
