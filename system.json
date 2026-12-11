@@ -1,5 +1,5 @@
 {
-  "version": "1.1.93",
-  "notes": "- Panel › Fırsat Köşesi: telefonda kombinin hizmetleri tek satırda kesilmiyor, iki satıra sarıyor.\n- Panel › Lisans Hizmetleri ve diğer listeler: telefonda uzun ürün adları kart başlığında iki satıra iniyor.\n- Panel › Sms Onay ve Tarayıcı Bildirimleri: telefonda bölüm satırlarındaki açıklamalar iki satıra kadar tam görünüyor.\n- Panel: eski adresler (Görünüm, Sepet, Yorumlar vb.) ve bölüm yönlendirmeleri artık seçtiğin panel adresine gidiyor; adres çubuğunda /admin görünmüyor.",
-  "publishedAt": "2026-12-11T10:09:48.327Z"
+  "version": "1.1.94",
+  "notes": "- Lisans ve Sms Onay sayfaları: makalenin \"Sıkça Sorulan Sorular\" bölümü artık Google'a SSS yapılandırılmış verisi (FAQPage) olarak da gönderiliyor.\n- Socifizy: arama sonuçlarında öne çıkan 10 sayfanın (AutoCAD, Windows 10 Pro, Windows 11 Home, Office 2024 ve 2021, Duolingo Super, Semrush, WhatsApp, Amazon ve Discord Sms Onay) başlıkları, açıklamaları ve rehber yazıları yenilendi.",
+  "publishedAt": "2026-12-11T13:02:59.431Z"
 }
