@@ -1,5 +1,5 @@
 {
-  "version": "1.1.94",
-  "notes": "- Lisans ve Sms Onay sayfaları: makalenin \"Sıkça Sorulan Sorular\" bölümü artık Google'a SSS yapılandırılmış verisi (FAQPage) olarak da gönderiliyor.\n- Socifizy: arama sonuçlarında öne çıkan 10 sayfanın (AutoCAD, Windows 10 Pro, Windows 11 Home, Office 2024 ve 2021, Duolingo Super, Semrush, WhatsApp, Amazon ve Discord Sms Onay) başlıkları, açıklamaları ve rehber yazıları yenilendi.",
-  "publishedAt": "2026-12-11T13:02:59.431Z"
+  "version": "1.1.95",
+  "notes": "- Lisans sayfaları: sayfada tek SSS alanı var. Makaledeki \"Sıkça Sorulan Sorular\" bölümü alttaki Soru - Cevap alanına taşındı; Google'a giden SSS verisi (FAQPage) artık bu alandaki yanıtlanmış sorulardan yazılıyor.\n- Sms Onay uygulama sayfaları: Soru - Cevap alanı olmadığı için SSS makalede kalıyor.",
+  "publishedAt": "2026-12-11T13:26:10.119Z"
 }
