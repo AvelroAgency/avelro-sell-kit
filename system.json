@@ -1,5 +1,5 @@
 {
-  "version": "1.1.90",
-  "notes": "- Bildirim zili düzeltildi: bildirim silinince ya da okundu yapılınca panel artık kapanmıyor; tek tek silme sorunsuz çalışıyor.\n- Silinen bildirimler geri gelmiyor: sayfa arka planda yenilenirken silinenin tekrar görünmesi giderildi; silme başarısız olursa uyarı çıkıyor.\n- Aynı sorun için tekrar gelen uyarılar (sağlayıcı bakiyesi, Manuel'de bekleyen siparişler, fiyat değişikliği, haftalık SEO raporu) artık yeni satır açmıyor; mevcut satır güncellenip en üste çıkıyor. Silinen uyarı 24 saat boyunca geri gelmiyor.\n- Yeni sistem ve modül sürümleri yalnızca zilin Güncellemeler bölümünde görünüyor, ayrıca bildirim olarak tekrar etmiyor.\n- \"Sağlayıcı Hataları\" türünün adı \"Sipariş Sorunları\" oldu. Zil artık silinmemiş bütün bildirimleri gösteriyor (en fazla 100).",
-  "publishedAt": "2026-12-11T07:31:20.667Z"
+  "version": "1.1.91",
+  "notes": "- Sistem Sürümü sayfası telefonda düzeltildi: Şimdi Güncelle / Yeniden Denetle düğmeleri artık Gece Güncelle satırının üstünü örtmüyor.\n- Yeni sürüm hazırken önceki güncellemenin \"Güncelleme Tamamlandı\" kutusu ve adımları artık görünmüyor.",
+  "publishedAt": "2026-12-11T07:39:29.423Z"
 }
