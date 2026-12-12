@@ -1,5 +1,5 @@
 {
-  "version": "1.1.99",
-  "notes": "- Bildirim zili sadeleşti: yalnızca senden iş bekleyen bildirimler kalıyor. Bakiye talebi onaylandı / reddedildi, kartla bakiye yüklendi, bakiye ödemesi başarısız ve kendiliğinden onaylanan havale artık zile yazılmıyor (telefona ve tarayıcıya gitmeye devam ediyor).\n- Fatura oluşturulamadı uyarıları \"Havale ve Bakiye\" yerine \"Sistem Uyarıları\" altında geliyor (zil, telefon ve tarayıcı).\n- Yeni Sipariş Sorunları bildirimleri: müşteri düşüş bildirip telafi istenemediğinde, sağlayıcı telafiyi reddettiğinde ve lisans stoğu azaldığında / bittiğinde zile, telefona ve tarayıcıya bildirim gelir.\n- Sağlayıcıya iletilemeyen siparişin bildirimi artık \"Sipariş Ödendi\" değil \"Sipariş Sağlayıcıya İletilemedi\" başlığıyla geliyor. Sağlayıcı bildirimlerine tıklayınca doğrudan siparişin sayfası açılıyor.\n- Yeni yönetici e-postası: Sipariş Sorunu. Sipariş sorunları ana yöneticilere e-postayla da gider (saatte en fazla 10, aynı uyarı günde bir kez). Mesaj Şablonları › Yönetici'den kapatılabilir.\n- Haftalık Özet e-postası artık gerçekten gönderiliyor: her pazartesi 09.00'dan sonra geçen haftanın cirosu, sipariş sayısı, sepet ortalaması, yeni müşteri ve net kâr (önceki haftayla karşılaştırma), en çok satanlar ve bekleyen işler.",
-  "publishedAt": "2026-12-12T10:02:58.826Z"
+  "version": "1.1.100",
+  "notes": "- Sistem temizliği: tek bir siteye özel, işi bitmiş eski SEO veri düzeltmeleri ve hiçbir yerden kullanılmayan kod parçaları kaldırıldı; sistem dosyası küçüldü. Panelde ve sitede görünen bir değişiklik yok.\n- ChatGPT, Claude, Gemini, DeepSeek, DataForSEO ve Search Console modüllerinin açıklamaları güncellendi: artık kaldırılmış eski özelliklerden söz etmiyor.",
+  "publishedAt": "2026-12-12T10:23:56.079Z"
 }
