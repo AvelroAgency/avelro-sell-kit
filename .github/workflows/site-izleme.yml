@@ -1,0 +1,29 @@
+# Site izleme: yaklaşık 10 dakikada bir sitenin sağlık adresi (/api/health) ve ana sayfası denetlenir. Üç denemede de yanıt
+# alınamazsa iş başarısız olur ve GitHub hesap sahibine "workflow run failed" e-postası gönderir. Adres MONITOR_URL gizli
+# değişkenindedir (ör. https://ornek.com); tanımlı değilse iş hiçbir şey yapmadan geçer. GitHub zamanlamayı birkaç dakika geciktirebilir.
+name: Site izleme
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+permissions: {}
+concurrency: {group: site-izleme, cancel-in-progress: false}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Denetle
+        env:
+          URL: ${{ secrets.MONITOR_URL }}
+        run: |
+          [ -n "$URL" ] || { echo "MONITOR_URL tanımlı değil, atlandı."; exit 0; }
+          for i in 1 2 3; do
+            h=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "$URL/api/health" || true)
+            p=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "$URL/" || true)
+            echo "Deneme $i: sağlık $h, ana sayfa $p"
+            [ "$h" = 200 ] && [ "$p" = 200 ] && exit 0
+            sleep 30
+          done
+          echo "::error::Site yanıt vermiyor (sağlık $h, ana sayfa $p)."
+          exit 1

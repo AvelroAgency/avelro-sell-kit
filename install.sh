@@ -92,7 +92,7 @@ $network
       driver: json-file
       options: {max-size: "10m", max-file: "3"}
   updater:
-    image: docker:27-cli
+    image: docker:29-cli
     restart: unless-stopped
     working_dir: $DIR
     entrypoint: ["sh", "$DIR/updater.sh"]
