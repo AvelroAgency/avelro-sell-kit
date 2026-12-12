@@ -1,5 +1,5 @@
 {
-  "version": "1.1.103",
-  "notes": "- Ana sayfa giriş görseli telefonda ve yüksek çözünürlüklü ekranlarda artık bulanık görünmüyor: ekrana yetecek büyüklükte kopya seçiliyor, küçültülmüş kopyaların kalitesi arttı.\n- Giriş görseli için önerilen boyut 2400×1600 (yüklenen görselin gerçek genişliği kullanılıyor).",
-  "publishedAt": "2026-12-12T15:15:00.489Z"
+  "version": "1.1.104",
+  "notes": "- Yönetim paneli telefonda sadeleşti: sayfa üstünde süzgeç, arama ve düğmeler tek satırda; Ekle ve Excel'e Aktar küçük simge düğmesi oldu.\n- Genel Bakış: Tümünü Gör, Son Siparişler başlığının yanında.\n- İndirimler: Genel Kuponlar, Üyeye Özel ve Fırsat Köşesi tek sekme sırasında; tekrar eden başlık kalktı.\n- Raporlar telefonda yalnız dönem seçimiyle açılır; Başlangıç ve Bitiş \"Özel\" seçilince görünür.\n- Logo ve sekme simgesi alanlarında dosya adresi yerine görselin önizlemesi görünür.",
+  "publishedAt": "2026-12-12T19:24:13.278Z"
 }
