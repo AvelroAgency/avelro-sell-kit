@@ -1,5 +1,5 @@
 {
-  "version": "1.1.104",
-  "notes": "- Yönetim paneli telefonda sadeleşti: sayfa üstünde süzgeç, arama ve düğmeler tek satırda; Ekle ve Excel'e Aktar küçük simge düğmesi oldu.\n- Genel Bakış: Tümünü Gör, Son Siparişler başlığının yanında.\n- İndirimler: Genel Kuponlar, Üyeye Özel ve Fırsat Köşesi tek sekme sırasında; tekrar eden başlık kalktı.\n- Raporlar telefonda yalnız dönem seçimiyle açılır; Başlangıç ve Bitiş \"Özel\" seçilince görünür.\n- Logo ve sekme simgesi alanlarında dosya adresi yerine görselin önizlemesi görünür.",
-  "publishedAt": "2026-12-12T19:24:13.278Z"
+  "version": "1.1.105",
+  "notes": "- Yönetim paneli telefonda: listeler (Siparişler dışında) kart yerine tek satır; boş alanlar yazılmıyor.\n- Telefonda üstte geri düğmesi ve sayfanın adı görünüyor.\n- Sayfadaki tek listenin, üstteki seçimle aynı adı taşıyan başlık kutusu telefonda kalktı.\n- Özet kutuları telefonda yalnızca ilk sekmede (Hediye Çarkı, Hediye Kartları, Shopier, İçerik Merkezi); Canlı Destek raporu iki sütun.\n- Açma / kapama anahtarları telefonda çerçevesiz satır, anahtar sağda.\n- Bildirimler: telefonda seçilen bildirimin düzenleyicisi listenin yerine üstte açılır, Geri ile listeye dönülür.\n- Sayfa ve blog düzenleyicide metin önce, Yapay Zekâ ve SEO denetimi altında; Kaydet / Yayınla ekranın altında sabit.\n- Telefonda süzgeç düğmesindeki yazı ve sayı artık kesilmiyor.",
+  "publishedAt": "2026-12-12T20:06:39.244Z"
 }
