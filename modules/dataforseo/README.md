@@ -13,7 +13,7 @@ Avelro Packet Seller System için SEO modülü. Kaynak: `AvelroAgency/avelro-sel
 - Ara başlıklar en çok aranan sorulardan seçilir; hiç aranmayan öneriler atılır. Yazıda kalın yazılan kısa anahtar kelimeler de
   arama sayısı yüksek olanlardan seçilir.
 - Google'dan yeterli arama önerisi gelmezse ana kelime için Google Ads'in ilgili aramaları kullanılır.
-- Her istek Work/Bot canlı akışında İçerik Editörü satırı olarak görünür: kaç aramanın sayısı alındı, isteğin ücreti ve bu ayın toplamı; hata olursa nedeni.
+- Bu ayın istek sayısı, toplam ücret ve son isteğin sonucu (hata olursa nedeni) Modüller › DataForSEO'da görünür.
 - Modül kapalıysa ya da ayar yoksa yazılar yine yazılır; öneriler Google'ın kendi sırasıyla kullanılır.
 - Pazarlama › Kelime Takibi: takip edilen kelimeler Google Türkiye'de (masaüstü, ilk 100 sonuç) canlı aranır ve sitenin sırası
   kaydedilir. Her kelime günde bir kez kendiliğinden, istenirse panelden hemen kontrol edilir.
@@ -56,7 +56,7 @@ güncelleme başarısız olursa kurulu sürüm korunur. Kaldırma bağlantı aya
 
 - Kesme işareti ya da işaret içeren aramalar (ör. "instagram'da") Google Ads'in kabul ettiği biçime getirilir; bu tür bir arama artık bütün isteğin reddedilmesine yol açmaz.
 - Yeni işlem: ilgili aramalar (Google Ads önerileri, aylık arama sayısıyla). Google'dan yeterli öneri gelmediğinde kullanılır.
-- Her yanıtta isteğin ücreti döner; sistem bunu Work/Bot canlı akışına ve aylık toplama yazar. Sistem 1.0.89 ve üzeri gerekir.
+- Her yanıtta isteğin ücreti döner; sistem bunu aylık toplama yazar. Sistem 1.0.89 ve üzeri gerekir.
 
 ### 1.0.0
 

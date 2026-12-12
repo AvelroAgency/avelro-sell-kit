@@ -9,10 +9,10 @@ Avelro Packet Seller System için SEO modülü. Kaynak: `AvelroAgency/avelro-sel
 ## Ne İşe Yarar
 
 - Sitenin son 28 gündeki Google arama verisi (hangi sayfa hangi aramada kaç kez gösterildi, kaç kez tıklandı, ortalama kaçıncı sırada)
-  Work/Bot › İçerik Editörü'ne gelir.
-- İçerik Editörü Google başlığı, açıklama ve makale yazarken sayfanın gerçekten göründüğü aramaları kullanır.
+  İçerik Merkezi'ne gelir.
+- Yapay zekâ Google başlığı, açıklama ve makale yazarken sayfanın gerçekten göründüğü aramaları kullanır.
 - Google'da çok gösterilip az tıklanan sayfalar için ("Az Tıklanıyor") o aramalara göre yeni başlık ve açıklama önerir (ayda bir).
-- Modül kapalıysa ya da ayar yoksa İçerik Editörü eskisi gibi çalışır.
+- Modül kapalıysa ya da ayar yoksa İçerik Merkezi eskisi gibi çalışır.
 
 ## Kurulum
 

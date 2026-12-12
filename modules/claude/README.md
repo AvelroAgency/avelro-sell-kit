@@ -8,8 +8,8 @@ Avelro Packet Seller System için yapay zekâ modülü. Kaynak: `AvelroAgency/av
 
 ## Ne İşe Yarar
 
-- Work/Bot çalışanları Claude ile çalışabilir (İçerik Editörü yazarı, Denetçi ve diğer birimler).
-- Harcama Work/Bot'taki aylık yapay zekâ bütçesine sayılır ve çalışanın karnesine yazılır; hesapta bakiye bitince Work/Bot uyarır.
+- Modüller › Yapay Zekâ'da açıksa canlı destek temsilcileri ve makaleler Claude ile yazılabilir (temsilci başına seçilir).
+- Harcama Modüller › Yapay Zekâ'daki aylık yapay zekâ bütçesine sayılır; hesapta bakiye bitince sistem uyarır.
 
 ## Kurulum
 

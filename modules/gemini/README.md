@@ -8,9 +8,9 @@ Avelro Packet Seller System için yapay zekâ modülü. Kaynak: `AvelroAgency/av
 
 ## Ne İşe Yarar
 
-- Work/Bot › İçerik Editörü'nde Gemini yazar ya da editör olarak işe alınabilir. Diğer birimler ChatGPT ve Claude ile çalışır.
-- "Görselleri Gemini Üretsin" açıksa blog kapakları ve sitedeki yapay zekâ görselleri Gemini'yle üretilir.
-- Harcama Work/Bot'taki aylık yapay zekâ bütçesine sayılır ve çalışanın karnesine yazılır.
+- Modüller › Yapay Zekâ'da açıksa canlı destek temsilcileri ve makaleler Gemini ile yazılabilir (temsilci başına seçilir).
+- Sosyal Medya Yönetimi'nde gönderi görselleri ve videoları Gemini ile üretilebilir.
+- Harcama Modüller › Yapay Zekâ'daki aylık yapay zekâ bütçesine sayılır; hesapta bakiye bitince sistem uyarır.
 
 ## Kurulum
 

@@ -8,9 +8,9 @@ Avelro Packet Seller System için yapay zekâ modülü. Kaynak: `AvelroAgency/av
 
 ## Ne İşe Yarar
 
-- Work/Bot çalışanları ChatGPT ile çalışabilir; Sağlayıcı Kâşifi internette aramayı ChatGPT ile yapar.
-- Görsel Üretimi'nde OpenAI seçiliyse blog kapakları ve sitedeki yapay zekâ görselleri ChatGPT ile üretilir.
-- Harcama Work/Bot'taki aylık yapay zekâ bütçesine sayılır ve çalışanın karnesine yazılır; hesapta bakiye bitince Work/Bot uyarır.
+- Modüller › Yapay Zekâ'da açıksa canlı destek temsilcileri ve makaleler ChatGPT ile yazılabilir (temsilci başına seçilir).
+- Sosyal Medya Yönetimi'nde gönderi görselleri ChatGPT ile üretilebilir.
+- Harcama Modüller › Yapay Zekâ'daki aylık yapay zekâ bütçesine sayılır; hesapta bakiye bitince sistem uyarır.
 
 ## Kurulum
 

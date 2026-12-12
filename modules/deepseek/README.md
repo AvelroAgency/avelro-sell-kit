@@ -8,8 +8,8 @@ Avelro Packet Seller System için yapay zekâ modülü. Kaynak: `AvelroAgency/av
 
 ## Ne İşe Yarar
 
-- Work/Bot çalışanları DeepSeek ile çalışabilir (Sağlayıcı Kâşifi hariç her birimde). Modeller: deepseek-chat (hızlı), deepseek-reasoner (düşünen).
-- Harcama Work/Bot'taki aylık yapay zekâ bütçesine sayılır ve çalışanın karnesine yazılır; hesapta bakiye bitince Work/Bot uyarır.
+- Modüller › Yapay Zekâ'da açıksa yapay zekâ işleri DeepSeek ile yapılır. Modeller: deepseek-chat (hızlı), deepseek-reasoner (düşünen).
+- Harcama Modüller › Yapay Zekâ'daki aylık yapay zekâ bütçesine sayılır; hesapta bakiye bitince sistem uyarır.
 
 ## Kurulum
 

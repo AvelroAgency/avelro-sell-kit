@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "searchconsole",
   "name": "Google Search Console Entegrasyonu",
-  "description": "Sitenin Google aramalarındaki performansı; İçerik Editörü Google başlığı, açıklama ve makaleleri gerçek aramalara göre yazar.",
+  "description": "Sitenin Google aramalarındaki performansı; İçerik Merkezi Google başlığı, açıklama ve makaleleri gerçek aramalara göre yazar.",
   "version": "1.1.0",
   "hostApiVersion": 2,
   "category": "seo",

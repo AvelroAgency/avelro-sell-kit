@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "openai",
   "name": "ChatGPT Entegrasyonu",
-  "description": "OpenAI ChatGPT ile yazı, internette araştırma (Sağlayıcı Kâşifi), görsel üretimi ve model listesi.",
+  "description": "OpenAI ChatGPT ile yazı, görsel üretimi ve model listesi.",
   "version": "1.0.0",
   "hostApiVersion": 2,
   "category": "ai",
