@@ -1,5 +1,5 @@
 {
-  "version": "1.1.100",
-  "notes": "- Sistem temizliği: tek bir siteye özel, işi bitmiş eski SEO veri düzeltmeleri ve hiçbir yerden kullanılmayan kod parçaları kaldırıldı; sistem dosyası küçüldü. Panelde ve sitede görünen bir değişiklik yok.\n- ChatGPT, Claude, Gemini, DeepSeek, DataForSEO ve Search Console modüllerinin açıklamaları güncellendi: artık kaldırılmış eski özelliklerden söz etmiyor.",
-  "publishedAt": "2026-12-12T10:23:56.079Z"
+  "version": "1.1.101",
+  "notes": "- Yedekler artık türüne göre ayrı saklanıyor: son 7 günlük ve son 4 haftanın birer yedeği, ayrıca elle ve güncelleme öncesi alınan yedeklerden son 5'er tane. Sık güncelleme yapıldığında günlük yedekler artık silinmiyor.\n- Henüz hizmeti olmayan sosyal medya platformları vitrinde (ana sayfa, menü, hizmetler) gösterilmiyor; hizmet eklenince kendiliğinden görünür. O platformun blog kategorisi çalışmaya devam eder.",
+  "publishedAt": "2026-12-12T14:21:21.467Z"
 }
