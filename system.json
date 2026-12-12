@@ -1,5 +1,5 @@
 {
-  "version": "1.1.105",
-  "notes": "- Yönetim paneli telefonda: listeler (Siparişler dışında) kart yerine tek satır; boş alanlar yazılmıyor.\n- Telefonda üstte geri düğmesi ve sayfanın adı görünüyor.\n- Sayfadaki tek listenin, üstteki seçimle aynı adı taşıyan başlık kutusu telefonda kalktı.\n- Özet kutuları telefonda yalnızca ilk sekmede (Hediye Çarkı, Hediye Kartları, Shopier, İçerik Merkezi); Canlı Destek raporu iki sütun.\n- Açma / kapama anahtarları telefonda çerçevesiz satır, anahtar sağda.\n- Bildirimler: telefonda seçilen bildirimin düzenleyicisi listenin yerine üstte açılır, Geri ile listeye dönülür.\n- Sayfa ve blog düzenleyicide metin önce, Yapay Zekâ ve SEO denetimi altında; Kaydet / Yayınla ekranın altında sabit.\n- Telefonda süzgeç düğmesindeki yazı ve sayı artık kesilmiyor.",
-  "publishedAt": "2026-12-12T20:06:39.244Z"
+  "version": "1.1.106",
+  "notes": "- Güncelleme sayfasındaki gece otomatik güncelleme seçeneği kaldırıldı; güncellemeler yalnızca Şimdi Güncelle ile yapılır.\n- Yönetim paneli telefonda: ayar formlarındaki alanlar etiket solda, değer sağda tek satır (Sepet, E-posta Sunucusu, Hesabım, Tema, SEO, Hediye Çarkı ve diğerleri); kutular yarı yarıya küçüldü.\n- Alanın yanındaki aç / kapat anahtarı telefonda yazısız ve alanla aynı boyda.",
+  "publishedAt": "2026-12-12T20:30:31.075Z"
 }
