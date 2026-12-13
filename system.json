@@ -1,5 +1,5 @@
 {
-  "version": "1.1.117",
-  "notes": "- Instagram › İstatistikler: En Çok Erişen Gönderiler'de ölçümler kutusuz, yan yana (ör. 3 Erişim · 7 Görüntülenme); telefonda \"Görüntülenme\" artık kesilmiyor, küçük görsel başlıkla aynı hizada.\n- Takipçi Kitlesi boşken büyük boş kutu yerine kısa bir not görünür.\n- Hesap İstatistikleri telefonda üç sütun; açıklamanın sonundaki \"…\" ayrı satıra düşmüyor.",
-  "publishedAt": "2026-12-13T18:33:44.022Z"
+  "version": "1.1.118",
+  "notes": "- Yeni: Sosyal Medya Yönetimi › Medya › Seslendirme. Yazılan metin ChatGPT'nin sesli modeliyle doğal Türkçe okunur (8 ses, kadın ve erkek; okuma tarzı yazılabilir); ses dinlenir ve MP3 olarak indirilir. ChatGPT modülü açıksa görünür, harcama OpenAI hesabından düşer.",
+  "publishedAt": "2026-12-13T18:50:53.167Z"
 }
