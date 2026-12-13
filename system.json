@@ -1,5 +1,5 @@
 {
-  "version": "1.1.106",
-  "notes": "- Güncelleme sayfasındaki gece otomatik güncelleme seçeneği kaldırıldı; güncellemeler yalnızca Şimdi Güncelle ile yapılır.\n- Yönetim paneli telefonda: ayar formlarındaki alanlar etiket solda, değer sağda tek satır (Sepet, E-posta Sunucusu, Hesabım, Tema, SEO, Hediye Çarkı ve diğerleri); kutular yarı yarıya küçüldü.\n- Alanın yanındaki aç / kapat anahtarı telefonda yazısız ve alanla aynı boyda.",
-  "publishedAt": "2026-12-12T20:30:31.075Z"
+  "version": "1.1.107",
+  "notes": "- Telefonda anahtarlı alanlarda (ör. Sepet > Gönderim Zamanı) seçilen değer artık kesilmiyor.",
+  "publishedAt": "2026-12-13T13:46:36.245Z"
 }
