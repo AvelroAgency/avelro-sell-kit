@@ -1,5 +1,5 @@
 {
-  "version": "1.1.112",
-  "notes": "- Kelime Takibi sayfası baştan tasarlandı: panelin diğer sayfalarıyla aynı düzen (özet kutuları, sıra süzgeci sekmeleri, arama, Kelime Ekle ve Tümünü Kontrol Et düğmeleri, kelime listesi).\n- Kelime eklemek için Kelime Ekle düğmesi bir kart açar; her satıra bir kelime ya da virgülle birden çok kelime yazılabilir.\n- Kelimeye dokununca (masaüstünde sağ tıkla da) Şimdi Kontrol Et, Sayfayı Aç ve Takipten Çıkar seçenekleri çıkar.\n- Telefonda her kelime tek satır: sıra rozeti sağda, altında değişim, en iyi sıra ve son kontrol.\n- Kelime listesinde arama eklendi; kullanılmayan eski stiller ve kod temizlendi.",
-  "publishedAt": "2026-12-13T17:15:02.681Z"
+  "version": "1.1.113",
+  "notes": "- Ayarlar › Hesabım sayfasının alt bölümleri yeniden tasarlandı.\n- Two-Factor: üstte durum (kalkan simgesi, açık / kapalı), kapalıyken üç adım (Şifreni Yaz › Kodu Tara › Kodu Doğrula); şifre alanı ve düğme tek satırda. Açıkken yalnızca durum ve Two-Factor'ü Kapat düğmesi; basınca şifre ve kod alanları açılır. Kod alanına yalnızca 6 rakam yazılır.\n- Bildirim Zili ve Yönetici Bildirimleri tek Bildirimler kartında birleşti: üstte bu tarayıcının durumu (Aç / Deneme / Kapat), altında her tür için Zil ve Tarayıcı anahtarları yan yana. Türler emoji yerine renkli simgelerle gösterilir.\n- Telefonda tablo sığar: tür adı solda, iki anahtar sağda.",
+  "publishedAt": "2026-12-13T17:20:14.590Z"
 }
