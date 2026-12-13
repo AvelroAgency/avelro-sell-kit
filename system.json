@@ -1,5 +1,5 @@
 {
-  "version": "1.1.118",
-  "notes": "- Yeni: Sosyal Medya Yönetimi › Medya › Seslendirme. Yazılan metin ChatGPT'nin sesli modeliyle doğal Türkçe okunur (8 ses, kadın ve erkek; okuma tarzı yazılabilir); ses dinlenir ve MP3 olarak indirilir. ChatGPT modülü açıksa görünür, harcama OpenAI hesabından düşer.",
-  "publishedAt": "2026-12-13T18:50:53.167Z"
+  "version": "1.1.119",
+  "notes": "- Seslendirme, Medya sekmesinden Yeni Gönderi › Yapay Zekâ Stüdyosu'na taşındı: Üretilecek listesinden \"Seslendirme\" seçilir. Medya sekmesinde yalnızca dosyalar kalır.\n- Ses seçenekleri kısa adlarla (ör. Kadın, Doğal); telefonda kesilmiyor.",
+  "publishedAt": "2026-12-13T20:49:37.324Z"
 }
