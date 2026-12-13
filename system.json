@@ -1,5 +1,5 @@
 {
-  "version": "1.1.110",
-  "notes": "- Instagram hikâyeleri artık doldurma yapılmadan, doğrudan hikâye boyutunda (9:16, 1080x1920) üretiliyor: Gemini doğrudan 9:16 üretir; ChatGPT görseli önemli öğeler ortada kalacak şekilde 9:16'ya kırpılır.\n- \"Hikâyede de Paylaş\": gönderinin görseli hikâye için 9:16 olarak yeniden kurgulanır (Gemini; aynı konu, stil ve yazı). Gemini kapalıysa görsel tarifinden ChatGPT ile hikâye boyutunda yeniden üretilir.\n- Hikâye türündeki otomatik paylaşımda kaydın kendi görseli de 9:16 olarak yeniden kurgulanır. Hikâyeye elle seçilen farklı oranlı görsel, bulanık zemin yerine 9:16'ya kırpılarak paylaşılır.",
-  "publishedAt": "2026-12-13T15:46:46.979Z"
+  "version": "1.1.111",
+  "notes": "- İçerik Merkezi kaldırıldı: menüdeki sayfa, toplu yapay zekâ yazımı kuyruğu, Teknik SEO, Yapay Zekâ Görünürlüğü, Dizin Durumu, Konu Kümeleri ekranı ve Haftalık SEO Raporu (e-posta ve zil bildirimi) artık yok.\n- Bu özelliklere ait kayıtlar veritabanından temizlendi. Sayfa taslakları, odak kelimeler, Yapay Zekâ ile Yaz, SEO ve GEO Denetimi (Özgünlük dahil) ve Kelime Takibi aynen çalışıyor.",
+  "publishedAt": "2026-12-13T17:10:55.513Z"
 }
