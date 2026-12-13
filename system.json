@@ -1,5 +1,5 @@
 {
-  "version": "1.1.107",
-  "notes": "- Telefonda anahtarlı alanlarda (ör. Sepet > Gönderim Zamanı) seçilen değer artık kesilmiyor.",
-  "publishedAt": "2026-12-13T13:46:36.245Z"
+  "version": "1.1.108",
+  "notes": "- Instagram otomatik paylaşım: bir kural kapatılıp yeniden açılınca, kapalıyken eklenen kayıtlar artık topluca paylaşılmıyor; yalnızca açıldıktan sonra eklenenler hazırlanır.\n- Son Gün Hatırlatması kampanya bittikten sonra paylaşılmıyor: zamanı bitişten en az 30 dakika önceye çekilir; bu türde en uzun gecikme 3 saat.\n- Günlük sınır dolunca yeni kayıtlar kaybolmuyor, sınır açılınca sırayla hazırlanıyor; sınır dolduğunda günde bir kez bildirim gelir.\n- Hazırlanırken hata veren kayıt (yapay zekâ ya da görsel) 2 kez daha deneniyor; yine olmazsa bildirim gelir.\n- Instagram › Ayarlar: tek Kaydet (değişiklik olunca ekranın altında çıkar, bütün ayarları birlikte kaydeder); Bağlantı Sayfası en altta; kendi görseli olmayan türlerde gereksiz Görsel seçimi kalktı; yan yana kartlar kendi yüksekliğinde.\n- Instagram hesabı kartı yalnızca Gönderiler sekmesinde; diğer sekmelerde içerik hemen üstte başlar.\n- Yeni Gönderi: telefonda kesilen alan adları kısaldı (Alternatif Metin, Ortak Hesaplar).",
+  "publishedAt": "2026-12-13T14:24:44.911Z"
 }
