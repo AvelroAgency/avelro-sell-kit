@@ -1,5 +1,5 @@
 {
-  "version": "1.1.114",
-  "notes": "- Ayarlar › Güncelleme sayfası sadeleştirildi.\n- Tekrar eden \"Güncelleme Var\" etiketi, turuncu \"Kurulmaya Hazır\" kutusu ve ayrı Yayın Tarihi satırı kaldırıldı; tarih yeni sürüm kutusunun içinde, yedek notu düğmenin altında tek satır.\n- Yeniden Denetle düğmesi yalnızca denetim başarısız olunca görünür (sayfa açılınca zaten denetlenir).\n- Biten güncellemenin adımları ve Tamamlandı kutusu artık kalıcı durmaz.\n- Kart başlıkları sadeleşti (alt yazılar ve başlıktaki sürüm numarası yok); telefonda üst üste iki başlık görünmez.",
-  "publishedAt": "2026-12-13T17:30:13.963Z"
+  "version": "1.1.115",
+  "notes": "- Hesabım › Bildirimler kartı yeniden tasarlandı: tablo yerine tür kartları (masaüstünde 3 sütun, telefonda tek sütun). Her kartta renkli simge, tür adı, açıklama ve altta Zil ile Tarayıcı düğmeleri; açık olan düğme renkli ve tikli.\n- Zile yazılmayan türlerde (Siparişler, Canlı Destek) Zil yerine soluk \"Zile Gelmez\" yazar. Tarayıcı düğmeleri bu tarayıcıda bildirimler açılınca seçilebilir.\n- Alttaki açıklama satırı kaldırıldı.",
+  "publishedAt": "2026-12-13T17:32:51.220Z"
 }
