@@ -1,5 +1,5 @@
 {
-  "version": "1.1.116",
-  "notes": "- Instagram › Ayarlar telefon, tablet ve masaüstünde düzenlendi: model ve Simge Konumu seçimlerindeki kesik yazılar giderildi (seçimler tek satır, varsayılan model adı önde, Simge Konumu \"Otomatik\").\n- Tablette Yapay Zekâ Modelleri ve Marka Stili kartları alt alta.\n- Otomatik Paylaşım'da açılan kural tam satır kaplıyor, seçenekleri yan yana; yanında boşluk kalmıyor.",
-  "publishedAt": "2026-12-13T18:08:43.085Z"
+  "version": "1.1.117",
+  "notes": "- Instagram › İstatistikler: En Çok Erişen Gönderiler'de ölçümler kutusuz, yan yana (ör. 3 Erişim · 7 Görüntülenme); telefonda \"Görüntülenme\" artık kesilmiyor, küçük görsel başlıkla aynı hizada.\n- Takipçi Kitlesi boşken büyük boş kutu yerine kısa bir not görünür.\n- Hesap İstatistikleri telefonda üç sütun; açıklamanın sonundaki \"…\" ayrı satıra düşmüyor.",
+  "publishedAt": "2026-12-13T18:33:44.022Z"
 }
