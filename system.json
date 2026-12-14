@@ -1,5 +1,5 @@
 {
-  "version": "1.1.119",
-  "notes": "- Seslendirme, Medya sekmesinden Yeni Gönderi › Yapay Zekâ Stüdyosu'na taşındı: Üretilecek listesinden \"Seslendirme\" seçilir. Medya sekmesinde yalnızca dosyalar kalır.\n- Ses seçenekleri kısa adlarla (ör. Kadın, Doğal); telefonda kesilmiyor.",
-  "publishedAt": "2026-12-13T20:49:37.324Z"
+  "version": "1.1.120",
+  "notes": "- Yeni: Hizmet › Ek Hizmetler'de her ek hizmete kendi sağlayıcı servisi (ana ve en fazla iki yedek) bağlanabilir. Müşteri seçeneği seçince sipariş o servise gider (ör. Yabancı Beğeni); bağlı değilse seçenek yalnızca ücret ekler.\n- Hizmet sayfası, servisin kabul etmediği adetleri artık göstermiyor (ör. servis en az 5 yorum alıyorsa 1 yorum basamağı çıkmaz).\n- Tablette üst bardaki düğmeler logonun üstüne binmiyor; sepette destek düğmesi Toplam ve ödeme düğmesinin üstüne gelince saydamlaşıyor.",
+  "publishedAt": "2026-12-14T08:16:19.519Z"
 }
