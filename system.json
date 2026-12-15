@@ -1,5 +1,5 @@
 {
-  "version": "1.1.121",
-  "notes": "- Yeni: Ücretsiz araç sayfalarına kullanıcı değerlendirmesi eklendi. Ziyaretçiler 1-5 yıldız ve kısa yorum bırakabilir; yorumlar Yorumlar ekranında onaylandıktan sonra yayınlanır. Onaylı yorum varsa sayfanın yapılandırılmış verisine ortalama puan eklenir.\n- Araç makalelerine canlı kur yazılabiliyor: {{USD}}, {{EUR}}, {{USD*100}} ve {{KUR_TARIHI}} sayfa açılırken TCMB kuruyla doldurulur.\n- Telefonda makale tabloları yana kaymadan ekrana sığıyor.",
-  "publishedAt": "2026-12-14T16:09:07.239Z"
+  "version": "1.1.122",
+  "notes": "- Bildirim zili: listede yalnızca başlık ve zaman görünüyor; bildirime basınca detay aşağı doğru açılıyor (bağlantılı bildirimde Detaya Git düğmesi).\n- Bildirimi sola kaydırınca siliniyor, sağa kaydırınca okundu oluyor (masaüstünde fareyle sürükleyerek).",
+  "publishedAt": "2026-12-15T18:29:41.167Z"
 }
