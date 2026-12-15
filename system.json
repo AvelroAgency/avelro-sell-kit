@@ -1,5 +1,5 @@
 {
-  "version": "1.1.122",
-  "notes": "- Bildirim zili: listede yalnızca başlık ve zaman görünüyor; bildirime basınca detay aşağı doğru açılıyor (bağlantılı bildirimde Detaya Git düğmesi).\n- Bildirimi sola kaydırınca siliniyor, sağa kaydırınca okundu oluyor (masaüstünde fareyle sürükleyerek).",
-  "publishedAt": "2026-12-15T18:29:41.167Z"
+  "version": "1.1.123",
+  "notes": "- Bildirim zilinde açılan bildirimden Detaya Git düğmesi kaldırıldı.\n- Ücretsiz Araçlar: araç kartlarındaki etiketler (ör. Profil İstatistikleri, Hesap Performansı) artık kesilmiyor, gerekirse iki satıra iniyor.\n- Panel, tablet: Ayarlar gibi iki sütunlu sayfalar dar ekranda tek sütuna geçiyor; etiketler kelime ortasından bölünmüyor, seçim kutusundaki değer (ör. 1 Saat Sonra) kesilmiyor.\n- Panel, telefon: kart içindeki seçim kutularının değerleri (ör. Logo Türü, Gönderim Zamanı) tam görünüyor.\n- Panel listeleri: uzun ürün ve müşteri adları tablet ve masaüstünde de kesilmeden iki satıra sarıyor.",
+  "publishedAt": "2026-12-15T21:22:50.147Z"
 }
