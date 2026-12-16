@@ -1,5 +1,5 @@
 {
-  "version": "1.1.137",
-  "notes": "- Hesabım › Son Siparişler: sipariş kartının altındaki ilerleme çubuğu artık kartın içinde, kenarlardan boşluklu; kartın alt kenarına ve yuvarlak köşelerine taşmıyor.",
-  "publishedAt": "2026-12-16T15:05:59.877Z"
+  "version": "1.1.138",
+  "notes": "- Yönetim paneli menüsü düzenlendi: Duyurular İletişim'e, Kelime Takibi Site'de SEO'nun yanına, Sosyal Medya Yönetimi Pazarlama'ya taşındı.\n- Yazım Talimatı Modüller › Yapay Zekâ'dan çıkarıldı; artık İçerik › Sayfalar ve Blog'da, Yapay Zekâ ile Yaz bölümünün üstünde yüklenip değiştiriliyor (Site yetkisi olan personel de yönetebilir).",
+  "publishedAt": "2026-12-16T15:35:12.573Z"
 }
