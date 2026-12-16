@@ -1,5 +1,5 @@
 {
-  "version": "1.1.133",
-  "notes": "- Ana sayfa Giriş Alanı: slaytlar artık sabit dört değil; yönetimden yeni slayt eklenebilir, silinebilir ve sıralanabilir (mevcut slaytlar korunur).\n- Mağaza ön yüzü: karşılaştırma tablosunun başlık kutuları yuvarlak ve sütunlarla aynı hizada; sol menüde Hediye Çarkı simgesinin altındaki pembe parlama kaldırıldı.\n- Hesabım karşılama/cüzdan kartları ve diğer lacivert alanlarda sol kenarda görünen ince mavi çizgi giderildi.",
-  "publishedAt": "2026-12-16T11:25:02.303Z"
+  "version": "1.1.134",
+  "notes": "- Personel hesap tipleri: Yönetici (Personel, Güncelleme, Yedekler, Panel Adresi ve API anahtarları dışında her şey), Sipariş Editörü (siparişler, ödemeler, iade ve bakiye işlemleri, müşteriler, canlı destek), İçerik Editörü (sayfalar, blog, SEO ve site içeriği) ve Diğer (bölümler elle seçilir). Mevcut personelin yetkileri değişmez.\n- Instagram yönetimi sadeleşti: çalışmayan Mesajlar ve Keşfet sekmeleri kaldırıldı; profil kartı renkli kapak ve yuvarlak fotoğrafla yenilendi; gönderiler kart ızgarasında.\n- Mağaza üst çubuğu: sayfa değişirken hesap adının yerinde bir an Giriş Yap / Üye Ol görünmesi giderildi.\n- Yönetim paneli telefon menüsünde seçili Genel Bakış kartının solundaki ince mavi çizgi giderildi.\n- Mağazada boş durum kutuları ve benzer alanlardaki kesikli kenarlıklar düz çizgi oldu (dosya bırakma alanları hariç).\n- Kullanılmayan stiller temizlendi.",
+  "publishedAt": "2026-12-16T14:53:15.250Z"
 }
