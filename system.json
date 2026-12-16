@@ -1,5 +1,5 @@
 {
-  "version": "1.1.129",
-  "notes": "- Yönetim paneli: tablet ve geniş ekranda arka planda hafif Kokpit deseni (nokta ızgarası, ince halkalar, renk lekeleri); telefonda düz zemin.\n- Çok sekmeli şeritler (ör. Hizmetler platformları, Siparişler durumları) eşit ızgara yerine yuvarlak çipler; telefonda yana kaydırılır.\n- Telefonda geri satırı: mavi tonlu geri düğmesi, üstünde dönülecek sayfa, altında sayfanın adı. Ayarlar bölümlerinde çift geri satırı kalktı.",
-  "publishedAt": "2026-12-16T10:18:23.158Z"
+  "version": "1.1.130",
+  "notes": "- Yönetim paneli: geri düğmesi her alt sayfada bir üst sayfaya gider (ör. Güncelleme → Ayarlar, modül → Modüller, kayıt → kendi listesi).\n- Telefonda geri satırındaki üst sayfa adı ve sayfa başlığı aynı hizada.",
+  "publishedAt": "2026-12-16T10:35:54.449Z"
 }
