@@ -1,5 +1,5 @@
 {
-  "version": "1.1.151",
-  "notes": "- Telefonda ana sayfa slaytı yenilendi: görsel kartı doldurur, yazılar solda ve küçük, açıklama gizli, düğme yarı saydam.\n- Slaytın altına şerit eklendi: beyaz ok düğmeleri, ortada slaytın adı ve noktalar (dokununca o slayta geçer).\n- Bütün sayfaların giriş alanlarında telefondaki başlık, açıklama ve üst yazı küçültüldü.\n- Başlık satır sonlarında kelimelerin bitişik yazılması düzeltildi.",
-  "publishedAt": "2026-12-16T20:05:12Z"
+  "version": "1.1.153",
+  "notes": "- Telefonda slayt simgesinin yanındaki başlık bulanık arka planlı yarı saydam kutuda.\n- Üst çubuk ve alt dock kenarındaki çift renk şeridi giderildi (degrade artık kenar çizgisinin altına taşmıyor, dock'taki ikinci iç çizgi kaldırıldı).\n- Telefonda slaytların sol üstünde küçük simge kutusu ve yanında minik başlık (kapsül kaldırıldı); her slayt türünün kendi simgesi var.\n- Tamamı büyük harfle girilmiş üst yazılar telefonda cümle düzeninde gösterilir.",
+  "publishedAt": "2026-12-16T20:13:36Z"
 }
