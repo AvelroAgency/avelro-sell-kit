@@ -1,5 +1,5 @@
 {
-  "version": "1.1.136",
-  "notes": "- Mağazadaki boş durum kartları (ör. Henüz lisans satın almadın) yeni görünümde: çizgisiz, vurgu renginde yumuşak degrade zemin, silik nokta deseni, renkli daire içinde simge ve yuvarlak düğme. Tek satırlık bilgi notları (soru yok, numara yok, sonuç yok) da çizgisiz yumuşak kutu.",
-  "publishedAt": "2026-12-16T15:02:44.759Z"
+  "version": "1.1.137",
+  "notes": "- Hesabım › Son Siparişler: sipariş kartının altındaki ilerleme çubuğu artık kartın içinde, kenarlardan boşluklu; kartın alt kenarına ve yuvarlak köşelerine taşmıyor.",
+  "publishedAt": "2026-12-16T15:05:59.877Z"
 }
