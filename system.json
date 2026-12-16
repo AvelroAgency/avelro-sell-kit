@@ -1,5 +1,5 @@
 {
-  "version": "1.1.132",
-  "notes": "- Mağaza ön yüzü: ana sayfa slaytlarında karakter görselleri artık arka planı temizlenmiş hâlde lacivert zeminde; saç kenarlarında beyaz iz kalmadı, görselin altı sekme çubuğuna yumuşak geçiyor.\n- Slayt bilgi kartları sağda hizalı tek sütun, ürünlerin üstüne binmiyor; oklar sağ altta, tablet ve telefonda kaydırarak geçiliyor. Slayt 2-4 başlıkları beyaz.\n- Kokpit denetimi: sol renkli çizgiler kaldırıldı, Hesabım karşılama/cüzdan alanları lacivert, telefonda cüzdan tutarı kesilmiyor, araç sayfaları yuvarlak köşeli.",
-  "publishedAt": "2026-12-16T10:58:44.994Z"
+  "version": "1.1.133",
+  "notes": "- Ana sayfa Giriş Alanı: slaytlar artık sabit dört değil; yönetimden yeni slayt eklenebilir, silinebilir ve sıralanabilir (mevcut slaytlar korunur).\n- Mağaza ön yüzü: karşılaştırma tablosunun başlık kutuları yuvarlak ve sütunlarla aynı hizada; sol menüde Hediye Çarkı simgesinin altındaki pembe parlama kaldırıldı.\n- Hesabım karşılama/cüzdan kartları ve diğer lacivert alanlarda sol kenarda görünen ince mavi çizgi giderildi.",
+  "publishedAt": "2026-12-16T11:25:02.303Z"
 }
