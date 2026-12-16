@@ -1,5 +1,5 @@
 {
-  "version": "1.1.153",
-  "notes": "- Telefonda slayt simgesinin yanındaki başlık bulanık arka planlı yarı saydam kutuda.\n- Üst çubuk ve alt dock kenarındaki çift renk şeridi giderildi (degrade artık kenar çizgisinin altına taşmıyor, dock'taki ikinci iç çizgi kaldırıldı).\n- Telefonda slaytların sol üstünde küçük simge kutusu ve yanında minik başlık (kapsül kaldırıldı); her slayt türünün kendi simgesi var.\n- Tamamı büyük harfle girilmiş üst yazılar telefonda cümle düzeninde gösterilir.",
-  "publishedAt": "2026-12-16T20:13:36Z"
+  "version": "1.1.154",
+  "notes": "- Telefonda slayt simgesinin yanındaki başlığın arkasındaki kutu kaldırıldı; yalnızca kenarları yumuşakça kaybolan bulanıklık kaldı.",
+  "publishedAt": "2026-12-16T20:16:36Z"
 }
