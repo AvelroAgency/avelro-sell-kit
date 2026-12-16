@@ -1,5 +1,5 @@
 {
-  "version": "1.1.149",
-  "notes": "- Üst çubuk, alt bilgi ve telefondaki alt gezinme çubuğu sol menüyle aynı lacivert renkte (vitrin ve yönetim paneli, açık ve koyu tema); içlerindeki arama kutusu ve düğmeler de buna uyar.\n- Tema › Site Rengi artık bütün lacivert alanları da değiştirir: sol menü, üst çubuk, alt bilgi, hero, panelin Genel Bakış kartı ve giriş ekranı seçilen rengin koyu tonunu kullanır. Mavi seçiliyken görünüm aynıdır.",
-  "publishedAt": "2026-12-16T19:43:54.795Z"
+  "version": "1.1.150",
+  "notes": "- Telefonda alt gezinme çubuğu tek parça lacivert (dış kap ile iç çubuk artık farklı renkte değil).\n- Üst çubuktaki menü ve zil düğmeleri aynı renkte; dokunduktan sonra parlak mavide takılı kalmaz.\n- Alt bilgi sayfa renginden lacivert tona yumuşak geçer; içindeki kart yarı saydam.",
+  "publishedAt": "2026-12-16T19:54:24.277Z"
 }
