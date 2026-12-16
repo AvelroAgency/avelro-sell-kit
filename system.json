@@ -1,5 +1,5 @@
 {
-  "version": "1.1.128",
-  "notes": "- Mağaza ön yüzü Kokpit görünümünde: sol menü ve sayfaların üst kartları koyu lacivert degrade, başlık yuvarlak kart.\n- Köşeler yuvarlak (12-18 px); hızlı sipariş türleri parçalı seçim, sepette Sipariş Özeti lacivert başlıklı, ödeme seçeneklerinde sol çizgi yok.\n- Giriş ve Sipariş Sorgula sayfalarının tanıtım alanları lacivert. Yalnızca görünüm değişti; metinler, adresler ve SEO aynı.",
-  "publishedAt": "2026-12-16T09:29:51.585Z"
+  "version": "1.1.129",
+  "notes": "- Yönetim paneli: tablet ve geniş ekranda arka planda hafif Kokpit deseni (nokta ızgarası, ince halkalar, renk lekeleri); telefonda düz zemin.\n- Çok sekmeli şeritler (ör. Hizmetler platformları, Siparişler durumları) eşit ızgara yerine yuvarlak çipler; telefonda yana kaydırılır.\n- Telefonda geri satırı: mavi tonlu geri düğmesi, üstünde dönülecek sayfa, altında sayfanın adı. Ayarlar bölümlerinde çift geri satırı kalktı.",
+  "publishedAt": "2026-12-16T10:18:23.158Z"
 }
