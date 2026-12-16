@@ -1,5 +1,5 @@
 {
-  "version": "1.1.144",
-  "notes": "- Düzeltme: 1.1.134'teki stil temizliğinde bir açıklama satırının kapanışı silindiği için hizmet sayfalarının hero alanı (profil kartı, yüzen kartlar, güven satırları) ve birkaç stil uygulanmıyordu; geri getirildi. Yönetim panelinde Instagram İstatistikleri'ndeki doluluk çubuğu da düzeldi.",
-  "publishedAt": "2026-12-16T17:04:20.818Z"
+  "version": "1.1.145",
+  "notes": "- Bütün yazı alanları (yönetim paneli, giriş ekranı ve mağaza) aynı görünümde: alanın adı üstte soluk zeminli şeritte, giriş altında tek kutu; odakta şerit vurgu rengine döner. Hızlı sipariş alanları da bu görünümde.\n- Bölüm başlıklarının iki yanında uçlara doğru solan çizgiler geri geldi (telefonda üst yazının iki yanında).\n- Satın Al ve sepet onay düğmelerindeki geniş ışıma hafif gölgeye indirildi.\n- Yazı ve rehber sayfalarında Okuma Süresi / Bölüm / Yayınlandı / Paylaş şeridi giriş alanının altında ayrı, yuvarlak köşeli kart.",
+  "publishedAt": "2026-12-16T17:11:49.000Z"
 }
