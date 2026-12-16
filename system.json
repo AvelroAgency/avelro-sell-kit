@@ -1,5 +1,5 @@
 {
-  "version": "1.1.127",
-  "notes": "- Yönetim paneli: başlıktaki logonun yanında Kokpit görünümlü \"Yönetim Paneli\" rozeti; telefonda logonun altında küçük etiket.\n- Çok dar telefonlarda (360 piksel) başlıktaki logo artık kesilmiyor.",
-  "publishedAt": "2026-12-16T09:23:54.235Z"
+  "version": "1.1.128",
+  "notes": "- Mağaza ön yüzü Kokpit görünümünde: sol menü ve sayfaların üst kartları koyu lacivert degrade, başlık yuvarlak kart.\n- Köşeler yuvarlak (12-18 px); hızlı sipariş türleri parçalı seçim, sepette Sipariş Özeti lacivert başlıklı, ödeme seçeneklerinde sol çizgi yok.\n- Giriş ve Sipariş Sorgula sayfalarının tanıtım alanları lacivert. Yalnızca görünüm değişti; metinler, adresler ve SEO aynı.",
+  "publishedAt": "2026-12-16T09:29:51.585Z"
 }
