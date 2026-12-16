@@ -1,5 +1,5 @@
 {
-  "version": "1.1.125",
-  "notes": "- Yönetim paneli: sol menü, sağdaki Hızlı Erişim çubuğu, üst başlık ve telefon menüsü Kokpit görünümüne geçti (koyu lacivert yan çubuklar, yuvarlak başlık ve menü kartları).\n- Genel Bakış: üst karttaki özet şeridinin ayrı zemini kaldırıldı, kartla tek parça görünüyor.\n- 1100–1300 px ekranlarda çok sekmeli sayfaların (ör. Siparişler) sekmeleri sağda kesilmiyor, iki düzgün satıra iniyor.",
-  "publishedAt": "2026-12-16T07:57:37.392Z"
+  "version": "1.1.126",
+  "notes": "- Yönetim paneli: bildirim paneli, arama sonuçları, sağ tık menüsü ve açılır pencereler yuvarlak; bildirim paneli artık başlığa yapışmıyor.\n- Seçili menü ve liste satırlarındaki sol renk çizgisi kaldırıldı.\n- Telefonda listeler tek yuvarlak kart içinde gösteriliyor; uyarı kutuları yuvarlak.\n- Blog ve sayfa düzenleyicideki alanlar, sekmeler ve kartlar yuvarlak köşeli.",
+  "publishedAt": "2026-12-16T08:26:40.955Z"
 }
