@@ -1,5 +1,5 @@
 {
-  "version": "1.1.147",
-  "notes": "- Yönetim paneli: alanların üstündeki ad şeridi bazı yerlerde (SEO doğrulama kodları, yan yana alanlar, kart içi alanlar) yarıda kesiliyordu; artık her yerde tam genişlik.",
-  "publishedAt": "2026-12-16T17:27:19.675Z"
+  "version": "1.1.148",
+  "notes": "- Telefonda hero slayt okları dikeyde ortalandı; kenara yaslı ve düğmeye binmiyor.",
+  "publishedAt": "2026-12-16T17:40:16.032Z"
 }
