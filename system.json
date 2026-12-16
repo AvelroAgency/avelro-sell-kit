@@ -1,5 +1,5 @@
 {
-  "version": "1.1.124",
-  "notes": "- Yönetim paneli yeni Kokpit tasarımına geçti: daha yuvarlak kartlar, yuvarlak açma/kapama düğmeleri, koyu lacivert özet kartları ve her sayfada bölüm renginde simgeli başlık.\n- Ayarlar baştan tasarlandı: sistem durumu halkası, canlı bilgili kutucuklar ve Sepet ayarlarında hızlı açma/kapama; Sepet sayfasında müşterinin göreceği canlı önizleme.\n- Detay sayfaları (müşteri, kupon, hizmet, blog, e-pin vb.) geri düğmeli Kokpit başlığı aldı; tekrar eden başlıklar kaldırıldı.\n- Ek Hizmetler ve Çark Dilimleri tabloları telefonda ve tablette her kutunun üstünde kendi başlığıyla gösteriliyor; karşılaştırma tablosu telefonda iki satır.\n- Hizmetler'de çok sayıda platform sekmesi masaüstünde iki düzgün satıra iniyor; sığmayan seçim kutusu yazıları üç noktayla bitiyor.",
-  "publishedAt": "2026-12-16T07:38:34.641Z"
+  "version": "1.1.125",
+  "notes": "- Yönetim paneli: sol menü, sağdaki Hızlı Erişim çubuğu, üst başlık ve telefon menüsü Kokpit görünümüne geçti (koyu lacivert yan çubuklar, yuvarlak başlık ve menü kartları).\n- Genel Bakış: üst karttaki özet şeridinin ayrı zemini kaldırıldı, kartla tek parça görünüyor.\n- 1100–1300 px ekranlarda çok sekmeli sayfaların (ör. Siparişler) sekmeleri sağda kesilmiyor, iki düzgün satıra iniyor.",
+  "publishedAt": "2026-12-16T07:57:37.392Z"
 }
