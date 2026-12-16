@@ -1,5 +1,5 @@
 {
-  "version": "1.1.135",
-  "notes": "- Yönetim paneli giriş ekranı Kokpit düzeninde yenilendi: noktalı zemin üzerinde yuvarlak kart, lacivert degrade görsel alan, Yönetim Paneli rozeti ve Genel Bakış önizlemesi; şifre / QR seçimi yuvarlak çip, giriş düğmesi lacivert degrade. Telefonda üstte lacivert şerit ve beyaz form kartı.",
-  "publishedAt": "2026-12-16T14:57:23.133Z"
+  "version": "1.1.136",
+  "notes": "- Mağazadaki boş durum kartları (ör. Henüz lisans satın almadın) yeni görünümde: çizgisiz, vurgu renginde yumuşak degrade zemin, silik nokta deseni, renkli daire içinde simge ve yuvarlak düğme. Tek satırlık bilgi notları (soru yok, numara yok, sonuç yok) da çizgisiz yumuşak kutu.",
+  "publishedAt": "2026-12-16T15:02:44.759Z"
 }
