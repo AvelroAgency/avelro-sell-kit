@@ -1,5 +1,5 @@
 {
-  "version": "1.1.142",
-  "notes": "- Ana sayfa: Popüler Platformlar kartı kaldırıldı. Hızlı Sipariş Kutusu kapalıyken hero yalnızca kendi içeriği kadar uzar; altta boş alan kalmaz.",
-  "publishedAt": "2026-12-16T16:46:08.053Z"
+  "version": "1.1.143",
+  "notes": "- Ana sayfa hızlı sipariş kutusu önceki hâline döndü (Sosyal Medya / E-Pin & Oyun / Lisans / Sms Onay sekmeleri formun üstünde).\n- Hero slayt okları yine solda ve sağda, büyük; tablet ve telefonda da görünür.\n- Telefonda hero görselleri artık gösteriliyor: görselli slaytta görsel düğmenin altında, hızlı sipariş kutusunun üstünde ortalı; oklar görselin hizasında.",
+  "publishedAt": "2026-12-16T16:53:50.702Z"
 }
