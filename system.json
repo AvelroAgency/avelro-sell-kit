@@ -1,5 +1,5 @@
 {
-  "version": "1.1.123",
-  "notes": "- Bildirim zilinde açılan bildirimden Detaya Git düğmesi kaldırıldı.\n- Ücretsiz Araçlar: araç kartlarındaki etiketler (ör. Profil İstatistikleri, Hesap Performansı) artık kesilmiyor, gerekirse iki satıra iniyor.\n- Panel, tablet: Ayarlar gibi iki sütunlu sayfalar dar ekranda tek sütuna geçiyor; etiketler kelime ortasından bölünmüyor, seçim kutusundaki değer (ör. 1 Saat Sonra) kesilmiyor.\n- Panel, telefon: kart içindeki seçim kutularının değerleri (ör. Logo Türü, Gönderim Zamanı) tam görünüyor.\n- Panel listeleri: uzun ürün ve müşteri adları tablet ve masaüstünde de kesilmeden iki satıra sarıyor.",
-  "publishedAt": "2026-12-15T21:22:50.147Z"
+  "version": "1.1.124",
+  "notes": "- Yönetim paneli yeni Kokpit tasarımına geçti: daha yuvarlak kartlar, yuvarlak açma/kapama düğmeleri, koyu lacivert özet kartları ve her sayfada bölüm renginde simgeli başlık.\n- Ayarlar baştan tasarlandı: sistem durumu halkası, canlı bilgili kutucuklar ve Sepet ayarlarında hızlı açma/kapama; Sepet sayfasında müşterinin göreceği canlı önizleme.\n- Detay sayfaları (müşteri, kupon, hizmet, blog, e-pin vb.) geri düğmeli Kokpit başlığı aldı; tekrar eden başlıklar kaldırıldı.\n- Ek Hizmetler ve Çark Dilimleri tabloları telefonda ve tablette her kutunun üstünde kendi başlığıyla gösteriliyor; karşılaştırma tablosu telefonda iki satır.\n- Hizmetler'de çok sayıda platform sekmesi masaüstünde iki düzgün satıra iniyor; sığmayan seçim kutusu yazıları üç noktayla bitiyor.",
+  "publishedAt": "2026-12-16T07:38:34.641Z"
 }
