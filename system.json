@@ -1,5 +1,5 @@
 {
-  "version": "1.1.155",
-  "notes": "- Duyuru (bildirim) paneli üst çubukla aynı lacivert degradeye geçti; sayı kapsülü ve simge kutuları yarı saydam beyaz, ayırıcılar ve tarihler soluk beyaz.",
-  "publishedAt": "2026-12-16T20:18:57Z"
+  "version": "1.1.154",
+  "notes": "- Telefonda slayt simgesinin yanındaki başlığın arkasındaki kutu kaldırıldı; yalnızca kenarları yumuşakça kaybolan bulanıklık kaldı.",
+  "publishedAt": "2026-12-16T20:16:36Z"
 }
