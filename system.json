@@ -1,5 +1,5 @@
 {
-  "version": "1.1.130",
-  "notes": "- Yönetim paneli: geri düğmesi her alt sayfada bir üst sayfaya gider (ör. Güncelleme → Ayarlar, modül → Modüller, kayıt → kendi listesi).\n- Telefonda geri satırındaki üst sayfa adı ve sayfa başlığı aynı hizada.",
-  "publishedAt": "2026-12-16T10:35:54.449Z"
+  "version": "1.1.131",
+  "notes": "- Yönetim paneli: üst başlık çevresindeki koyu şerit kaldırıldı; arka plan deseni başlığın arkasında başlamıyor, kaydırınca içerik başlığın üstünde görünmüyor.",
+  "publishedAt": "2026-12-16T10:45:48.481Z"
 }
