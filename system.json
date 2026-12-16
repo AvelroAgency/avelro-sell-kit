@@ -1,5 +1,5 @@
 {
-  "version": "1.1.131",
-  "notes": "- Yönetim paneli: üst başlık çevresindeki koyu şerit kaldırıldı; arka plan deseni başlığın arkasında başlamıyor, kaydırınca içerik başlığın üstünde görünmüyor.",
-  "publishedAt": "2026-12-16T10:45:48.481Z"
+  "version": "1.1.132",
+  "notes": "- Mağaza ön yüzü: ana sayfa slaytlarında karakter görselleri artık arka planı temizlenmiş hâlde lacivert zeminde; saç kenarlarında beyaz iz kalmadı, görselin altı sekme çubuğuna yumuşak geçiyor.\n- Slayt bilgi kartları sağda hizalı tek sütun, ürünlerin üstüne binmiyor; oklar sağ altta, tablet ve telefonda kaydırarak geçiliyor. Slayt 2-4 başlıkları beyaz.\n- Kokpit denetimi: sol renkli çizgiler kaldırıldı, Hesabım karşılama/cüzdan alanları lacivert, telefonda cüzdan tutarı kesilmiyor, araç sayfaları yuvarlak köşeli.",
+  "publishedAt": "2026-12-16T10:58:44.994Z"
 }
