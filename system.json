@@ -1,5 +1,5 @@
 {
-  "version": "1.1.141",
-  "notes": "- Ana sayfa: Hızlı Sipariş Kutusu kapatıldığında (Anasayfa › Giriş Alanı) hero artık altta boş alan bırakmıyor; formun yerine hero'nun altına Popüler Platformlar kartı biniyor (ilk 7 platform simge ve adıyla, sonda Tümü). Telefonda 4 sütun, masaüstünde tek sıra.",
-  "publishedAt": "2026-12-16T16:36:19.963Z"
+  "version": "1.1.142",
+  "notes": "- Ana sayfa: Popüler Platformlar kartı kaldırıldı. Hızlı Sipariş Kutusu kapalıyken hero yalnızca kendi içeriği kadar uzar; altta boş alan kalmaz.",
+  "publishedAt": "2026-12-16T16:46:08.053Z"
 }
