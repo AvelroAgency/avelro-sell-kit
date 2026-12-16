@@ -1,5 +1,5 @@
 {
-  "version": "1.1.138",
-  "notes": "- Yönetim paneli menüsü düzenlendi: Duyurular İletişim'e, Kelime Takibi Site'de SEO'nun yanına, Sosyal Medya Yönetimi Pazarlama'ya taşındı.\n- Yazım Talimatı Modüller › Yapay Zekâ'dan çıkarıldı; artık İçerik › Sayfalar ve Blog'da, Yapay Zekâ ile Yaz bölümünün üstünde yüklenip değiştiriliyor (Site yetkisi olan personel de yönetebilir).",
-  "publishedAt": "2026-12-16T15:35:12.573Z"
+  "version": "1.1.139",
+  "notes": "- Açık tema göz yormasın diye yumuşatıldı: zemin tam beyaz yerine açık gri-mavi, kartlar kırık beyaz; yazılar, çizgiler ve gölgeler bir tık yumuşak, panel arka planındaki nokta deseni daha silik. Koyu tema değişmedi.\n- Tümünü Gör ve benzeri bağlantı düğmeleri (panel kart başlıkları, Hesabım bölüm başlıkları) yuvarlak çip görünümünde: vurgu renginde yumuşak zemin, ok dolu daire içinde.",
+  "publishedAt": "2026-12-16T15:49:26.532Z"
 }
