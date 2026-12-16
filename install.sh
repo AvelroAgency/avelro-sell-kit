@@ -117,8 +117,11 @@ cat > updater.sh <<'EOF'
 #!/bin/sh
 # Avelro güncelleyici: /data/update/request görünce sistem imajını indirir ve uygulamayı yeniden başlatır; sonucu status.json'a yazar.
 # heartbeat: uygulama güncelleyicinin çalıştığını buradan anlar. Kurulum betiği bu dosyayı her çalıştığında yeniden yazar.
+# Ön indirme: 10 dakikada bir yeni imaj sessizce indirilir (çalışan uygulamaya dokunulmaz). Güncelle'ye basıldığında imaj çoğu zaman
+# hazırdır; güncelleme yalnızca yeniden başlatma kadar sürer. Değişiklik yoksa yalnızca küçük bir sürüm sorgusu yapılır.
 mkdir -p /data/update && chown 1000:1000 /data/update 2>/dev/null
 status(){ printf '{"state":"%s","message":"%s","at":"%s"}' "$1" "$2" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > /data/update/status.json; chmod 644 /data/update/status.json; }
+tick=0
 while true; do
  date +%s > /data/update/heartbeat
  if [ -f /data/update/request ]; then
@@ -130,7 +133,12 @@ while true; do
   else
    status error "$(tail -n 3 /tmp/update.log | tr '"\n\\' "'  " | cut -c1-300)"
   fi
+  tick=0
+ elif [ "$tick" -ge 120 ]; then
+  tick=0
+  docker compose pull -q app > /tmp/prefetch.log 2>&1 || true
  fi
+ tick=$((tick+1))
  sleep 5
 done
 EOF
@@ -147,6 +155,8 @@ if [ -f app.env ] && [ -f compose.yaml ]; then
  write_updater; write_compose
  docker compose pull -q || die "İmaj indirilemedi. GitHub tokenının süresi dolmuş olabilir: docker login ghcr.io komutuyla yeniden giriş yapın."
  docker compose up -d --remove-orphans
+ # Güncelleyici yeni yazılan updater.sh'ı okusun diye yeniden başlatılır (uygulamaya dokunmaz).
+ docker compose restart updater >/dev/null 2>&1 || true
  docker image prune -f >/dev/null 2>&1 || true
  ok "Güncelleme tamamlandı"
  exit 0
