@@ -1,5 +1,5 @@
 {
-  "version": "1.1.126",
-  "notes": "- Yönetim paneli: bildirim paneli, arama sonuçları, sağ tık menüsü ve açılır pencereler yuvarlak; bildirim paneli artık başlığa yapışmıyor.\n- Seçili menü ve liste satırlarındaki sol renk çizgisi kaldırıldı.\n- Telefonda listeler tek yuvarlak kart içinde gösteriliyor; uyarı kutuları yuvarlak.\n- Blog ve sayfa düzenleyicideki alanlar, sekmeler ve kartlar yuvarlak köşeli.",
-  "publishedAt": "2026-12-16T08:26:40.955Z"
+  "version": "1.1.127",
+  "notes": "- Yönetim paneli: başlıktaki logonun yanında Kokpit görünümlü \"Yönetim Paneli\" rozeti; telefonda logonun altında küçük etiket.\n- Çok dar telefonlarda (360 piksel) başlıktaki logo artık kesilmiyor.",
+  "publishedAt": "2026-12-16T09:23:54.235Z"
 }
