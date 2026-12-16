@@ -1,5 +1,5 @@
 {
-  "version": "1.1.146",
-  "notes": "- Blog ve rehber yazıları: \"Sık Sorulan Sorular\" başlıklı bölüm de (yalnızca \"Sıkça Sorulan Sorular\" ve \"SSS\" değil) yazının sonunda açılır-kapanır soru listesi olarak gösterilir.\n- Açık tema bir kademe daha koyulaştırıldı: zemin ve kartlar daha gri, yazı ve çizgiler buna göre ayarlandı.",
-  "publishedAt": "2026-12-16T17:16:05.879Z"
+  "version": "1.1.147",
+  "notes": "- Yönetim paneli: alanların üstündeki ad şeridi bazı yerlerde (SEO doğrulama kodları, yan yana alanlar, kart içi alanlar) yarıda kesiliyordu; artık her yerde tam genişlik.",
+  "publishedAt": "2026-12-16T17:27:19.675Z"
 }
