@@ -1,5 +1,5 @@
 {
-  "version": "1.1.164",
-  "notes": "- Ana sayfa slaytlarında masaüstünde üst başlık iki satırlık blok: üstte slaytın adı (küçük, büyük harf), altta üst başlık metni; ikisi simge kutusunun yüksekliğinde ve sola yaslı. Telefon ve tablet değişmedi.",
-  "publishedAt": "2026-12-17T10:53:50Z"
+  "version": "1.1.165",
+  "notes": "- Ana sayfa slaytlarında başlığın altındaki açıklama üç ekranda da gösterilmiyor (masaüstü dahil).\n- Yönetim › Giriş Alanı: \"Açıklama\" alanı kaldırıldı (kayıtlı metinler silinmedi); \"Slayt Adı\" alt şeritte ve masaüstünde üst başlığın üst satırında görünür; önizleme iki satırlık üst başlıkla güncellendi.",
+  "publishedAt": "2026-12-17T11:00:30Z"
 }
