@@ -1,5 +1,5 @@
 {
-  "version": "1.1.161",
-  "notes": "- Telefonda ve tablette ana sayfadaki Sms Onay ve Üyelik bölümlerinin ekrandan taşması düzeltildi (uygulama şeridi yalnızca kendi kartı içinde yana kayar).",
-  "publishedAt": "2026-12-17T09:42:13Z"
+  "version": "1.1.162",
+  "notes": "- Ana sayfa slaytları masaüstünde yeni düzende: görsel sağ yarıyı kenara kadar doldurur ve sola doğru karışır; üst başlığın simgesi kartın sol kenarına yapışık beyaz kapsülde; başlığın altında açıklama; alt satırda üst üste binen platform/oyun/uygulama logoları, düğme ve toplam sayı (ör. \"12+ Platform\"); slayt şeridi sağ altta kompakt kapsül. Telefon ve tablet düzeni değişmedi.\n- Yönetim › Giriş Alanı: \"Açıklama (Masaüstünde Görünür)\" alanı geri geldi.",
+  "publishedAt": "2026-12-17T10:41:46Z"
 }
