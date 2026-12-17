@@ -1,5 +1,5 @@
 {
-  "version": "1.1.167",
-  "notes": "- Açık temada sol menü ve hızlı menüdeki renkli simgeler (yönetim paneli ve ön yüz) artık soluk değil: simge kategori renginin canlı koyu tonunda, kutu açık tonunda ve ince renkli çerçeveli; seçili ve üzerine gelinen öğe dolu renk.",
-  "publishedAt": "2026-12-17T11:31:15Z"
+  "version": "1.1.168",
+  "notes": "- Açık tema zemini gri yerine site renginin çok hafif tonunu taşıyan kırık beyaz; kartlar neredeyse beyaz, çizgi ve gölgeler kartları zeminden ayıracak kadar belirgin.\n- Yönetim › Genel Bakış: açık temada karşılama kartındaki istatistik şeridinin köşelerindeki çift (kalın) çerçeve giderildi.",
+  "publishedAt": "2026-12-17T11:53:31Z"
 }
