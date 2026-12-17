@@ -1,5 +1,5 @@
 {
-  "version": "1.1.162",
-  "notes": "- Ana sayfa slaytları masaüstünde yeni düzende: görsel sağ yarıyı kenara kadar doldurur ve sola doğru karışır; üst başlığın simgesi kartın sol kenarına yapışık beyaz kapsülde; başlığın altında açıklama; alt satırda üst üste binen platform/oyun/uygulama logoları, düğme ve toplam sayı (ör. \"12+ Platform\"); slayt şeridi sağ altta kompakt kapsül. Telefon ve tablet düzeni değişmedi.\n- Yönetim › Giriş Alanı: \"Açıklama (Masaüstünde Görünür)\" alanı geri geldi.",
-  "publishedAt": "2026-12-17T10:41:46Z"
+  "version": "1.1.163",
+  "notes": "- Ana sayfa slaytlarında masaüstündeki üst başlık simgesi yeni tasarımda: kartın içinde, site renginden mora degradeli yuvarlak köşeli kutu (ince çerçeve ve rengin parıltısıyla).",
+  "publishedAt": "2026-12-17T10:48:35Z"
 }
