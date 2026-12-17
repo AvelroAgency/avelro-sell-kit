@@ -1,5 +1,5 @@
 {
-  "version": "1.1.159",
-  "notes": "- Yönetim paneli açık temada da lacivertsiz: üst çubuk, sol menü, hızlı menü, telefon menüsündeki seçili kart, Genel Bakış karşılama alanı ve istatistik şeritleri, kaydet çubuğu ve çok sekmeli sayfalardaki seçili sekme açık zemine döndü; içlerindeki yazılar koyu tonda. Logonun açık tema sürümü görünür. Koyu tema değişmedi.\n- Ön yüzde açık temadaki ikincil açık mavi yazı tonları koyu tona çevrildi.",
-  "publishedAt": "2026-12-17T06:44:52Z"
+  "version": "1.1.160",
+  "notes": "- Ana sayfa Sms Onay bölümü yeni düzende: site rengi tonlu kartta bildirim görünümünde doğrulama kodu, yatay üç adım ve Numara Al; yanında Popüler Uygulamalar çipleri (telefonda iki satır yana kayar).\n- Ana sayfa Üyelik bölümü yeni düzende: bonus rozeti, kazanç kutuları ve düğmeler; yanında kredi kartı görünümünde bakiye kartı ve örnek siparişler (telefonda kart üstte, kısa düzen).\n- Açık temada slaytın simge kutusu, düğmesi ve alt şeridi gri yerine buzlu beyaz.",
+  "publishedAt": "2026-12-17T09:10:53Z"
 }
