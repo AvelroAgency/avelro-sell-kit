@@ -1,5 +1,5 @@
 {
-  "version": "1.1.160",
-  "notes": "- Ana sayfa Sms Onay bölümü yeni düzende: site rengi tonlu kartta bildirim görünümünde doğrulama kodu, yatay üç adım ve Numara Al; yanında Popüler Uygulamalar çipleri (telefonda iki satır yana kayar).\n- Ana sayfa Üyelik bölümü yeni düzende: bonus rozeti, kazanç kutuları ve düğmeler; yanında kredi kartı görünümünde bakiye kartı ve örnek siparişler (telefonda kart üstte, kısa düzen).\n- Açık temada slaytın simge kutusu, düğmesi ve alt şeridi gri yerine buzlu beyaz.",
-  "publishedAt": "2026-12-17T09:10:53Z"
+  "version": "1.1.161",
+  "notes": "- Telefonda ve tablette ana sayfadaki Sms Onay ve Üyelik bölümlerinin ekrandan taşması düzeltildi (uygulama şeridi yalnızca kendi kartı içinde yana kayar).",
+  "publishedAt": "2026-12-17T09:42:13Z"
 }
