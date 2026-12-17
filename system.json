@@ -1,5 +1,5 @@
 {
-  "version": "1.1.166",
-  "notes": "- Masaüstünde slaytın üst başlığı: iki satır birbirine yakın ve simge kutusunun ortasına hizalı; yazılar büyüdü (slayt adı 13 px, üst başlık 18 px).",
-  "publishedAt": "2026-12-17T11:10:40Z"
+  "version": "1.1.167",
+  "notes": "- Açık temada sol menü ve hızlı menüdeki renkli simgeler (yönetim paneli ve ön yüz) artık soluk değil: simge kategori renginin canlı koyu tonunda, kutu açık tonunda ve ince renkli çerçeveli; seçili ve üzerine gelinen öğe dolu renk.",
+  "publishedAt": "2026-12-17T11:31:15Z"
 }
