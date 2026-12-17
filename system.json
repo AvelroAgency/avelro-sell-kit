@@ -1,5 +1,5 @@
 {
-  "version": "1.1.165",
-  "notes": "- Ana sayfa slaytlarında başlığın altındaki açıklama üç ekranda da gösterilmiyor (masaüstü dahil).\n- Yönetim › Giriş Alanı: \"Açıklama\" alanı kaldırıldı (kayıtlı metinler silinmedi); \"Slayt Adı\" alt şeritte ve masaüstünde üst başlığın üst satırında görünür; önizleme iki satırlık üst başlıkla güncellendi.",
-  "publishedAt": "2026-12-17T11:00:30Z"
+  "version": "1.1.166",
+  "notes": "- Masaüstünde slaytın üst başlığı: iki satır birbirine yakın ve simge kutusunun ortasına hizalı; yazılar büyüdü (slayt adı 13 px, üst başlık 18 px).",
+  "publishedAt": "2026-12-17T11:10:40Z"
 }
