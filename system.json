@@ -1,5 +1,5 @@
 {
-  "version": "1.1.163",
-  "notes": "- Ana sayfa slaytlarında masaüstündeki üst başlık simgesi yeni tasarımda: kartın içinde, site renginden mora degradeli yuvarlak köşeli kutu (ince çerçeve ve rengin parıltısıyla).",
-  "publishedAt": "2026-12-17T10:48:35Z"
+  "version": "1.1.164",
+  "notes": "- Ana sayfa slaytlarında masaüstünde üst başlık iki satırlık blok: üstte slaytın adı (küçük, büyük harf), altta üst başlık metni; ikisi simge kutusunun yüksekliğinde ve sola yaslı. Telefon ve tablet değişmedi.",
+  "publishedAt": "2026-12-17T10:53:50Z"
 }
