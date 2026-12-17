@@ -1,5 +1,5 @@
 {
-  "version": "1.1.154",
-  "notes": "- Telefonda slayt simgesinin yanındaki başlığın arkasındaki kutu kaldırıldı; yalnızca kenarları yumuşakça kaybolan bulanıklık kaldı.",
-  "publishedAt": "2026-12-16T20:16:36Z"
+  "version": "1.1.157",
+  "notes": "- Platform kartları her ekranda yatay ve kompakt: solda logo, yanında ad, altında hizmet sayısı, en sağda yuvarlak kutuda ok.\n- Güncelleme ekranında \"Güncelleme Tamamlandı\" katmanının karttan taşması düzeltildi.\n- Yönetim panelinde üst çubuğun çift renkli kenarı giderildi; menü ve çubuk düğmeleri yarı saydam beyaz.\n- Duyuru (bildirim) paneli üst çubukla aynı lacivert degradeye geçti; sayı kapsülü ve simge kutuları yarı saydam beyaz, ayırıcılar ve tarihler soluk beyaz.\n- Karşılaştırma tablosunda Socifizy sütunu satırlarla aynı tonda, satır ayırıcıları bu sütunda da sürüyor.\n- Alt bilgi kartı dolu lacivert; açık temadaki soluk gri yıkama giderildi.",
+  "publishedAt": "2026-12-17T04:24:42Z"
 }
