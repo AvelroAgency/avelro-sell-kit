@@ -1,5 +1,5 @@
 {
-  "version": "1.1.168",
-  "notes": "- Açık tema zemini gri yerine site renginin çok hafif tonunu taşıyan kırık beyaz; kartlar neredeyse beyaz, çizgi ve gölgeler kartları zeminden ayıracak kadar belirgin.\n- Yönetim › Genel Bakış: açık temada karşılama kartındaki istatistik şeridinin köşelerindeki çift (kalın) çerçeve giderildi.",
-  "publishedAt": "2026-12-17T11:53:31Z"
+  "version": "1.1.169",
+  "notes": "- Açık tema zemini neredeyse beyaz oldu (site renginin çok hafif tonuyla); kartlar, header, dock ve yan menüler tam beyaz, ince açık çerçeve ve çok hafif gölgeyle.\n- Yönetim paneli açık temada aynı zemini kullanıyor.",
+  "publishedAt": "2026-12-19T05:19:49Z"
 }
