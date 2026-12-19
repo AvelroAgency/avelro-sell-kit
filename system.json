@@ -1,5 +1,5 @@
 {
-  "version": "1.1.173",
-  "notes": "- Site teması 3 ekrana tek ayrımla bağlandı: Telefon 0–599 px, Tablet 600–1023 px, Masaüstü 1024 px ve üstü. Önceden 9 farklı sınır (560, 640, 760, 900, 1000, 1080, 1180…) vardı; 600–760 px arası ekranlar artık tablet görünümünü, 1024–1080 px arası ekranlar masaüstü görünümünü alıyor. Telefon (390), tablet (820) ve masaüstü (1366) görünümleri aynen korunuyor.\n- Koyu temada telefon ve tablette slayt şeridindeki beyaz ışıma ve çizgi giderildi.",
-  "publishedAt": "2026-12-19T15:14:47Z"
+  "version": "1.1.174",
+  "notes": "- Sayfa geçişleri: site içinde sayfa değiştirirken yeni sayfanın içeriği hafifçe belirip yerine oturuyor (önceden Chrome ve Safari'de animasyonsuz değişiyordu); header, alt menü ve yan menü sabit kalıyor. Hareketi azalt ayarında kapalı.\n- Giriş alanı (hero) üst yazısı telefon ve tablette de masaüstüyle aynı: degradeli simge kutusu, yanında iki satır (üstte slayt adı, altta yönetimde yazılan üst başlık).\n- Tema dosyası sadeleştirildi: hiçbir ekranda etkisi olmayan 330 bildirim silindi; hero, header ve alt menü kuralları ekran ekran (genel, telefon, tablet, masaüstü) tek bölümde toplandı. Görünüm değişmedi.\n- Yönetim paneli de 3 ekran düzenine geçti (telefon 0–599, tablet 600–1023, masaüstü 1024+).\n- Otomatik kontroller: standart dışı ekran sınırı testlerde hata veriyor; tema değişince ekran taraması kendiliğinden çalışıp telefon, tablet ve masaüstünde taşma arıyor.",
+  "publishedAt": "2026-12-19T18:50:08Z"
 }
