@@ -1,5 +1,5 @@
 {
-  "version": "1.1.175",
-  "notes": "- Hesabım: kimlik kartının üstündeki renkli kapak (masaüstünde bant, telefon ve tablette ince şerit) kaldırıldı; kart sade.\n- Yönetim › Genel Bakış: sipariş azken Son Siparişler satırları ekranı doldurmak için uzamıyor; kart menüyle hizalı kalıyor.\n- Yönetim düzenleyicileri: görsel alanları (ör. Giriş Alanı › Simge Görseli, Görsel) alt alta, adres kutusu tam genişlik; önizleme kaydırırken ekranda sabit.\n- Yönetim paneli stilleri sadeleştirildi: aynı seçici için yazılıp sonradan aynen ezilen 179 bildirim silindi (görünüm değişmez); telefonda üst çubuğun köşe yuvarlaklığı korunuyor.",
-  "publishedAt": "2026-12-19T19:04:05Z"
+  "version": "1.1.176",
+  "notes": "- Hız: temada hiçbir yerde kullanılmayan 179 kural (eski üyelik ve SMS kartları, kullanılmayan önizleme kartı) silindi; yalnız anasayfada kullanılan kartların stilleri anasayfa parçasına taşındı. Her sayfada yüklenen çekirdek stil 470 KB'tan 439 KB'a indi.\n- Okunabilirlik: alt bilgi kartında logo açık temada da açık renkli; makale ipucu etiketi, koyu temada alt sayfa başlıklarındaki vurgulu kelimeler ve yol izi, renkli zemindeki kapsüller, Bağlantı Gir düğmesi, marka renkli düğmeler, oyun bilgi çipi ve hero slayt adı daha okunur; koyu temada soluk yazı tonu biraz açıldı.",
+  "publishedAt": "2026-12-19T19:31:07Z"
 }
