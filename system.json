@@ -1,5 +1,5 @@
 {
-  "version": "1.1.170",
-  "notes": "- Açık temada anasayfa bölümleri sırayla tam genişlik, site renginden çok hafif tonlu şeritlerde; bölüm sırası değişse de düzen korunur.\n- Açık temada kart gölgeleri biraz belirginleşti; üzerine gelince kartlar daha net yükseliyor.",
-  "publishedAt": "2026-12-19T05:29:10Z"
+  "version": "1.1.171",
+  "notes": "- Yönetim › Ana Sayfa › Giriş Alanı: her slaytta simge (listeden seçme ya da görsel yükleme), simgenin yanındaki iki satırlık üst yazı (üst ve alt satır ayrı ayrı), alt satırdaki logolar (otomatik, kendi logoların ya da gizli) ve sayı (otomatik, elle yazılan ya da gizli; yazısı değiştirilebilir) ayarlanabiliyor; önizleme bunları gösteriyor.\n- Giriş alanındaki oyun ve uygulama logoları kendi marka renginde görünüyor (beyaz zeminde kayboluyordu).",
+  "publishedAt": "2026-12-19T14:32:10Z"
 }
