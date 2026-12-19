@@ -1,5 +1,5 @@
 {
-  "version": "1.1.172",
-  "notes": "- Giriş alanında simgenin yanındaki alt satır yönetimde yazıldığı gibi görünüyor (büyük harf artık küçültülmüyor); varsayılan yazılar normal yazıma çevrildi.\n- Masaüstünde giriş görseli kırpılmadan bütünüyle gösteriliyor; dikey görsellerde baş üstten kesilmiyor.",
-  "publishedAt": "2026-12-19T14:39:33Z"
+  "version": "1.1.173",
+  "notes": "- Site teması 3 ekrana tek ayrımla bağlandı: Telefon 0–599 px, Tablet 600–1023 px, Masaüstü 1024 px ve üstü. Önceden 9 farklı sınır (560, 640, 760, 900, 1000, 1080, 1180…) vardı; 600–760 px arası ekranlar artık tablet görünümünü, 1024–1080 px arası ekranlar masaüstü görünümünü alıyor. Telefon (390), tablet (820) ve masaüstü (1366) görünümleri aynen korunuyor.\n- Koyu temada telefon ve tablette slayt şeridindeki beyaz ışıma ve çizgi giderildi.",
+  "publishedAt": "2026-12-19T15:14:47Z"
 }
