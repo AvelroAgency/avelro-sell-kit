@@ -1,5 +1,5 @@
 {
-  "version": "1.1.176",
-  "notes": "- Hız: temada hiçbir yerde kullanılmayan 179 kural (eski üyelik ve SMS kartları, kullanılmayan önizleme kartı) silindi; yalnız anasayfada kullanılan kartların stilleri anasayfa parçasına taşındı. Her sayfada yüklenen çekirdek stil 470 KB'tan 439 KB'a indi.\n- Okunabilirlik: alt bilgi kartında logo açık temada da açık renkli; makale ipucu etiketi, koyu temada alt sayfa başlıklarındaki vurgulu kelimeler ve yol izi, renkli zemindeki kapsüller, Bağlantı Gir düğmesi, marka renkli düğmeler, oyun bilgi çipi ve hero slayt adı daha okunur; koyu temada soluk yazı tonu biraz açıldı.",
-  "publishedAt": "2026-12-19T19:31:07Z"
+  "version": "1.1.177",
+  "notes": "- Anasayfa (telefon): kaydırırken sayfanın kendiliğinden Üye Ol bölümüne çekilmesi düzeldi. Sebep Popüler Oyunlar'daki dikey kart destesiydi; oyunlar telefonda artık yatay kaydırılan şeritte.\n- Tema düzeni: alt bilgi, hızlı sipariş, sepet, blog, sıkça sorulanlar ve zigzag anlatım kuralları dağınık yerlerden kendi bölümlerine toplandı (ekran sırasıyla: genel, telefon, tablet, masaüstü). 102 görünümde iki temada görünüm farkı yok.\n- Açık tema telefonda giriş alanının üst yazısı daha okunur.",
+  "publishedAt": "2026-12-19T20:56:44Z"
 }
