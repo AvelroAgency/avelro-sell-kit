@@ -1,5 +1,5 @@
 {
-  "version": "1.1.169",
-  "notes": "- Açık tema zemini neredeyse beyaz oldu (site renginin çok hafif tonuyla); kartlar, header, dock ve yan menüler tam beyaz, ince açık çerçeve ve çok hafif gölgeyle.\n- Yönetim paneli açık temada aynı zemini kullanıyor.",
-  "publishedAt": "2026-12-19T05:19:49Z"
+  "version": "1.1.170",
+  "notes": "- Açık temada anasayfa bölümleri sırayla tam genişlik, site renginden çok hafif tonlu şeritlerde; bölüm sırası değişse de düzen korunur.\n- Açık temada kart gölgeleri biraz belirginleşti; üzerine gelince kartlar daha net yükseliyor.",
+  "publishedAt": "2026-12-19T05:29:10Z"
 }
