@@ -1,5 +1,5 @@
 {
-  "version": "1.1.174",
-  "notes": "- Sayfa geçişleri: site içinde sayfa değiştirirken yeni sayfanın içeriği hafifçe belirip yerine oturuyor (önceden Chrome ve Safari'de animasyonsuz değişiyordu); header, alt menü ve yan menü sabit kalıyor. Hareketi azalt ayarında kapalı.\n- Giriş alanı (hero) üst yazısı telefon ve tablette de masaüstüyle aynı: degradeli simge kutusu, yanında iki satır (üstte slayt adı, altta yönetimde yazılan üst başlık).\n- Tema dosyası sadeleştirildi: hiçbir ekranda etkisi olmayan 330 bildirim silindi; hero, header ve alt menü kuralları ekran ekran (genel, telefon, tablet, masaüstü) tek bölümde toplandı. Görünüm değişmedi.\n- Yönetim paneli de 3 ekran düzenine geçti (telefon 0–599, tablet 600–1023, masaüstü 1024+).\n- Otomatik kontroller: standart dışı ekran sınırı testlerde hata veriyor; tema değişince ekran taraması kendiliğinden çalışıp telefon, tablet ve masaüstünde taşma arıyor.",
-  "publishedAt": "2026-12-19T18:50:08Z"
+  "version": "1.1.175",
+  "notes": "- Hesabım: kimlik kartının üstündeki renkli kapak (masaüstünde bant, telefon ve tablette ince şerit) kaldırıldı; kart sade.\n- Yönetim › Genel Bakış: sipariş azken Son Siparişler satırları ekranı doldurmak için uzamıyor; kart menüyle hizalı kalıyor.\n- Yönetim düzenleyicileri: görsel alanları (ör. Giriş Alanı › Simge Görseli, Görsel) alt alta, adres kutusu tam genişlik; önizleme kaydırırken ekranda sabit.\n- Yönetim paneli stilleri sadeleştirildi: aynı seçici için yazılıp sonradan aynen ezilen 179 bildirim silindi (görünüm değişmez); telefonda üst çubuğun köşe yuvarlaklığı korunuyor.",
+  "publishedAt": "2026-12-19T19:04:05Z"
 }
