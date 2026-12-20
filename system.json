@@ -1,5 +1,5 @@
 {
-  "version": "1.1.198",
-  "notes": "Alt sayfalarda renkler tema renginden geliyor: masaüstü yan menü ve telefon alt menü simgeleri, paket kartları ve sipariş düğmeleri, blog içi hizmet ve fırsat kartları, Gönderi Seç düğmesi ve e-pin oyun sayfalarının düğmeleri artık tema rengini kullanıyor.",
-  "publishedAt": "2026-12-20T17:31:23Z"
+  "version": "1.1.199",
+  "notes": "1.1.198'deki alt sayfa renk değişiklikleri geri alındı; menü simgeleri, paket kartları, blog kartları ve e-pin oyun sayfaları önceki renklerine döndü.",
+  "publishedAt": "2026-12-20T17:36:29Z"
 }
