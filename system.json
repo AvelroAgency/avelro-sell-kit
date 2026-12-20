@@ -1,5 +1,5 @@
 {
-  "version": "1.1.197",
-  "notes": "- Ücretsiz araçlar: sonuç kartları (Instagram / TikTok / YouTube kazanç, takipçi hedefi, çekiliş, hashtag, paylaşım saatleri, grid ve panorama bölücü) her biri ayrı renkteydi (mor, siyah, kırmızı, yeşilimsi mavi, Instagram renkleri); hepsi artık sitenin tema renginden hesaplanan lacivert tonlarında.\n- Araçlardaki düğmeler (Analiz Et, Çekilişi Başlat, Takvime Ekle, İndir) sitenin düğme renginde; vurgu yazıları, odak çerçeveleri ve etiketler tema renginde. Sarı, pembe ve turkuaz vurgular kaldırıldı.\n- Uygulama görünümü taklitleri (Instagram profil önizlemesi, Google arama önizlemesi, fatura ve takvim kâğıtları) ile iyi / kötü durum renkleri olduğu gibi kaldı.",
-  "publishedAt": "2026-12-20T14:35:46.000Z"
+  "version": "1.1.198",
+  "notes": "Alt sayfalarda renkler tema renginden geliyor: masaüstü yan menü ve telefon alt menü simgeleri, paket kartları ve sipariş düğmeleri, blog içi hizmet ve fırsat kartları, Gönderi Seç düğmesi ve e-pin oyun sayfalarının düğmeleri artık tema rengini kullanıyor.",
+  "publishedAt": "2026-12-20T17:31:23Z"
 }
