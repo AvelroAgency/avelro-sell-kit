@@ -1,5 +1,5 @@
 {
-  "version": "1.1.194",
-  "notes": "- Yönetim paneli: kartlar, tablolar, sekmeler, alanlar, açılır pencereler ve menüler üst çubuk ve yan menüyle aynı lacivert aileden; renkleri seçilen tema renginden hesaplanıyor (tema rengi değişince panel o rengin koyu tonlarına geçer). Önceden tablolar ve kartlar gri-lacivert, öne çıkan kartlar parlak lacivertti.\n- Raporlar: \"Net Kâr\" kutusu yanındaki \"Ciro Nereye Gitti?\" bölümüyle aynı renkte (zarar döneminde kırmızımsı ton kalıyor).\n- Alt bilgi: sağdaki marka kartı sade; mavi renk geçişi yerine alt bilginin kendi renginde, ince çizgili kutu (tablet ve bilgisayarda).",
-  "publishedAt": "2026-12-20T14:10:38.000Z"
+  "version": "1.1.195",
+  "notes": "- Tema rengi ayarı: sitenin ve yönetim panelinin bütün tonları (zemin, kartlar, tablolar, alanlar, çizgiler, üst çubuk, yan menü, giriş alanı) seçilen renkten otomatik hesaplanıyor; her ton sabit bir açıklıkta tutuluyor, böylece hangi renk seçilirse seçilsin yazılar aynı netlikte okunuyor.\n- Pembe, kırmızı, turuncu, yeşil gibi canlı renklerde zeminler artık göz yormuyor: rengin tonu korunuyor, doygunluğu zeminlere uygun ölçüde azaltılıyor (pembe seçilince panel parlak pembe değil, koyu bordo tonlarında). Mavi tonlarda görünüm aynı.\n- Düğmeler ve vurgu yazıları seçilen rengin kendisiyle kalıyor.",
+  "publishedAt": "2026-12-20T14:19:00.000Z"
 }
