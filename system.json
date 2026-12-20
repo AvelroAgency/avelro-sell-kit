@@ -1,5 +1,5 @@
 {
-  "version": "1.1.177",
-  "notes": "- Anasayfa (telefon): kaydırırken sayfanın kendiliğinden Üye Ol bölümüne çekilmesi düzeldi. Sebep Popüler Oyunlar'daki dikey kart destesiydi; oyunlar telefonda artık yatay kaydırılan şeritte.\n- Tema düzeni: alt bilgi, hızlı sipariş, sepet, blog, sıkça sorulanlar ve zigzag anlatım kuralları dağınık yerlerden kendi bölümlerine toplandı (ekran sırasıyla: genel, telefon, tablet, masaüstü). 102 görünümde iki temada görünüm farkı yok.\n- Açık tema telefonda giriş alanının üst yazısı daha okunur.",
-  "publishedAt": "2026-12-19T20:56:44Z"
+  "version": "1.1.178",
+  "notes": "- Okunurluk: renkli başlık alanlarındaki açıklama, yol izi ve etiket yazıları (koyu temada etiket kapsülü hafif koyu katmanlı), İletişim sayfasının renkli kartı, alt bilgi vitrin kartı, Sipariş Sorgula adımları ve blog yazısındaki Yazar etiketi daha belirgin.\n- Renk taraması artık degrade zeminlerde gerçek zemin rengini, görsel zeminli öğeleri ise atlayarak ölçüyor; Sipariş Sorgula ve blog yazısı sayfaları da taranıyor.",
+  "publishedAt": "2026-12-20T06:28:39Z"
 }
