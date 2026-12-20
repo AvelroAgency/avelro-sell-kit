@@ -1,5 +1,5 @@
 {
-  "version": "1.1.192",
-  "notes": "- Tema rengi artık bütün siteye ve yönetim paneline yayılıyor: giriş alanları, fırsat kutusu, üst çubuk, alt menü, alt bilgi, kartların zemini, çizgiler ve ikincil yazıların tonu seçilen ana rengin tonundan hesaplanıyor (önceden lacivert sabit tonlarla karıştığı için kırmızı, yeşil gibi renklerde mor / bulanık kalıyordu).\n- Mavi tema renginde görünüm öncekiyle aynı; başka bir renk seçilince sayfa o rengin koyu tonlarına döner.\n- Platformların kendi renkleri (Instagram, TikTok…), durum renkleri (başarılı, uyarı) ve ürün kartlarının renkleri değişmez.",
-  "publishedAt": "2026-12-20T13:33:09.000Z"
+  "version": "1.1.193",
+  "notes": "- Parlamalar kaldırıldı: giriş alanı, fırsat kutusu, kartlar, yönetim paneli ve giriş ekranındaki arka plan ışık lekeleri ve yüzen parlama katmanları artık yok; renk geçişleri ve çizgi desenleri yerinde.\n- Renkli gölgeler kaldırıldı: düğmelerin, kartların, simge kutularının altındaki site / platform renginde parlayan gölgeler yerine sade koyu gölge.\n- Odak çerçeveleri (klavyeyle gezinirken görünen halka) ve ince kenar çizgileri değişmedi.",
+  "publishedAt": "2026-12-20T13:48:34.000Z"
 }
