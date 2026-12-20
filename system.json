@@ -1,5 +1,5 @@
 {
-  "version": "1.1.188",
-  "notes": "- Telefon menüsü: altta Sipariş Sorgula düğmesinin yanındaki profil simgesi kaldırıldı; düğme artık tam genişlik.\n- Giriş / Üye Ol ekranı: Kullanıcı Adı, Şifre ve diğer alanlarda üstteki etiket şeridi ile altındaki yazı alanı tek parça; köşeler ve çerçeve kalınlığı birbirine uyuyor, alana tıklanınca ikisi birlikte vurgu rengine dönüyor.\n- Giriş ekranındaki mağaza adı rozeti: yazı artık çerçeveye değmiyor, iki yanda eşit boşluk var.",
-  "publishedAt": "2026-12-20T10:45:13.000Z"
+  "version": "1.1.189",
+  "notes": "- Açık temanın kalan bütün izleri kaldırıldı; site, reklam sayfası, yönetim paneli ve mobil uygulama yalnızca koyu temada.\n- Site Bilgileri: \"Logo (Açık Tema)\" ve \"Logo (Koyu Tema)\" yerine tek \"Logo\" alanı var. Koyu tema logosu yüklüyse güncellemeyle sitenin logosu o oldu; önizleme koyu zeminde.\n- Bu Telefon › Görünüm: Sistem / Açık / Koyu tema seçimi kaldırıldı, yalnız Uygulama Simgesi kaldı. Uygulamada açık tema seçiliyse panel açılınca koyuya alınır.\n- Instagram › Marka Stili: Site Temasına Uygun görseller her zaman koyu zeminli; Görsel Zemini (Açık / Koyu) seçimi kaldırıldı.\n- Kayıtlardan silinenler: Koyu Mod Düğmesi seçeneği, Reklam Sayfası'nın açık / koyu ayarı ve etiketi, Koyu / Açık Moda Geç yazıları.\n- İlk kurulum sihirbazı, uygulama olarak yüklenen sitenin açılış ekranı ve durum çubuğu, reklam sayfasının tarayıcı çubuğu koyu.\n- Temalardan açık temaya ait stiller ve açıklamalar temizlendi; görünüm değişmedi.\n- Mobil uygulama 1.18.20: telefonun açık / koyu ayarından bağımsız olarak her zaman koyu; ana ekran bileşeni de koyu.",
+  "publishedAt": "2026-12-20T11:12:12.000Z"
 }
