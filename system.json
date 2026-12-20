@@ -1,5 +1,5 @@
 {
-  "version": "1.1.190",
-  "notes": "- Mobil uygulamada Ayarlar › Mobil Uygulamalar › APK İndir çalışıyor: düğme dosyayı telefonun tarayıcısında açar, APK oradan iner ve kurulur (uygulamanın içinde büyük dosya indirilemiyordu).\n- Telefondan indirme bağlantısı (QR) artık dosya adıyla biter (…/Avelro-Panel.apk); telefon dosyayı doğru adla ve uygulama olarak tanır.",
-  "publishedAt": "2026-12-20T12:14:30.000Z"
+  "version": "1.1.191",
+  "notes": "- Yönetici giriş ekranı: \"Şifremi Unuttum\" bağlantısı, alana tıklanınca etiketin vurgu rengi ve Yönetim Paneli rozeti koyu zeminde net okunuyor (mavi yazılar açık tona çekildi; okunurluk oranı 3.8 ve 4.2 idi).",
+  "publishedAt": "2026-12-20T13:17:23.000Z"
 }
