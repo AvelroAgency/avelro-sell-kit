@@ -1,5 +1,5 @@
 {
-  "version": "1.1.193",
-  "notes": "- Parlamalar kaldırıldı: giriş alanı, fırsat kutusu, kartlar, yönetim paneli ve giriş ekranındaki arka plan ışık lekeleri ve yüzen parlama katmanları artık yok; renk geçişleri ve çizgi desenleri yerinde.\n- Renkli gölgeler kaldırıldı: düğmelerin, kartların, simge kutularının altındaki site / platform renginde parlayan gölgeler yerine sade koyu gölge.\n- Odak çerçeveleri (klavyeyle gezinirken görünen halka) ve ince kenar çizgileri değişmedi.",
-  "publishedAt": "2026-12-20T13:48:34.000Z"
+  "version": "1.1.194",
+  "notes": "- Yönetim paneli: kartlar, tablolar, sekmeler, alanlar, açılır pencereler ve menüler üst çubuk ve yan menüyle aynı lacivert aileden; renkleri seçilen tema renginden hesaplanıyor (tema rengi değişince panel o rengin koyu tonlarına geçer). Önceden tablolar ve kartlar gri-lacivert, öne çıkan kartlar parlak lacivertti.\n- Raporlar: \"Net Kâr\" kutusu yanındaki \"Ciro Nereye Gitti?\" bölümüyle aynı renkte (zarar döneminde kırmızımsı ton kalıyor).\n- Alt bilgi: sağdaki marka kartı sade; mavi renk geçişi yerine alt bilginin kendi renginde, ince çizgili kutu (tablet ve bilgisayarda).",
+  "publishedAt": "2026-12-20T14:10:38.000Z"
 }
