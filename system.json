@@ -1,5 +1,5 @@
 {
-  "version": "1.1.186",
-  "notes": "- E-Pin: stokta olmayan paketlerde miktar, birim ve fiyat artık soluk değil, tam okunur; stokta olmadığı \"Gelince Haber Ver\" etiketinden ve üstü çizili fiyattan anlaşılıyor.",
-  "publishedAt": "2026-12-20T09:19:42Z"
+  "version": "1.1.187",
+  "notes": "- Site, reklam sayfaları ve yönetim paneli artık her zaman koyu temada; açık tema kaldırıldı. Ziyaretçinin cihaz ayarı veya önceki seçimi görünümü değiştirmiyor, sayfa ilk açılışta da doğrudan koyu çiziliyor.\n- Koyu / açık mod düğmesi başlıktan, telefon menüsünden, yönetim panelinden ve reklam sayfalarından kaldırıldı; Görünüm ayarlarındaki \"Koyu Mod Düğmesi\" seçeneği, reklam sayfasındaki \"Görünüm\" seçimi ve paneldeki \"Koyu / Açık Mod\" kısayolu da artık yok.\n- Bulunamayan sayfa, e-posta aboneliğinden çıkma sayfası ve bakım ekranı da koyu.\n- Tarayıcı ve yüklü uygulamanın durum çubuğu her zaman koyu zemin renginde.\n- Temalardan yalnız açık temada çalışan stiller temizlendi; stil dosyası küçüldü.",
+  "publishedAt": "2026-12-20T09:48:04.000Z"
 }
