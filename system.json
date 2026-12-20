@@ -1,5 +1,5 @@
 {
-  "version": "1.1.184",
-  "notes": "- Sepet: sayfa açılırken artık zıplamıyor (önce dolu sepet düzeni çizilip sonra boş sepete geçiliyordu; telefonda hız puanı 73'tü). İletişim Bilgileri alanlarının başlığı ile kutusu arasındaki boşluk kalktı.\n- Bilgisayarda anasayfa giriş görseli ekrandaki boyutuna uygun kopyadan indiriliyor.\n- Erişilebilirlik: E-Pin'de stokta olmayan paketlerin miktar ve fiyatı okunur; blog listesindeki süs numaraları ve hizmet sayfasıyla sohbet kutusunun işaretlemesi düzeltildi.",
-  "publishedAt": "2026-12-20T08:24:58Z"
+  "version": "1.1.185",
+  "notes": "- Blog yazıları ve site sayfaları: yazı içindeki ara başlıklar ekran okuyucu ve arama motorları için sayfa başlığının hemen altındaki seviyede (2. seviye) tanıtılıyor; görünüşleri değişmedi. Önce 1. seviye başlıktan 3. seviyeye atlanıyordu.",
+  "publishedAt": "2026-12-20T08:53:39Z"
 }
