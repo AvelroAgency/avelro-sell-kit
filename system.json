@@ -1,5 +1,5 @@
 {
-  "version": "1.1.185",
-  "notes": "- Blog yazıları ve site sayfaları: yazı içindeki ara başlıklar ekran okuyucu ve arama motorları için sayfa başlığının hemen altındaki seviyede (2. seviye) tanıtılıyor; görünüşleri değişmedi. Önce 1. seviye başlıktan 3. seviyeye atlanıyordu.",
-  "publishedAt": "2026-12-20T08:53:39Z"
+  "version": "1.1.186",
+  "notes": "- E-Pin: stokta olmayan paketlerde miktar, birim ve fiyat artık soluk değil, tam okunur; stokta olmadığı \"Gelince Haber Ver\" etiketinden ve üstü çizili fiyattan anlaşılıyor.",
+  "publishedAt": "2026-12-20T09:19:42Z"
 }
