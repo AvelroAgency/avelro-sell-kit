@@ -1,5 +1,5 @@
 {
-  "version": "1.1.181",
-  "notes": "- Tema düzeni: yan menü, paket kartları, platform kartları, SSS listesi, bildirimler ve fırsat alanı kuralları dağınık yerlerden kendi bölümlerine toplandı (ekran sırasıyla). 102 görünümde iki temada görünüm farkı yok.",
-  "publishedAt": "2026-12-20T07:25:39Z"
+  "version": "1.1.182",
+  "notes": "- Hız (telefon): anasayfa giriş görseli artık ekranda çizildiği boyuta uygun kopyadan indiriliyor. Telefona görselin en büyük kopyası (yaklaşık 280 KB) iniyordu; ölçümde sayfanın en büyük öğesi bu görseldi ve yükleme süresini uzatıyordu.",
+  "publishedAt": "2026-12-20T07:43:38Z"
 }
