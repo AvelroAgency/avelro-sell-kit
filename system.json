@@ -1,5 +1,5 @@
 {
-  "version": "1.1.200",
-  "notes": "Yönetim panelinde kart başlıklarının solundaki simgeler (Son Siparişler gibi) tema renginin koyu zeminde okunan açık tonunu kullanıyor; rengi değiştirince simgeler de otomatik uyum sağlıyor.",
-  "publishedAt": "2026-12-20T18:23:27Z"
+  "version": "1.1.201",
+  "notes": "Yönetim panelinde seçili sekme (ör. sipariş sayfasındaki Sepet / Kayıtlar) artık tema renginde dolu ve beyaz yazılı; önceden koyu ve sönük görünüyordu.",
+  "publishedAt": "2026-12-20T18:34:36Z"
 }
