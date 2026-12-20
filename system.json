@@ -1,5 +1,5 @@
 {
-  "version": "1.1.180",
-  "notes": "- Formların altındaki \"Bot doğrulaması tamamlandı\" yazısı açık temada daha okunur (renk taramasında kalan son gerçek sorun).",
-  "publishedAt": "2026-12-20T06:35:46Z"
+  "version": "1.1.181",
+  "notes": "- Tema düzeni: yan menü, paket kartları, platform kartları, SSS listesi, bildirimler ve fırsat alanı kuralları dağınık yerlerden kendi bölümlerine toplandı (ekran sırasıyla). 102 görünümde iki temada görünüm farkı yok.",
+  "publishedAt": "2026-12-20T07:25:39Z"
 }
