@@ -1,5 +1,5 @@
 {
-  "version": "1.1.179",
-  "notes": "- Anasayfa giriş alanı: üstteki iki satırlık yazının arkasındaki bulanıklık katmanı kaldırıldı. Görselden sonra geç beliriyor ve görselin üstünde kesik bir leke gibi duruyordu; yazı artık yumuşak bir gölgeyle okunuyor.",
-  "publishedAt": "2026-12-20T06:33:35Z"
+  "version": "1.1.180",
+  "notes": "- Formların altındaki \"Bot doğrulaması tamamlandı\" yazısı açık temada daha okunur (renk taramasında kalan son gerçek sorun).",
+  "publishedAt": "2026-12-20T06:35:46Z"
 }
