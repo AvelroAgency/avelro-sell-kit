@@ -1,5 +1,5 @@
 {
-  "version": "1.1.195",
-  "notes": "- Tema rengi ayarı: sitenin ve yönetim panelinin bütün tonları (zemin, kartlar, tablolar, alanlar, çizgiler, üst çubuk, yan menü, giriş alanı) seçilen renkten otomatik hesaplanıyor; her ton sabit bir açıklıkta tutuluyor, böylece hangi renk seçilirse seçilsin yazılar aynı netlikte okunuyor.\n- Pembe, kırmızı, turuncu, yeşil gibi canlı renklerde zeminler artık göz yormuyor: rengin tonu korunuyor, doygunluğu zeminlere uygun ölçüde azaltılıyor (pembe seçilince panel parlak pembe değil, koyu bordo tonlarında). Mavi tonlarda görünüm aynı.\n- Düğmeler ve vurgu yazıları seçilen rengin kendisiyle kalıyor.",
-  "publishedAt": "2026-12-20T14:19:00.000Z"
+  "version": "1.1.196",
+  "notes": "- Alt bilgi: kartın arkasındaki aşağı doğru açılan mavi ışıma (renk geçişli zemin) kaldırıldı; alt bilginin zemini sayfanın kendi rengi.",
+  "publishedAt": "2026-12-20T14:28:08.000Z"
 }
