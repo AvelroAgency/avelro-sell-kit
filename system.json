@@ -1,5 +1,5 @@
 {
-  "version": "1.1.182",
-  "notes": "- Hız (telefon): anasayfa giriş görseli artık ekranda çizildiği boyuta uygun kopyadan indiriliyor. Telefona görselin en büyük kopyası (yaklaşık 280 KB) iniyordu; ölçümde sayfanın en büyük öğesi bu görseldi ve yükleme süresini uzatıyordu.",
-  "publishedAt": "2026-12-20T07:43:38Z"
+  "version": "1.1.183",
+  "notes": "- Hız: sayfa ilk açılışta beliriş animasyonu oynatmıyor, içerik doğrudan görünüyor (animasyon artık yalnızca site içinde sayfa değişince). Yazı tipleri tarayıcıda bir yıl önbellekte tutuluyor; görsellerin küçük kopyaları daha hafif.\n- Erişilebilirlik: lisans kartı destesinde arkadaki kartların düğmeleri klavyeyle seçilmiyor; giriş alanındaki slayt noktalarının dokunma alanı büyüdü; Öne Çıkan Hizmetler'deki Sipariş Ver bağlantıları ekran okuyucuda paket adıyla okunuyor.\n- Panel: Giriş Alanı önizlemesinde otomatik logolar ve sayı sitedeki gerçek ürünlerden gösteriliyor.\n- Geliştirme: her gönderimde tip kontrolü ve bütün testler otomatik çalışıyor.",
+  "publishedAt": "2026-12-20T08:04:09Z"
 }
