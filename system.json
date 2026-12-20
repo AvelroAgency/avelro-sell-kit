@@ -1,5 +1,5 @@
 {
-  "version": "1.1.199",
-  "notes": "1.1.198'deki alt sayfa renk değişiklikleri geri alındı; menü simgeleri, paket kartları, blog kartları ve e-pin oyun sayfaları önceki renklerine döndü.",
-  "publishedAt": "2026-12-20T17:36:29Z"
+  "version": "1.1.200",
+  "notes": "Yönetim panelinde kart başlıklarının solundaki simgeler (Son Siparişler gibi) tema renginin koyu zeminde okunan açık tonunu kullanıyor; rengi değiştirince simgeler de otomatik uyum sağlıyor.",
+  "publishedAt": "2026-12-20T18:23:27Z"
 }
