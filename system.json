@@ -1,5 +1,5 @@
 {
-  "version": "1.1.178",
-  "notes": "- Okunurluk: renkli başlık alanlarındaki açıklama, yol izi ve etiket yazıları (koyu temada etiket kapsülü hafif koyu katmanlı), İletişim sayfasının renkli kartı, alt bilgi vitrin kartı, Sipariş Sorgula adımları ve blog yazısındaki Yazar etiketi daha belirgin.\n- Renk taraması artık degrade zeminlerde gerçek zemin rengini, görsel zeminli öğeleri ise atlayarak ölçüyor; Sipariş Sorgula ve blog yazısı sayfaları da taranıyor.",
-  "publishedAt": "2026-12-20T06:28:39Z"
+  "version": "1.1.179",
+  "notes": "- Anasayfa giriş alanı: üstteki iki satırlık yazının arkasındaki bulanıklık katmanı kaldırıldı. Görselden sonra geç beliriyor ve görselin üstünde kesik bir leke gibi duruyordu; yazı artık yumuşak bir gölgeyle okunuyor.",
+  "publishedAt": "2026-12-20T06:33:35Z"
 }
