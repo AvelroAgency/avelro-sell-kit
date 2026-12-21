@@ -1,5 +1,5 @@
 {
-  "version": "1.1.203",
-  "notes": "Sitede kenar çizgileri tek tip oldu: boş durum kutuları gölgeyle değil düz 1px çizgiyle çerçeveleniyor; Popüler paketteki çift çerçeve, telefon alt menüsündeki sepet düğmesinin dış halkası, duyurular ve fırsat biletlerindeki köşede bozulan kalın üst şerit kaldırıldı; dosya bırakma alanları ve SSS cevap ayırıcısı kesikli yerine düz çizgi.",
-  "publishedAt": "2026-12-21T06:11:50Z"
+  "version": "1.1.204",
+  "notes": "Yönetim panelinde telefondaki sayfa başlığının solundaki geri düğmesi görünür oldu; tema renginin koyu zeminde okunan açık tonunu kullanıyor.",
+  "publishedAt": "2026-12-21T06:25:19Z"
 }
