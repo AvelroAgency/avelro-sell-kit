@@ -1,5 +1,5 @@
 {
-  "version": "1.1.204",
-  "notes": "Yönetim panelinde telefondaki sayfa başlığının solundaki geri düğmesi görünür oldu; tema renginin koyu zeminde okunan açık tonunu kullanıyor.",
-  "publishedAt": "2026-12-21T06:25:19Z"
+  "version": "1.1.205",
+  "notes": "Yönetim panelinde tema renginden gelen yazı, simge ve vurgu çizgileri (seçili öğeler, odaklanan alanlar, açık anahtarlar, adım göstergeleri, sayfa simgeleri, kısayollar ve sihirbaz simgeleri gibi 132 yer) artık tema renginin koyu zeminde okunan açık tonunu kullanıyor; koyu bir tema rengi seçildiğinde kaybolmuyorlar. Düğme zeminleri değişmedi.",
+  "publishedAt": "2026-12-21T10:02:32Z"
 }
