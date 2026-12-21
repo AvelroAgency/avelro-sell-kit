@@ -1,5 +1,5 @@
 {
-  "version": "1.1.201",
-  "notes": "Yönetim panelinde seçili sekme (ör. sipariş sayfasındaki Sepet / Kayıtlar) artık tema renginde dolu ve beyaz yazılı; önceden koyu ve sönük görünüyordu.",
-  "publishedAt": "2026-12-20T18:34:36Z"
+  "version": "1.1.202",
+  "notes": "Renkli kenarlıklı kartların (blog fırsat, hizmet ve araç kartları, bilgi / uyarı kutuları, artı-eksi kutuları, sipariş alanındaki teslimat kutusu, iletişim düğmeleri) köşelerinde kenar çizgisinin incelip kaybolması düzeltildi; kenarlar artık her yerde aynı kalınlıkta.",
+  "publishedAt": "2026-12-21T05:50:12Z"
 }
