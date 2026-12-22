@@ -1,5 +1,5 @@
 {
-  "version": "1.1.205",
-  "notes": "Yönetim panelinde tema renginden gelen yazı, simge ve vurgu çizgileri (seçili öğeler, odaklanan alanlar, açık anahtarlar, adım göstergeleri, sayfa simgeleri, kısayollar ve sihirbaz simgeleri gibi 132 yer) artık tema renginin koyu zeminde okunan açık tonunu kullanıyor; koyu bir tema rengi seçildiğinde kaybolmuyorlar. Düğme zeminleri değişmedi.",
-  "publishedAt": "2026-12-21T10:02:32Z"
+  "version": "1.1.206",
+  "notes": "Müşteri paneli (Hesabım) telefon, tablet ve masaüstü için sadeleştirildi: menü Özet, Siparişler, Cüzdan, Destek ve Ayarlar oldu, telefonda ve tablette yana kaydırmadan sığıyor. Bakiye yükleme, yükleme geçmişi ve hediye kartı Cüzdan'da toplandı; Ayarlar tek liste oldu. Tekrar eden profil ve cüzdan kartları, istatistik kutuları, boş ürün kutuları ve sipariş satırlarındaki ilerleme çizgileri kaldırıldı. Koyu mağaza renginde kaybolan düğmeler artık okunuyor. Eski Hesabım adresleri çalışmaya devam ediyor.",
+  "publishedAt": "2026-12-22T11:51:03.541Z"
 }
