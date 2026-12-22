@@ -1,5 +1,5 @@
 {
-  "version": "1.1.210",
-  "notes": "Ana sayfada yazılar küçüldü, bölüm başlıkları yeniden ortalandı ve iki yanına çizgi geldi. Sms Onay bölümü yenilendi: popüler uygulamaların listesi, üç adım ve Numara Al düğmesi tek yüzeyde. Yönetim panelinin ve yönetici girişinin arka planındaki desen kaldırıldı, zemin düz.",
-  "publishedAt": "2026-12-22T12:48:06.193Z"
+  "version": "1.1.211",
+  "notes": "Bütün sistem tek renge geçti: ana renk #111827 ve açık tonları. Yönetim paneli, site, müşteri hesabı ve giriş ekranları aynı tonları kullanır; gradyanlar kaldırıldı. Ana düğmeler beyaz, durum renkleri (ödendi, uyarı, hata) ve marka logoları kendi renginde kaldı. Renk seçme ayarları kaldırıldı (Tema, Reklam Sayfası, E-Pin oyunu, kurulum). Sipariş formunda seçili yöntem belirgin, telefonda yüzen menü giriş ekranını kapatmıyor. Ana sayfada tek platform normal kart genişliğinde ortada durur ve kutusunda hizmet adları yazmaz.",
+  "publishedAt": "2026-12-22T13:59:51.948Z"
 }
