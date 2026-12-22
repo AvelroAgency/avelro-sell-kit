@@ -1,5 +1,5 @@
 {
-  "version": "1.1.212",
-  "notes": "Sitenin ön yüzü yenilendi: site artık açık renkte gelir, ziyaretçi üst alandaki ay/güneş düğmesiyle gece görünümüne geçebilir ve seçimi hatırlanır. Bütün sayfalarda yazı ve simgelerin okunurluğu düzeltildi. İç sayfa başlıkları küçüldü, hizmet kartları sadeleşti, Sıkça Sorulan Sorular açılır satırlara döndü, blog ve araç kartları yenilendi, sepet özeti sadeleşti, Sipariş Sorgula telefonda önce formu gösterir.",
-  "publishedAt": "2026-12-22T20:04:12.964Z"
+  "version": "1.1.213",
+  "notes": "Yönetim paneli de artık açık renkte gelir; başlıktaki ay/güneş düğmesi (telefonda menünün üstünde) geceye geçirir ve seçim siteyle ortaktır. Sitede açık görünümde üst çubuk, giriş alanı ve telefonun alt menüsü beyaz. Mobil menü tam ekran yerine başlığın içinden açılır, dışına dokununca kapanır. Ana sayfa slaytında yazılı geçiş çubuğu ve karakterin arkasındaki halkalar geri geldi. Sayfa kaydırılınca başlığın arkasında şerit kalmaz. Mobil uygulama 1.18.21: panelde seçilen açık ya da gece görünümüne uyar; eski uygulama sürümü gece görünümünde kalır, yenisi Ayarlar › Uygulamalar'dan kurulur.",
+  "publishedAt": "2026-12-22T21:06:56.739Z"
 }
