@@ -1,5 +1,5 @@
 {
-  "version": "1.1.208",
-  "notes": "Sayfa değiştirirken üst bardaki üye adı artık kısa süreliğine Giriş Yap / Üye Ol düğmelerine dönmüyor; ad sayfayla birlikte hazır geliyor. Hesabım yükleniyor ekranı göstermeden açılıyor. Giriş, çıkış ve ad değişikliği üst barda hemen görünüyor.",
-  "publishedAt": "2026-12-22T12:14:51.154Z"
+  "version": "1.1.209",
+  "notes": "Ana sayfada yedi bölüm yenilendi (telefon, tablet, masaüstü): platformlar kendi renginde düz kutular, öne çıkan hizmetler fiyat listesi, Fırsat Köşesi paket içeriği ile eski ve yeni fiyatı gösteren kart, üyelik tanıtımı sade, yorumlar ortalama puanla yan yana, blogda üç yazı, sorular ince çizgili liste. Ana sayfadaki bölüm başlıkları sola alındı. Site genelinde ve giriş ekranlarında ışımalar, renkli gölgeler ve iç içe kutular kaldırıldı.",
+  "publishedAt": "2026-12-22T12:31:31.898Z"
 }
