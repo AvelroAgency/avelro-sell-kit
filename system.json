@@ -1,5 +1,5 @@
 {
-  "version": "1.1.209",
-  "notes": "Ana sayfada yedi bölüm yenilendi (telefon, tablet, masaüstü): platformlar kendi renginde düz kutular, öne çıkan hizmetler fiyat listesi, Fırsat Köşesi paket içeriği ile eski ve yeni fiyatı gösteren kart, üyelik tanıtımı sade, yorumlar ortalama puanla yan yana, blogda üç yazı, sorular ince çizgili liste. Ana sayfadaki bölüm başlıkları sola alındı. Site genelinde ve giriş ekranlarında ışımalar, renkli gölgeler ve iç içe kutular kaldırıldı.",
-  "publishedAt": "2026-12-22T12:31:31.898Z"
+  "version": "1.1.210",
+  "notes": "Ana sayfada yazılar küçüldü, bölüm başlıkları yeniden ortalandı ve iki yanına çizgi geldi. Sms Onay bölümü yenilendi: popüler uygulamaların listesi, üç adım ve Numara Al düğmesi tek yüzeyde. Yönetim panelinin ve yönetici girişinin arka planındaki desen kaldırıldı, zemin düz.",
+  "publishedAt": "2026-12-22T12:48:06.193Z"
 }
