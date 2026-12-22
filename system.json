@@ -1,5 +1,5 @@
 {
-  "version": "1.1.206",
-  "notes": "Müşteri paneli (Hesabım) telefon, tablet ve masaüstü için sadeleştirildi: menü Özet, Siparişler, Cüzdan, Destek ve Ayarlar oldu, telefonda ve tablette yana kaydırmadan sığıyor. Bakiye yükleme, yükleme geçmişi ve hediye kartı Cüzdan'da toplandı; Ayarlar tek liste oldu. Tekrar eden profil ve cüzdan kartları, istatistik kutuları, boş ürün kutuları ve sipariş satırlarındaki ilerleme çizgileri kaldırıldı. Koyu mağaza renginde kaybolan düğmeler artık okunuyor. Eski Hesabım adresleri çalışmaya devam ediyor.",
-  "publishedAt": "2026-12-22T11:51:03.541Z"
+  "version": "1.1.207",
+  "notes": "Telefonda ana sayfadaki giriş alanında yazılar artık görselin üstüne binmiyor: üst yazı en üstte, başlık ve düğme solda, görsel sağ altta duruyor. Tablet ve masaüstü görünümü değişmedi.",
+  "publishedAt": "2026-12-22T11:54:23.774Z"
 }
