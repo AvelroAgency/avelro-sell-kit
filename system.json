@@ -1,5 +1,5 @@
 {
-  "version": "1.1.214",
-  "notes": "Açık ve gece görünümü arasındaki geçiş yeniden animasyonlu: yeni renkler basılan düğmeden daire şeklinde yayılır (site ve panel). Ana sayfada üç bölüm yenilendi: Birlikte Al kombindeki hizmetleri simge ve adetleriyle \"+\" ile birleştirip fiyatı ve kazancı yanında gösterir; Sms Onay'da uygulamaya basınca ülkeler ve güncel fiyatlar hemen altında açılır; Üye Ol bölümünde ziyaretçi yükleyeceği tutarı seçip bonusunu ve toplam bakiyesini görür.",
-  "publishedAt": "2026-12-23T05:19:13.849Z"
+  "version": "1.1.215",
+  "notes": "Tasarım, renk çalışmasından önceki hâline (1.1.210) döndü: site, yönetim paneli ve müşteri hesabı eski renkleri ve düzeniyle gelir. Açık ve gece görünümü ile 1.1.211 ve sonrasındaki tasarım değişiklikleri kaldırıldı. Tema, Reklam Sayfası ve E-Pin oyunu renk ayarları geri geldi. Sipariş, müşteri ve bakiye kayıtları değişmedi; mobil uygulamayı yeniden kurmak gerekmez.",
+  "publishedAt": "2026-12-23T05:57:09.884Z"
 }
