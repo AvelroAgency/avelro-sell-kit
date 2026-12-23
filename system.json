@@ -1,5 +1,5 @@
 {
-  "version": "1.1.213",
-  "notes": "Yönetim paneli de artık açık renkte gelir; başlıktaki ay/güneş düğmesi (telefonda menünün üstünde) geceye geçirir ve seçim siteyle ortaktır. Sitede açık görünümde üst çubuk, giriş alanı ve telefonun alt menüsü beyaz. Mobil menü tam ekran yerine başlığın içinden açılır, dışına dokununca kapanır. Ana sayfa slaytında yazılı geçiş çubuğu ve karakterin arkasındaki halkalar geri geldi. Sayfa kaydırılınca başlığın arkasında şerit kalmaz. Mobil uygulama 1.18.21: panelde seçilen açık ya da gece görünümüne uyar; eski uygulama sürümü gece görünümünde kalır, yenisi Ayarlar › Uygulamalar'dan kurulur.",
-  "publishedAt": "2026-12-22T21:06:56.739Z"
+  "version": "1.1.214",
+  "notes": "Açık ve gece görünümü arasındaki geçiş yeniden animasyonlu: yeni renkler basılan düğmeden daire şeklinde yayılır (site ve panel). Ana sayfada üç bölüm yenilendi: Birlikte Al kombindeki hizmetleri simge ve adetleriyle \"+\" ile birleştirip fiyatı ve kazancı yanında gösterir; Sms Onay'da uygulamaya basınca ülkeler ve güncel fiyatlar hemen altında açılır; Üye Ol bölümünde ziyaretçi yükleyeceği tutarı seçip bonusunu ve toplam bakiyesini görür.",
+  "publishedAt": "2026-12-23T05:19:13.849Z"
 }
