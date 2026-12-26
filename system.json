@@ -1,5 +1,5 @@
 {
-  "version": "1.1.217",
-  "notes": "Ana sayfa yenilendi: Birlikte Al bölümünde paketin içindeki adetleri gösteren bir çizim var; ana sayfa makalesinde görseller ve zikzak düzen geri geldi, her başlığın yanında konusuna uygun bir çizim durur. Öne Çıkan Hizmetler altındaki \"Miktarı sen belirle\" ve \"Şifre gerekmez\" satırları kaldırıldı. Kutular ortak bir çerçeve ve hafif gölge kullanır; lisans ve blog kartları, üyelik kutuları, yorumlar ve sorular yenilendi. Panelde Tema sayfasındaki logo açık görünümde okunur. Mobil uygulamayı yeniden kurmak gerekmez.",
-  "publishedAt": "2026-12-26T07:41:12.364Z"
+  "version": "1.1.218",
+  "notes": "Hesabım sayfasında bölüm değiştirince sayfa artık kaymaz: üstteyken menü ve başlık yerinde kalır, aşağıdayken yeni bölüm baştan açılır. Telefon ve tablette menü üst çubuğun altına girmez.",
+  "publishedAt": "2026-12-26T07:56:15.686Z"
 }
