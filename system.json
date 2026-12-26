@@ -1,5 +1,5 @@
 {
-  "version": "1.1.215",
-  "notes": "Tasarım, renk çalışmasından önceki hâline (1.1.210) döndü: site, yönetim paneli ve müşteri hesabı eski renkleri ve düzeniyle gelir. Açık ve gece görünümü ile 1.1.211 ve sonrasındaki tasarım değişiklikleri kaldırıldı. Tema, Reklam Sayfası ve E-Pin oyunu renk ayarları geri geldi. Sipariş, müşteri ve bakiye kayıtları değişmedi; mobil uygulamayı yeniden kurmak gerekmez.",
-  "publishedAt": "2026-12-23T05:57:09.884Z"
+  "version": "1.1.216",
+  "notes": "Açık ve koyu görünüm yeni renklerle geri geldi: site, müşteri hesabı, giriş ekranları ve yönetim paneli aynı renkleri kullanır. Açık görünümde zemin açık gri, kutular ve menüler beyazdır; koyu görünümde zemin lacivert siyah, kutular bir ton açıktır. Ana düğmeler iki görünümde de mavidir. Site açık görünümde gelir, başlıktaki düğmeyle değiştirilir ve seçim tarayıcıda saklanır. Ana sayfadaki Birlikte Al, Sms Onay ve üyelik bölümleri de yeni hâliyle geri geldi. Sipariş, müşteri ve bakiye kayıtları değişmedi; mobil uygulamayı yeniden kurmak gerekmez.",
+  "publishedAt": "2026-12-26T07:06:53.984Z"
 }
